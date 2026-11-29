@@ -78,14 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai 3.3.0 adds a "Test again" button to an *arr alert about failing
-  indexers, proxies or download clients: the *arr tests them all again, which
-  clears a failure that is already over. A planned deletion let go in Quai now
-  ends its alert, and the days left count down. 3.2.2 fixes the iPhone app
-  build so notifications reach the iPhone; install the latest TestFlight build.
+  Quai 3.4.0 adds a Services tile to the Home, always shown, telling whether
+  each connected service answers. A failing indexer now raises one alert, not
+  one per *arr that uses it.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#330-2026-11-29
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#340-2026-11-29
 dependencies: []
 path: ""
 defaultUsername: ""
