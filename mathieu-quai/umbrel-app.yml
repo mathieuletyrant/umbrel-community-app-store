@@ -78,15 +78,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai 3.2.1 fixes alerts and "gone" notifications that never reached an
-  iPhone: the app now sends its notification token when pairing and each time
-  it opens, not once. Settings → Notifications in the iPhone app has a "Send a
-  test notification" button that says where a notification stops, and the
-  console's iPhones page shows whether each iPhone can be notified. Open the
-  updated iPhone app once after this update.
+  Quai 3.3.0 adds a "Test again" button to an *arr alert about failing
+  indexers, proxies or download clients: the *arr tests them all again, which
+  clears a failure that is already over. A planned deletion let go in Quai now
+  ends its alert, and the days left count down. 3.2.2 fixes the iPhone app
+  build so notifications reach the iPhone; install the latest TestFlight build.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#321-2026-11-29
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#330-2026-11-29
 dependencies: []
 path: ""
 defaultUsername: ""
