@@ -7,7 +7,7 @@ name: Reclaimerr
 tagline: Rule-based cleanup for Jellyfin, Plex and Emby libraries
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/jessielw/reclaimerr
-version: "0.6.19"
+version: "0.6.20"
 port: 8011
 description: >-
   Reclaimerr frees disk space on your media server without surprises. It syncs
@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Protecting a season now holds automatic deletion of that season, its episodes and the whole series, while other seasons and their episodes can still be deleted automatically when eligible. The cleanup log, the Candidates list and the Calendar show why a candidate is on hold.
+  Deleting the HD or 4K copy of a movie now keeps its Seerr request history and the other quality's Radarr link. The removed quality becomes requestable again once the media server registers the removal and Seerr runs its Media Availability Sync.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0619---2026-11-27
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0620---2026-11-27
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
