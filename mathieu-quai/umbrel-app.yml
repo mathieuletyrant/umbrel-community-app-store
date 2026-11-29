@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai 3.4.0 adds a Services tile to the Home, always shown, telling whether
-  each connected service answers. A failing indexer now raises one alert, not
-  one per *arr that uses it.
+  Quai 3.5.0 lets each iPhone choose which Jellyfin devices it follows, in
+  Settings → Flows. The Services tile now opens each service's site, at home
+  or away.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#340-2026-11-29
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#350-2026-11-29
 dependencies: []
 path: ""
 defaultUsername: ""
