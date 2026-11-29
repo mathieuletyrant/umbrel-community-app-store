@@ -7,7 +7,7 @@ name: Cleanuparr
 tagline: Automated download cleanup for the *arr stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-cleanuparr/icon.png
 # renovate: datasource=docker depName=ghcr.io/cleanuparr/cleanuparr
-version: "2.11.2"
+version: "2.11.3"
 port: 11011
 description: >-
   Cleanuparr is an advanced download manager for the Servarr ecosystem
@@ -40,10 +40,10 @@ support: https://github.com/Cleanuparr/Cleanuparr/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-cleanuparr/gallery-1.jpg
 releaseNotes: >-
-  Download clients can now use HTTP digest authentication. Fixes dry runs that still triggered replacement searches as if they were live runs. The qBittorrent and Transmission clients are now built into Cleanuparr instead of coming from third-party packages.
+  Fixes the built-in Transmission client failing on Transmission versions that report speed and ratio limits as decimal numbers.
 
 
-  Full release notes can be found at https://github.com/Cleanuparr/Cleanuparr/releases/tag/v2.11.2
+  Full release notes can be found at https://github.com/Cleanuparr/Cleanuparr/releases/tag/v2.11.3
 dependencies: []
 path: ""
 defaultUsername: ""
