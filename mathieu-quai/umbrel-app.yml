@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.2.0"
+version: "3.2.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,13 +78,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai 3.2.0 makes Live Activities reach their end even when the iPhone's
-  push token arrives late, and Quiet mode now also covers the "ready to
-  watch" notification. A season that Reclaimerr unmonitored and whose files
-  were deleted is now shown as gone instead of missing.
+  Quai 3.2.1 fixes alerts and "gone" notifications that never reached an
+  iPhone: the app now sends its notification token when pairing and each time
+  it opens, not once. Settings → Notifications in the iPhone app has a "Send a
+  test notification" button that says where a notification stops, and the
+  console's iPhones page shows whether each iPhone can be notified. Open the
+  updated iPhone app once after this update.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#320-2026-11-28
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/blob/HEAD/CHANGELOG.md#321-2026-11-29
 dependencies: []
 path: ""
 defaultUsername: ""
