@@ -52,10 +52,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  Security fixes: until the first setup is done, API requests from outside the local network or through a reverse proxy are refused, catalog providers can no longer reach local files or the LAN, and API errors no longer expose raw exception text. Standalone mode now reads the season from episode NFOs, season.nfo or the season folder name, wanted search follows the profile's source language, and remux backups restore only onto their original file. Also fixes the Titrari provider, excluded HI/forced subtitles winning, scoring saves and live updates after signing in.
+  Sonarr and Radarr items can now be kept off the Wanted list by tag, series type or monitored status (Settings → Automation → Search & Scan, off by default). Fixes wanted scans failing on installs first set up before 1.19, keeps release groups and episode numbers in TRaSH Guides file names, and logs one line per failing provider instead of a traceback.
+  Hosted LLMs now get only the glossary terms used in each batch, cut-off answers are retried instead of saved, and the Claude Haiku and Gemini presets move to current models.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.21.3
+  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.22.0
 dependencies: []
 path: ""
 defaultUsername: ""
