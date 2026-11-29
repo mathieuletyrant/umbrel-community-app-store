@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  V3X releases with a hybrid v1+v2 .torrent (listings from before 11/09/26) are now found in qBittorrent. qBittorrent with libtorrent 2 files them under their truncated v2 hash, so D3X never saw the add ("le client n'a pas confirmé l'ajout") and recheck and rename did nothing. D3X now maps the v1 hash to the client's own identifier, renamed releases included.
+  Cross-seed now adds V3X listings that hold the same video as your copy in a different shape: an extra or missing .nfo, the .mkv alone instead of a folder, or other file names. D3X maps each file of the V3X torrent onto the file of the same size in your copy, has the client check it, and lets the client download only small extras (.nfo, image, text, subtitle). These releases get their own "Même vidéo" tab.
 
 
-  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.70
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.71
 dependencies: []
 path: ""
 defaultUsername: ""
