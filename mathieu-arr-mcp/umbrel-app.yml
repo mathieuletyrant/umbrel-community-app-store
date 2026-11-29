@@ -7,7 +7,7 @@ name: arr-mcp
 tagline: One MCP server for your whole media stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/bardesss/arr-mcp
-version: "2.6.0"
+version: "2.6.1"
 port: 6061
 description: >-
   arr-mcp is a Model Context Protocol (MCP) server that lets an AI assistant
@@ -64,12 +64,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  arr-mcp can now record Plex plays from a Plex webhook (Plex Pass) the moment
-  Plex counts them as watched, so a film deleted before the next hourly sync
-  keeps its history; music plays are opt-in with ?music=1. The Settings page
-  builds the full webhook URL to paste into Plex.
+  This release refines the SuggestArr tools: history reads stop paging once
+  they have the rows they need, the health check no longer flags fields added
+  by newer SuggestArr versions as faults, and the automation overview returns
+  a shorter, counted summary of its jobs.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#260-2026-11-28
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#261-2026-11-29
 
 dependencies: []
 path: ""
