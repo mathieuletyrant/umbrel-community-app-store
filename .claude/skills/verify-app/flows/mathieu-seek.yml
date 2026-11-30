@@ -7,6 +7,9 @@ logs:
   server: First-run setup code
 steps:
   - goto: /
+  - see: Create the owner account
+  # hydration can reset the first field filled before it
+  - wait: 2000
   - fill: {placeholder: Your name, value: Verify}
   - fill: {placeholder: Email, value: verify@example.com}
   - fill: {placeholder: Password (8+ characters), value: Verify-Seek-1}
