@@ -43,10 +43,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-neutarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-neutarr/gallery-2.jpg
 releaseNotes: >-
-  Fixes the version check picking up stale runtime markers.
+  Sonarr and Radarr hunts now run on their own schedules, and missing-movie hunts
+  respect each movie's minimum availability in Radarr. Fixes Lidarr artist searches,
+  Eros cutoff detection and the missing/upgrade labels in History, and refreshes
+  runtime dependencies.
 
 
-  Full release notes can be found at https://github.com/I-am-PUID-0/NeutArr/releases/tag/1.11.1
+  Full release notes can be found at https://github.com/I-am-PUID-0/NeutArr/releases/tag/1.12.0
 dependencies: []
 path: ""
 defaultUsername: ""
