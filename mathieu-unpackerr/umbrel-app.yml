@@ -7,7 +7,7 @@ name: Unpackerr
 tagline: Extract archived downloads so Radarr, Sonarr and Lidarr can import them
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-unpackerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/unpackerr/unpackerr
-version: "v1.0.1-patch.4"
+version: "v1.1.0"
 port: 5657
 description: >-
   Some releases arrive as .rar, .7z or .zip archives instead of a playable
@@ -39,7 +39,14 @@ repo: https://github.com/Unpackerr/unpackerr
 support: https://github.com/Unpackerr/unpackerr/issues
 gallery: []
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  The general delete delay is gone: each Radarr, Sonarr or Lidarr instance now waits
+  5 minutes before deleting extracted files unless it sets its own delay. Disc images
+  (.img and UDF) extract better, extracted files are written sparse, a single root
+  folder inside an archive is flattened, and a missing RAR or 7z volume is now retried
+  instead of failing. Signing in to the web UI over plain HTTP is fast again.
+
+
+  Full release notes can be found at https://github.com/Unpackerr/unpackerr/releases/tag/v1.1.0
 dependencies: []
 path: ""
 defaultUsername: ""
