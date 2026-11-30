@@ -7,7 +7,7 @@ services:
       APP_PORT: 9705
 
   server:
-    image: iampuid0/neutarr:1.11.1@sha256:c3df05a854c93aac640708e002e8fe85193f73da8406c8a230a5484a342a1107
+    image: iampuid0/neutarr:1.12.0@sha256:29b146a0b731dc10043d8f24542ae6ccb08c430e7d355ac55f83e08982f06427
     environment:
       PUID: 1000
       PGID: 1000
