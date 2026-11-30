@@ -56,7 +56,6 @@ releaseNotes: >-
   The admin UI moves to new components, stops writing settings you didn't change, and shows MCP tool
   errors in the Playground. Malformed or duplicate Host headers are now rejected with a 400.
 
-
   Full release notes can be found at https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0
 dependencies: []
 path: ""
