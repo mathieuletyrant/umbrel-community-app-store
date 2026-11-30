@@ -59,14 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Web notifications (Gotify, ntfy, Apprise and other webhooks) now only go to
-  public HTTPS addresses by default, including destinations saved before the
-  update, and the test button now reports failed deliveries. If your
-  notification server runs on your home network or on this Umbrel, set
-  NOTIFICATIONS_ALLOW_PRIVATE_NETWORKS to true in this app's settings.
+  Usernames can no longer be changed after an account is created: the option
+  is gone from the security settings. The Ryot logo and default avatar are now
+  served from ryot.io.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.0
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.1
 dependencies: []
 path: ""
 defaultUsername: ""
