@@ -7,7 +7,7 @@ name: Open Notebook
 tagline: Private NotebookLM alternative to research your documents and turn them into podcasts
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-open-notebook/icon.png
 # renovate: datasource=docker depName=lfnovo/open_notebook
-version: "1.15.1-patch.4"
+version: "1.16.0"
 port: 8502
 description: >-
   Open Notebook is an open-source, self-hosted alternative to Google's
@@ -50,7 +50,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-open-notebook/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-open-notebook/gallery-2.jpg
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  Podcast episodes can now be downloaded as MP3, adding a single source warns when it looks like
+  one you already have, and insights can be saved as notes from the UI. Docling image descriptions
+  can use your own OpenAI-compatible vision model, set in Settings → Content Processing. Vector and
+  text search return the best matches again, slow requests no longer fail after 30 seconds, and
+  many podcast, chat, source processing and translation fixes. Database migrations run
+  automatically on start.
+
+
+  Full release notes can be found at https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0
 dependencies: []
 path: ""
 defaultUsername: ""

@@ -43,7 +43,7 @@ services:
     restart: on-failure
 
   server:
-    image: lfnovo/open_notebook:1.15.1@sha256:e4e18f12653df5bf48674b7b187c4252be52238b4d706330fd30d9b177b95812
+    image: lfnovo/open_notebook:1.16.0@sha256:c68615cc01ce2c6fc1b57ef368e114bd9dc7eff8ff555f3100e3e9986dc356a6
     restart: on-failure
     depends_on:
       - db
