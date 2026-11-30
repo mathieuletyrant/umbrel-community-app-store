@@ -7,7 +7,7 @@ name: Vaultwarden
 tagline: Bitwarden-compatible password server with encrypted offsite backups
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/icon.png
 # renovate: datasource=docker depName=vaultwarden/server
-version: "1.37.5-patch.1"
+version: "1.37.5-patch.2"
 port: 8189
 description: >-
   Vaultwarden is an unofficial Bitwarden-compatible server for your encrypted
@@ -58,8 +58,7 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/gallery-3.jpg
 releaseNotes: >-
-  Fixes the backup service writing an empty storage configuration, which
-  stopped backups from connecting to the bucket.
+  Updates the backup service to the latest rebuild of its 1.27.3 image.
 dependencies: []
 path: ""
 defaultUsername: ""
