@@ -51,7 +51,13 @@ support: https://github.com/agentgateway/agentgateway/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-agentgateway/gallery-1.jpg
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  MCP sessions now rebuild their upstream connections on each request and can resume on any replica,
+  stdio requests respect their timeout, and OpenAPI-backed targets are checked when the config loads.
+  The admin UI moves to new components, stops writing settings you didn't change, and shows MCP tool
+  errors in the Playground. Malformed or duplicate Host headers are now rejected with a 400.
+
+
+  Full release notes can be found at https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0
 dependencies: []
 path: ""
 defaultUsername: ""
