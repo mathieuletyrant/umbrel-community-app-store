@@ -7,7 +7,7 @@ name: Posterizarr
 tagline: Automated, consistent posters and title cards for Plex
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/fscorrupt/posterizarr
-version: "4.0.5"
+version: "4.0.6"
 port: 8007
 description: >-
   Posterizarr gives your whole Plex library a matching look. It fetches
@@ -54,12 +54,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-2.jpg
 releaseNotes: >-
-  Posterizarr 4.0.5 is a bugfix release. Jellyfin and Emby libraries no longer
-  get Specials (S00) or artwork for missing and virtual episodes, title cards
-  with an empty season or episode number are skipped instead of named S00, and
-  Plex season handling is more robust across all modes.
+  Posterizarr 4.0.6 adds an "Upload to media server" toggle to Asset Title
+  Review, on by default. Turn it off to save regenerated artwork to the asset
+  folder only (for Kometa and other external workflows) instead of uploading it
+  to Plex. With Dynamic Overlays on, the toggle stays locked on.
 
-  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.5
+  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.6
 dependencies: []
 path: ""
 defaultUsername: ""
