@@ -47,10 +47,10 @@ support: https://github.com/scryer-media/weaver/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/gallery-1.jpg
 releaseNotes: >-
-  Weaver 0.17 adds its own BitTorrent client with a qBittorrent-compatible API, but it stays off unless the server is started with WEAVER_TORRENTS=1, so this app keeps working as a Usenet downloader. It also brings DNS profiles per route and proxy, shared bandwidth limits and quotas with usage dashboards, and many fixes for nested archives, RAR sets and PAR2 repair. The database upgrades automatically; the upgrade signs every browser out, so sign in again. Jobs with a file on the unwanted-extension list now delete that file and end Partial instead of failing (change it in Settings to keep the old behaviour).
+  Weaver 0.17.6 makes its BitTorrent client available without an environment variable; torrents still stay off until you turn them on in Settings. RAR and 7z sets that mix stored and compressed files now stream the stored files straight into place, SFV mismatches become a note on the job instead of failing it, and many archive and PAR2 repair fixes land. It also adds an MCP endpoint for API keys (on by default, switch in Settings > Security), terminal themes, and reworks the torrent GraphQL API. The database upgrades automatically.
 
 
-  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.5
+  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.6
 dependencies: []
 path: ""
 defaultUsername: "admin"
