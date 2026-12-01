@@ -7,7 +7,7 @@ name: Scryer
 tagline: A whole *arr stack in one app — movies, series and anime
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scryer/icon.png
 # renovate: datasource=docker depName=ghcr.io/scryer-media/scryer
-version: "0.23.2"
+version: "0.23.3"
 port: 8380
 description: >-
   Scryer replaces Sonarr, Radarr, Prowlarr and Bazarr with a single native
@@ -45,13 +45,10 @@ support: https://github.com/scryer-media/scryer/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scryer/gallery-1.jpg
 releaseNotes: >-
-  Anime titles can follow community seasons instead of official ones, members can report bad files, TorBox is a new download client (beta) and Weaver 0.17.6+ can take torrents. Each user can hide Movies, Series or Anime, and lifecycle rules can act on watch progress.
+  Fixes rules built from a chain of helper rules, such as the TRaSH Guides group reputation rule, which failed in 0.23.2 with "native evaluation nesting exceeds limit 64" and held downloads for review. Rules evaluate as they did in 0.23.1 again. Imports already held for review by this error stay held until imported or dismissed by hand.
 
 
-  Behaviour changes: a release chosen by hand now replaces the library copy even when it isn't better, an added series takes its library's default monitoring, and scheduled scripts read cron names more strictly (a refused schedule shows on the Jobs page). The first start adds new database columns and tables; nothing is removed.
-
-
-  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.23.2
+  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.23.3
 dependencies: []
 path: ""
 defaultUsername: ""
