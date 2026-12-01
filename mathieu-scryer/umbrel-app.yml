@@ -45,13 +45,13 @@ support: https://github.com/scryer-media/scryer/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scryer/gallery-1.jpg
 releaseNotes: >-
-  Imports that copy a file into a library on a CIFS/SMB network mount work again: in 0.23.0 they failed with a permission error and left a 0-byte file behind. The recycle bin again purges files replaced by an upgrade, including entries an earlier version had quarantined.
+  Anime titles can follow community seasons instead of official ones, members can report bad files, TorBox is a new download client (beta) and Weaver 0.17.6+ can take torrents. Each user can hide Movies, Series or Anime, and lifecycle rules can act on watch progress.
 
 
-  On first start, a one-time background pass removes the 0-byte files left in libraries by failed 0.23.0 imports; affected movies or episodes go back up for search after their next scan.
+  Behaviour changes: a release chosen by hand now replaces the library copy even when it isn't better, an added series takes its library's default monitoring, and scheduled scripts read cron names more strictly (a refused schedule shows on the Jobs page). The first start adds new database columns and tables; nothing is removed.
 
 
-  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.23.1
+  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.23.2
 dependencies: []
 path: ""
 defaultUsername: ""
