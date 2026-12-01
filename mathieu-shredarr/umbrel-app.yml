@@ -7,7 +7,7 @@ name: Shredarr
 tagline: Delete it in Jellyfin or Plex, and it's gone everywhere
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shredarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/jimbos-slop-shop/shredarr
-version: "2.4.0"
+version: "2.5.1"
 port: 8188
 description: >-
   When you delete a movie, show, season or episode in Jellyfin or Plex, Shredarr
@@ -50,13 +50,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shredarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shredarr/gallery-4.jpg
 releaseNotes: >-
-  New opt-in setting under Settings → Cleanup behavior: "Clean up leftovers
-  automatically". When Sonarr or Radarr replace a file with an upgrade, the old
-  torrent is queued for cleanup after an hour and removed once its seeding rule
-  is met. Undo now works on leftovers, and the image is built on Python 3.15.
+  A refreshed web UI: tighter spacing across the dashboard, Settings and sign-in,
+  cleaner torrent titles with a Status column saying what happens next and when,
+  the default seeding rule shown as a sentence with an "Edit default rule" button,
+  and a color per app. Click "Waiting to be deleted" to filter the list. The UI no
+  longer loads Google Fonts.
 
 
-  Full release notes can be found at https://github.com/jimbos-slop-shop/shredarr/releases/tag/v2.4.0
+  Full release notes can be found at https://github.com/jimbos-slop-shop/shredarr/releases/tag/v2.5.1
 dependencies: []
 path: ""
 defaultUsername: ""

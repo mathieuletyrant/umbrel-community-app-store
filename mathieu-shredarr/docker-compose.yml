@@ -7,7 +7,7 @@ services:
       APP_PORT: 8089
 
   server:
-    image: ghcr.io/jimbos-slop-shop/shredarr:2.4.0@sha256:238c2a1b98d70fb97ccb190918df5c1871f45364af9dc1a350d79c3ba283a2d1
+    image: ghcr.io/jimbos-slop-shop/shredarr:2.5.1@sha256:31b149f8b1880c3128fea29c0da2cb042fc1d4962709f6f87343274b00a5e5cb
     user: "1000:1000"
     init: true
     environment:
