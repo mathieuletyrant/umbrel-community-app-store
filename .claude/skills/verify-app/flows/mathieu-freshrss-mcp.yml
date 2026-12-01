@@ -1,4 +1,4 @@
-verified: 0.1.0-patch.16 on umbrelOS 2.0.1 (2026-11-24)
+verified: 0.1.0-patch.17 on umbrelOS 2.0.1 (2026-11-30)
 requires: [freshrss]
 headless: true
 setup:

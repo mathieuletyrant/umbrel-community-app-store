@@ -7,7 +7,7 @@ name: agentgateway
 tagline: One MCP endpoint for all your MCP servers, MCP Apps included
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-agentgateway/icon.png
 # renovate: datasource=docker depName=ghcr.io/agentgateway/agentgateway
-version: "1.8.0"
+version: "1.8.0-patch.1"
 port: 15080
 description: >-
   agentgateway is an open-source gateway for AI agents, hosted by the Linux
@@ -54,7 +54,7 @@ releaseNotes: >-
   MCP sessions now rebuild their upstream connections on each request and can resume on any replica,
   stdio requests respect their timeout, and OpenAPI-backed targets are checked when the config loads.
   The admin UI moves to new components, stops writing settings you didn't change, and shows MCP tool
-  errors in the Playground. Malformed or duplicate Host headers are now rejected with a 400.
+  errors in the Playground. Malformed or duplicate Host headers are now rejected with a 400. The nginx sidecar image is updated too.
 
   Full release notes can be found at https://github.com/agentgateway/agentgateway/releases/tag/v1.8.0
 dependencies: []
