@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.10.0"
+version: "3.11.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,11 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The To fix list is now set for the whole home: which fixes it shows is chosen
-  from the iPhone app and shared by every iPhone paired with this Umbrel.
+  Quai now reads each tracker's ratio every hour and shows it on the Home and in
+  the console. In the iPhone app, Upcoming's "Later" section is now split into
+  calendar months.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.10.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.11.0
 dependencies: []
 path: ""
 defaultUsername: ""
