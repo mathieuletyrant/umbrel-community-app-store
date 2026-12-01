@@ -46,7 +46,7 @@ services:
     restart: on-failure
 
   server:
-    image: ghcr.io/agentgateway/agentgateway:v1.7.0@sha256:60216aafb03d37f94e952ff3d51d2f630a65b10ecaebdc0a864882f92610c45b
+    image: ghcr.io/agentgateway/agentgateway:v1.8.0@sha256:705a90611fced7546c14a15fcfbf36b705cf04fb37d1d2f0020c2b14896ceeb7
     user: "1000:1000"
     restart: on-failure
     command: ["-f", "/config/config.yaml"]
