@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/mcp,/mcp/*,/.well-known/*,/oauth2/*"
 
   server:
-    image: ghcr.io/cloeille/picsou-finance:1.3.5@sha256:02a3cca15c802e21f9dce460e21b52806d54e917d06d5faa9eaee35fa5041504
+    image: ghcr.io/cloeille/picsou-finance:1.3.6@sha256:77f356252e852e9db9d263389e3122b5717973d7843a9b145bcc0659229e1c73
     restart: on-failure
     environment:
       TZ: Etc/UTC

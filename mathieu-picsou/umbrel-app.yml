@@ -7,7 +7,7 @@ name: Picsou
 tagline: Track bank accounts, brokerage, crypto and net worth in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/icon.png
 # renovate: datasource=docker depName=ghcr.io/cloeille/picsou-finance
-version: "1.3.5"
+version: "1.3.6"
 port: 8484
 description: >-
   Picsou is a self-hosted personal finance dashboard: bank accounts, livrets,
@@ -64,13 +64,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  A contributors page now sits in Settings → System → About, and every
-  sub-page gets the same Back link. Dates no longer slip back a day east of
-  UTC, foreign-currency transactions, loans and DEGIRO holdings are converted
-  to euros, and the busiest pages make fewer database queries. Many security
-  fixes harden MFA, OAuth2 client registration and session checks.
+  A new Simulations tab under Analysis runs what-if scenarios (market crash,
+  rising rates, inflation, loss of income) on your current wealth. AI
+  categorization no longer needs a separate switch, Enable Banking imports of
+  banks with many accounts no longer stop halfway, and connecting Picsou to
+  claude.ai or to MCP clients using localhost redirects works again.
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.5
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.6
 dependencies: []
 path: ""
 defaultUsername: ""
