@@ -78,12 +78,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai now reads each tracker's ratio every hour and shows it on the Home and in
-  the console. In the iPhone app, Upcoming's "Later" section is now split into
-  calendar months.
+  A line in Quai's Journal can now open its details, starting with a grab's
+  indexer, release name and quality.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.11.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.13.0
 dependencies: []
 path: ""
 defaultUsername: ""
