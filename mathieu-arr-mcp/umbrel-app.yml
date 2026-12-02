@@ -64,10 +64,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Importing a file mapped by hand now works even when Radarr or Sonarr cannot
-  judge it on its own, instead of the import being refused.
+  Playback history no longer breaks on a Plex episode that was deleted and whose
+  history entry lost its title: it is now grouped with its show like the others.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#272-2026-12-02
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#273-2026-12-02
 
 dependencies: []
 path: ""
