@@ -78,11 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A line in Quai's Journal can now open its details, starting with a grab's
-  indexer, release name and quality.
+  The Storage chart now draws the low-disk threshold, so you can see how close
+  each disk is to it. Live Activities on the iPhone now start on APNs broadcast
+  channels, and their end always reaches the phone.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.13.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.14.0
 dependencies: []
 path: ""
 defaultUsername: ""
