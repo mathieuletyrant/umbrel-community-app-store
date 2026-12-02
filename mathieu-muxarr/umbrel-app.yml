@@ -7,7 +7,7 @@ name: Muxarr
 tagline: Strip unwanted audio and subtitle tracks without re-encoding
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/kirovair/muxarr
-version: "0.9.15"
+version: "0.9.16"
 port: 8186
 description: >-
   Muxarr cleans up your media files by removing the audio and subtitle tracks
@@ -56,12 +56,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  A file whose original language isn't known yet keeps all its languages under "Original Language" instead of losing its real soundtrack, and when no audio language is wanted the default track is kept.
-  Files that Sonarr or Radarr replace mid-conversion are left alone, the converted copy is written before the original is removed with the same permissions, and MP4 cover art survives.
-  "Norwegian" in a profile now covers both Bokmål and Nynorsk.
+  A profile's subtitle tab can now keep full and forced subtitles, full only, or forced only.
+  Files can be ignored from their details page or from a library selection, so they are never flagged or queued again, and an "Ignored" filter finds them.
+  When a profile would remove every audio track, the film's own soundtrack is kept rather than a commentary or audio description, and the conversion log says why each track was removed.
+  MP4 track names are no longer lost, and forced, SDH or commentary flags read from a track name survive name standardization.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.15
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.16
 dependencies: []
 path: ""
 defaultUsername: ""
