@@ -1,0 +1,84 @@
+manifestVersion: 1
+id: mathieu-9drive
+storage:
+  dataRoot: data
+category: files
+name: 9Drive
+tagline: All your free cloud storage, in one drive
+icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/icon.png
+version: "1.0.0"
+port: 9420
+description: >-
+  Every Google account comes with 15 GB of free storage, but it is split
+  across accounts and one always fills up first. 9Drive joins them: connect
+  several Google Drive accounts and any S3-compatible bucket (AWS S3,
+  Cloudflare R2, MinIO, Wasabi, Backblaze B2…) and use them as one file
+  manager.
+
+
+  See the combined quota of every account on one dashboard, and let each
+  upload go to an account with room for it: most free space, round-robin or
+  your own priority order. Folders, search, list and grid views, previews,
+  rename, move and bulk actions work like a normal drive. Share files with
+  public links and a built-in viewer, invite other users, and upload from
+  scripts with API keys. Files stream through your Umbrel to your storage,
+  nothing is kept on its disk.
+
+
+  🛠️ SETUP INSTRUCTIONS
+
+
+  1. Open the app and register: the first account becomes the admin. 9Drive
+  has its own login (no Umbrel login in front, so public share links and the
+  upload API work). Once your accounts exist, set ALLOW_REGISTRATION to
+  false in this app's settings in umbrelOS.
+
+  2. S3 buckets are added in Settings → Connected Storage Accounts with
+  their endpoint and keys.
+
+  3. Google Drive needs your own OAuth client (Google Cloud Console → APIs &
+  Services → Credentials → OAuth client ID, type "Web application", with the
+  Google Drive API enabled), entered in Settings → Google OAuth Credentials.
+  Its redirect URI is your 9Drive address followed by
+  `/api/connected-accounts/google/callback` (the one Settings suggests lacks
+  `/api`): enter it in both places.
+  Google only accepts an HTTPS domain (or localhost) there, so Google Drive
+  needs 9Drive behind a domain of your own (Cloudflare Tunnel, reverse
+  proxy); set that address as FRONTEND_URL in this app's settings so share
+  links and Google sign-in come back to it.
+
+
+  Update 9Drive from umbrelOS, not from its own Settings page. The images are
+  built by a community member from the upstream code (amd64 only).
+developer: zenhosta
+website: https://9drive.zenhosta.com
+submitter: Mathieu Le Tyrant
+submission: https://github.com/mathieuletyrant/umbrel-community-app-store/issues/808
+repo: https://github.com/zenhosta/9drive
+support: https://github.com/zenhosta/9drive/issues
+gallery:
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-1.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-2.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-3.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-4.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-5.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-6.jpg
+releaseNotes: ""
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+permissions: []
+environment:
+  - name: ALLOW_REGISTRATION
+    services:
+      - server
+    default: "true"
+    options:
+      - "true"
+      - "false"
+    note: Set to false once your accounts exist, so nobody else can sign up.
+  - name: FRONTEND_URL
+    services:
+      - server
+    note: Only if you open 9Drive from a domain of your own (Cloudflare Tunnel, reverse proxy), e.g. https://drive.example.com. Used for share links and Google sign-in. Leave empty for umbrel.local.

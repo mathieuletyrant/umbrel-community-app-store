@@ -1,0 +1,14 @@
+verified: 1.0.0 on umbrelOS 2.0.1 (2026-12-02)
+timeout: 420
+steps:
+  - goto: /register
+  - see: Create your storage gateway account.
+  - fill: {label: Name, value: Verify}
+  - fill: {label: Email, value: verify@example.com}
+  - fill: {label: Password, value: Verify-9Drive-1}
+  - click: {role: button, name: Create Account}
+  - url: /all-files
+  - see: Folders
+  - goto: /settings
+  - see: Connected Storage Accounts
+  - shot: settings

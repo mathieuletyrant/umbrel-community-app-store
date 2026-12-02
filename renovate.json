@@ -48,6 +48,8 @@
     { "matchPackageNames": ["redis"], "commitMessageTopic": "Redis sidecar" },
     { "matchPackageNames": ["postgres"], "commitMessageTopic": "PostgreSQL sidecar", "allowedVersions": "<19" },
     { "matchPackageNames": ["surrealdb/surrealdb"], "commitMessageTopic": "SurrealDB sidecar", "allowedVersions": "<3" },
+    { "matchPackageNames": ["mysql"], "commitMessageTopic": "MySQL sidecar", "allowedVersions": "<8.5" },
+    { "matchPackageNames": ["ghcr.io/ert11er/9drive-backend", "ghcr.io/ert11er/9drive-frontend"], "commitMessageTopic": "9Drive", "groupName": "9Drive" },
     { "matchPackageNames": ["ghcr.io/samik081/mcp-adguard-home"], "commitMessageTopic": "AdGuard MCP" },
     { "matchPackageNames": ["ghcr.io/agentgateway/agentgateway"], "commitMessageTopic": "agentgateway" },
     { "matchPackageNames": ["ghcr.io/bardesss/arr-mcp"], "commitMessageTopic": "arr-mcp" },
