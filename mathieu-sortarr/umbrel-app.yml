@@ -61,7 +61,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sortarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sortarr/gallery-4.jpg
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  Adds ZXXCLUB support, fixes the Nostradamus connector and removes the obsolete TR4KER one.
+  Ratio protection by tag can now also apply the exclusion tag when a tracker's buffer drops below
+  a threshold, and stat tiers are now set under each tracker, with optional global default tiers.
+  Also hardens security: 2FA tokens and backup codes, captcha hashing, brute-force lockout, stricter
+  HTTP headers and an XSS fix in the Markdown parser.
+
+
+  Full release notes can be found at https://github.com/LRoffic/Sortarr/releases/tag/v1.0.9
 dependencies:
   - prowlarr
 path: ""
