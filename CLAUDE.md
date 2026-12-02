@@ -306,8 +306,11 @@ failure triage.
 
 ## Automated updates
 
-Renovate (Mend GitHub App, `renovate.json`) opens one PR per image bump, with the
-manifest `version:` bumped alongside. Digest-only updates (a rebuild of the same tag:
+Renovate (`renovate.json`) opens one PR per image bump, with the manifest `version:` bumped
+alongside. It runs in this repo's `Renovate` workflow, as the `mathieu-release` GitHub App (key in
+the `RELEASE_APP_PRIVATE_KEY` secret), not the hosted Mend app: hourly, and at once when a release of
+one of the owner's own apps (quai-app's `release` workflow) sends `image-published` after pushing
+its images. Run it by hand from Actions → Renovate → Run workflow. Digest-only updates (a rebuild of the same tag:
 hotio, nginx, postgres sidecars) only come on the 1st of the month, and Renovate leaves their
 branch alone the rest of the month, so the `-patch.N` bump pushed on it isn't wiped by the next
 rebuild. Nothing auto-merges: a Claude routine fires

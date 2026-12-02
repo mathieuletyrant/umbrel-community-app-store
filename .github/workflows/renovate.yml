@@ -1,0 +1,35 @@
+name: Renovate
+
+# Renovate runs here, as the mathieu-release GitHub App, instead of the hosted Mend app: a release of one of the owner's
+# own apps (quai-app's `release` workflow) sends `image-published` once its images are on ghcr.io, and Renovate opens
+# its PR within the minute; the hourly run keeps the other apps' updates coming. Same renovate.json either way.
+on:
+  repository_dispatch:
+    types: [image-published]
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+# One run at a time; a dispatch during a run waits for it, then runs (it may bring the new image).
+concurrency:
+  group: renovate
+  cancel-in-progress: false
+
+jobs:
+  renovate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2.2.2
+        id: app
+        with:
+          app-id: "6021334"
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+
+      - uses: renovatebot/github-action@6ade2f452bcca36cb9f578a9ca21cb1f16894fa5 # v48.0.1
+        with:
+          token: ${{ steps.app.outputs.token }}
+        env:
+          RENOVATE_REPOSITORIES: ${{ github.repository }}
+          RENOVATE_ONBOARDING: "false"
+          RENOVATE_PLATFORM_COMMIT: "enabled"
+          LOG_LEVEL: info
