@@ -1,0 +1,90 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: mathieu-9drive_web_1
+      APP_PORT: 80
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/ert11er/9drive-frontend:latest@sha256:12c5fa14c3fb02d36ef0b7e24f2cdeea534bddab5884b9c024181a2d3eda672a
+    command:
+      - sh
+      - -c
+      - |
+        cat > /etc/nginx/conf.d/default.conf <<'CONF'
+        map $$http_x_forwarded_proto $$drive_proto {
+          ~^(?<first>https?)  $$first;
+          default             http;
+        }
+        server {
+          listen 80;
+          client_max_body_size 5G;
+          resolver 127.0.0.11 valid=10s;
+          set $$upstream http://mathieu-9drive_server_1:4000;
+
+          root /usr/share/nginx/html;
+          index index.html;
+
+          location /api/ {
+            rewrite ^/api/(.*)$$ /$$1 break;
+            proxy_pass $$upstream;
+            proxy_http_version 1.1;
+            proxy_set_header Host $$http_host;
+            proxy_set_header X-Forwarded-Proto $$drive_proto;
+            proxy_set_header X-Forwarded-For $$proxy_add_x_forwarded_for;
+            proxy_request_buffering off;
+            proxy_buffering off;
+            proxy_read_timeout 3600s;
+            proxy_send_timeout 3600s;
+            client_body_timeout 3600s;
+            send_timeout 3600s;
+          }
+
+          location / {
+            try_files $$uri $$uri/ /index.html;
+          }
+        }
+        CONF
+        exec nginx -g 'daemon off;'
+    depends_on:
+      - server
+    restart: on-failure
+
+  server:
+    image: ghcr.io/ert11er/9drive-backend:latest@sha256:b9812c4ccc47625280017dd343f96d9c0ba8cce18ee89d97d1ea60362643f482
+    restart: on-failure
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TZ: Etc/UTC
+      DATABASE_URL: mysql://9drive:9drive@mathieu-9drive_db_1:3306/9drive
+      APP_PORT: 4000
+      FRONTEND_URL: http://${DEVICE_DOMAIN_NAME:-umbrel.local}:9420
+      JWT_ACCESS_SECRET: ${APP_SEED}
+      TOKEN_ENCRYPTION_KEY: ${APP_SEED}
+      ACCESS_TOKEN_TTL_SECONDS: 3600
+      REFRESH_TOKEN_TTL_DAYS: 30
+      MAX_UPLOAD_BYTES: 5368709120
+      ALLOW_REGISTRATION: "true"
+
+  db:
+    image: mysql:8.4.13@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 1m
+    environment:
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      MYSQL_DATABASE: 9drive
+      MYSQL_USER: 9drive
+      MYSQL_PASSWORD: 9drive
+    healthcheck:
+      test: "mysqladmin ping -h 127.0.0.1 --silent"
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/var/lib/mysql
