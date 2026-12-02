@@ -64,11 +64,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Tools now keep in their advertised schema every field a call must pass, so
-  AI clients no longer send incomplete calls that fail. Dependencies were
-  also updated.
+  Importing a file mapped by hand now works even when Radarr or Sonarr cannot
+  judge it on its own, instead of the import being refused.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#271-2026-12-01
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#272-2026-12-02
 
 dependencies: []
 path: ""
