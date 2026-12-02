@@ -42,7 +42,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-3.jpg
 releaseNotes: >-
-  Updates the SuggestArr 3.5.0 image to upstream's latest rebuild of that release.
+  Adds an optional next-season follow-up job (off by default, in Settings → Advanced):
+  it requests the next season of a show when people get close to the end of the
+  current one, and picks up newly announced seasons once they are caught up. TMDb
+  rate limits and unavailable titles are now handled gracefully, and adding a TV show
+  from the watch history search works again.
+
+
+  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.6.0
 dependencies: []
 path: ""
 defaultUsername: ""
