@@ -7,7 +7,7 @@ name: Muxarr
 tagline: Strip unwanted audio and subtitle tracks without re-encoding
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/kirovair/muxarr
-version: "0.9.14"
+version: "0.9.15"
 port: 8186
 description: >-
   Muxarr cleans up your media files by removing the audio and subtitle tracks
@@ -56,12 +56,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  A conversion no longer replaces a file whose source is cut off or damaged.
-  Matroska track flags are read correctly, so AC-3 tracks for impaired listeners no longer need a metadata fix after every conversion, and "Hi-Res" or "Hi-Fi" in a track name is no longer read as hearing impaired.
-  A paused queue stays paused after a restart, and the UI is usable on phones.
+  A file whose original language isn't known yet keeps all its languages under "Original Language" instead of losing its real soundtrack, and when no audio language is wanted the default track is kept.
+  Files that Sonarr or Radarr replace mid-conversion are left alone, the converted copy is written before the original is removed with the same permissions, and MP4 cover art survives.
+  "Norwegian" in a profile now covers both Bokmål and Nynorsk.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.14
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.15
 dependencies: []
 path: ""
 defaultUsername: ""
