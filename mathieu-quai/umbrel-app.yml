@@ -78,12 +78,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The Storage chart now draws the low-disk threshold, so you can see how close
-  each disk is to it. Live Activities on the iPhone now start on APNs broadcast
-  channels, and their end always reaches the phone.
+  On the iPhone, a long metadata label now widens its row instead of wrapping
+  letter by letter in the labels' column. Nothing changes on the Umbrel side.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.14.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.14.1
 dependencies: []
 path: ""
 defaultUsername: ""
