@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.15.0"
+version: "3.15.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,12 +78,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Each iPhone can now arrange its own Home: tiles can be made large or small,
-  moved or hidden. On iOS, touching a chart no longer blocks scrolling or the
-  back swipe. Nothing changes on the Umbrel side.
+  On iOS, swiping back now works from the edge or the middle of a pushed page.
+  Nothing changes on the Umbrel side.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.15.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.15.1
 dependencies: []
 path: ""
 defaultUsername: ""
