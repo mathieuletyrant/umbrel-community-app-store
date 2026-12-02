@@ -1,4 +1,4 @@
-verified: 2.6.0 on umbrelOS 2.0.1 (2026-11-28)
+verified: 2.7.2 on umbrelOS 2.0.1 (2026-12-02)
 requires: [radarr]
 vars:
   RADARR_API_KEY: docker exec radarr_server_1 sed -n 's:.*<ApiKey>\(.*\)</ApiKey>.*:\1:p' /config/config.xml
