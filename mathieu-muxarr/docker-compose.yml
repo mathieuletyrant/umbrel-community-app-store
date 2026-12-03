@@ -7,7 +7,7 @@ services:
       APP_PORT: 8183
 
   server:
-    image: ghcr.io/kirovair/muxarr:0.9.20@sha256:e964b6e0f66369b98f58fbc16649fb70e31f2c6f2867cb61575c58fcf4ed1040
+    image: ghcr.io/kirovair/muxarr:0.9.21@sha256:b6756be9aafce21714139956df2bd9e640ddb8893807d0265147846e0560b18b
     environment:
       - TZ=Etc/UTC
       - PUID=1000
