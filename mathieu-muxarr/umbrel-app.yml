@@ -56,12 +56,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  Batch edit can now remove tracks: each audio and subtitle row has a remove button that drops that track from every matching file, and a file that would be left without audio is skipped.
-  "Apply Profile" in a custom conversion now also clears the names the profile clears and sets the original flag.
-  A custom conversion or batch edit still queued when Sonarr or Radarr replaces the file is no longer applied to the new file.
+  Profiles get a new "Subtitle files" tab: Muxarr can merge the .srt and .ass files next to an MKV into it as subtitle tracks, or write a video's text subtitles out to files next to it and remove them from the video. By default everything stays where it is.
+  Subtitle files next to a video are now listed with its tracks, and a custom conversion can merge one in or write one out.
+  A subtitle file that Muxarr deletes or replaces is kept for 30 days in trash/subtitles in its config folder.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.17
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.18
 dependencies: []
 path: ""
 defaultUsername: ""
