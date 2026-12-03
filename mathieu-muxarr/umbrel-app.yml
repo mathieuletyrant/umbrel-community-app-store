@@ -56,12 +56,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  Profiles get a new "Subtitle files" tab: Muxarr can merge the .srt and .ass files next to an MKV into it as subtitle tracks, or write a video's text subtitles out to files next to it and remove them from the video. By default everything stays where it is.
-  Subtitle files next to a video are now listed with its tracks, and a custom conversion can merge one in or write one out.
-  A subtitle file that Muxarr deletes or replaces is kept for 30 days in trash/subtitles in its config folder.
+  A profile can now be limited to films and shows made in given original languages, so several profiles can share one folder (for example one for English originals, one for French originals, one for everything else).
+  A profile picked on a file's page for a single run is now the one actually used for the conversion, not just for the preview.
+  Profile folders now match on whole names, so a profile on /media/Movies no longer picks up files from /media/Movies4K.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.18
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.19
 dependencies: []
 path: ""
 defaultUsername: ""
