@@ -56,11 +56,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  The original-language filter added in 0.9.19 is now a switch at the bottom of a profile's General tab, "Only for certain original languages"; profiles already using it keep their languages.
-  Batch edit now removes a track when you untick its row, the profile editor's help texts are shorter, and tooltips near the window edge stay on screen.
+  "Save as files" has a new switch, "Keep the region in file names": a Brazilian Portuguese subtitle is then saved as `Movie.pt-BR.srt`, the name Bazarr uses, so Bazarr doesn't download it again. It is off by default.
+  Track name templates no longer leave a loose separator or empty brackets when a placeholder is empty, and a template with `{trackname}` no longer grows the name on every scan.
+  Scans now skip the Samba and Unraid recycle folders.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.20
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.21
 dependencies: []
 path: ""
 defaultUsername: ""
