@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# revolut-auth runs as uid 999 (revoauth), not 1000.
+dir="${APP_DATA_DIR}/data/revolut-profiles"
+mkdir -p "${dir}"
+chown -R 999:999 "${dir}"
