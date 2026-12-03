@@ -56,13 +56,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  A profile's subtitle tab can now keep full and forced subtitles, full only, or forced only.
-  Files can be ignored from their details page or from a library selection, so they are never flagged or queued again, and an "Ignored" filter finds them.
-  When a profile would remove every audio track, the film's own soundtrack is kept rather than a commentary or audio description, and the conversion log says why each track was removed.
-  MP4 track names are no longer lost, and forced, SDH or commentary flags read from a track name survive name standardization.
+  Batch edit can now remove tracks: each audio and subtitle row has a remove button that drops that track from every matching file, and a file that would be left without audio is skipped.
+  "Apply Profile" in a custom conversion now also clears the names the profile clears and sets the original flag.
+  A custom conversion or batch edit still queued when Sonarr or Radarr replaces the file is no longer applied to the new file.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.16
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.17
 dependencies: []
 path: ""
 defaultUsername: ""
