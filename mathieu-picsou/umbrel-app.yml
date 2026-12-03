@@ -7,7 +7,7 @@ name: Picsou
 tagline: Track bank accounts, brokerage, crypto and net worth in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/icon.png
 # renovate: datasource=docker depName=ghcr.io/cloeille/picsou-finance
-version: "1.3.8"
+version: "1.3.8-patch.1"
 port: 8484
 description: >-
   Picsou is a self-hosted personal finance dashboard: bank accounts, livrets,
@@ -18,7 +18,7 @@ description: >-
   Bank accounts sync through Enable Banking (PSD2, 2000+ European banks) or
   SimpleFIN, and BoursoBank, CIC, Crédit Mutuel Épargne Salariale, DEGIRO,
   Natixis Interépargne and Sofidy through connectors built into the app.
-  Trade Republic imports from CSV, Binance and Meria sync with an API key,
+  Trade Republic syncs or imports from CSV, Binance and Meria sync with an API key,
   and BTC, ETH and SOL addresses are tracked on-chain. Prices come from
   CoinGecko and Yahoo Finance, and French property is valued every month from
   open data. Savings goals, budgets, diversification by sector and region, a
@@ -45,8 +45,9 @@ description: >-
 
   The connectors that log in through a browser (BNP Paribas, La Banque
   Postale, Caisse d'Epargne, Banque Populaire, Fortuneo, Amex, Revolut,
-  Bourse Direct, Amundi, Corum) run as separate containers upstream and are
-  not included here.
+  Trade Republic, Bourse Direct, Amundi, Corum) are included too, each in
+  its own small container that starts a browser only while it signs in. A
+  sign-in can use up to 1 GB of memory.
 
 
   MCP: create an access key in Picsou → Settings → Access keys and point
@@ -64,6 +65,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
+  The browser-login connectors now come with the app: BNP Paribas, La Banque Postale,
+  Caisse d'Epargne, Banque Populaire, Fortuneo, Amex, Revolut, Trade Republic, Bourse
+  Direct, Amundi and Corum.
+
+
   Simulations gain a Custom scenario: set a shock per asset class, months without
   income and your monthly savings and expenses. Goals and holdings now open in their
   own page or side drawer, deletions ask for confirmation, and Settings → API & apps
