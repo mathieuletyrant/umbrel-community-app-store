@@ -78,11 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  On iOS, swiping back now works from the edge or the middle of a pushed page.
-  Nothing changes on the Umbrel side.
+  Fixes times that fall in the hour a daylight saving change skips: they now
+  land later, west of UTC as well. The Upcoming list loads about twice as
+  fast. On iOS, the pairing screen now says the app needs a Quai Home.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.15.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.15.2
 dependencies: []
 path: ""
 defaultUsername: ""
