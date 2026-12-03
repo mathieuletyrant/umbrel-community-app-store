@@ -7,7 +7,7 @@ name: Traccar
 tagline: Track phones, cars and GPS devices on your own server
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-traccar/icon.png
 # renovate: datasource=docker depName=traccar/traccar
-version: "6.18.0"
+version: "6.18.1"
 port: 8802
 description: >-
   Traccar is an open source GPS tracking server. It receives the positions of
