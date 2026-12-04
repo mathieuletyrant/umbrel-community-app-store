@@ -16,7 +16,7 @@ steps:
       headers: {content-type: application/json, authorization: "Bearer ${env.server.API_TOKEN}"}
       body: {}
       status: 200
-      contains: '"version":"0.18.0"'
+      contains: '"version":"0.18.1"'
   - http:
       path: /mcp
       method: POST
