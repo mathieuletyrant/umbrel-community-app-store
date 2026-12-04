@@ -65,18 +65,18 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  The browser-login connectors now come with the app: BNP Paribas, La Banque Postale,
-  Caisse d'Epargne, Banque Populaire, Fortuneo, Amex, Revolut, Trade Republic, Bourse
-  Direct, Amundi and Corum.
+  Picsou starts faster, and the Dashboard, Analysis and Goals pages load quicker:
+  changing the dashboard's time range no longer reloads the whole page. The dialog that
+  creates an access key is redesigned, with preset expiry durations.
 
 
-  Simulations gain a Custom scenario: set a shock per asset class, months without
-  income and your monthly savings and expenses. Goals and holdings now open in their
-  own page or side drawer, deletions ask for confirmation, and Settings → API & apps
-  gives one-command MCP setup for Claude Code, Codex and Gemini CLI. Securities history
-  no longer inflates past values after a reverse split, and chart labels are fixed.
+  Fixes: mortgages in a foreign currency are now converted to EUR in the real estate
+  summary, hidden accounts no longer show up in diversification and upcoming dividends,
+  privacy mode hides SCPI share counts and Amex points, and views refresh after a sync
+  or an import. Revoking a connected app now invalidates its OAuth and MCP tokens at
+  once.
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.8
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.9
 dependencies: []
 path: ""
 defaultUsername: ""
