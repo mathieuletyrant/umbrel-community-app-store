@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.15.2"
+version: "3.16.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Fixes times that fall in the hour a daylight saving change skips: they now
-  land later, west of UTC as well. The Upcoming list loads about twice as
-  fast. On iOS, the pairing screen now says the app needs a Quai Home.
+  The console and the iPhone app now say when a newer Quai Home is out. When
+  Quai Cloud refuses a Quai Home, they say which side to update. Settings gain
+  a diagnostics summary to copy when reporting a problem.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.15.2
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.0
 dependencies: []
 path: ""
 defaultUsername: ""
