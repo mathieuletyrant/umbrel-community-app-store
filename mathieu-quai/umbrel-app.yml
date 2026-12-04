@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The console and the iPhone app now say when a newer Quai Home is out. When
-  Quai Cloud refuses a Quai Home, they say which side to update. Settings gain
-  a diagnostics summary to copy when reporting a problem.
+  A fix for the hosted Quai Cloud (cloud.quai.stream) only: it starts again
+  after a change of its settings. Nothing changes for the Quai Home and Quai
+  Cloud running in this app.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.1
 dependencies: []
 path: ""
 defaultUsername: ""
