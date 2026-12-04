@@ -76,6 +76,11 @@ node $V up                          # Bash run_in_background: boots umbrelOS whi
    with no flow still runs: install + containers + HTTP checks count, with a generic shot.
    The run's last line says `proofs on PR #n: k/k uploaded`; anything else means the
    proof isn't on the PR yet (`node $V attach --pr <n>` retries without re-running).
+   A ✅ rewrites the flow's `verified:` line: commit it to the PR branch
+   (`Stamp the <App> flow as verified on <version>`) and push before merging, so
+   `git status` is clean and no separate PR is needed. The proof's hash ignores that
+   line, so the proof stays valid. If the PR got merged without it, open a PR with the
+   stamp alone and merge it yourself once CI is green.
 5. **Fix, don't report.** On a ❌, or when the changelog announces a breaking change,
    fix it on the PR branch and re-run step 4 (up to three runs in all):
    - step can't find its element, new wizard, changed login → flow drift: `explore`,
