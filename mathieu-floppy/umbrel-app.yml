@@ -7,7 +7,7 @@ name: Floppy
 tagline: Track movies, TV, anime, books, games and music in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/icon.png
 # renovate: datasource=docker depName=ghcr.io/dannyvfilms/floppy
-version: "26.11.26"
+version: "26.12.5"
 port: 8743
 description: >-
   Floppy is a self-hosted media tracker and diary for everything you watch,
@@ -65,15 +65,16 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/gallery-4.jpg
 releaseNotes: >-
-  Adds custom rating scales with weighted criteria and half stars, an optional
-  one-way sync of watched history to SIMKL, support for several Jellyfin servers
-  per account, Rotten Tomatoes scores and Trakt links on detail pages, and game
-  controller navigation in the web app. Lists can now hold cast, crew and authors,
-  periodic import schedules can be edited in place, and fixes cover Plex, Jellyfin,
-  Trakt and MyAnimeList imports, TV show status and SQLite responsiveness.
+  Adds watch history import and sync from Tautulli, YouTube history sync, VNDB as
+  a source for visual novels, read-only BookOrbit sync, WeTrakr and ListenBrainz
+  imports, and scheduled MangaBaka imports. The Statistics page gets highlight
+  cards, rankings and drill-downs. Pages and check-ins respond faster on slow
+  disks, slow self-hosted servers get longer timeouts, and fixes cover resume
+  progress on pause, stale Now Playing cards, anime requests and MyAnimeList
+  progress.
 
 
-  Full release notes can be found at https://github.com/dannyvfilms/Floppy/releases/tag/v26.11.26
+  Full release notes can be found at https://github.com/dannyvfilms/Floppy/releases/tag/v26.12.5
 dependencies: []
 path: ""
 defaultUsername: ""
