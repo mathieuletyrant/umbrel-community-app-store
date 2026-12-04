@@ -7,7 +7,7 @@ name: Posterizarr
 tagline: Automated, consistent posters and title cards for Plex
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/fscorrupt/posterizarr
-version: "4.0.7"
+version: "4.0.8"
 port: 8007
 description: >-
   Posterizarr gives your whole Plex library a matching look. It fetches
@@ -54,13 +54,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-2.jpg
 releaseNotes: >-
-  Posterizarr 4.0.7 moves the whole web UI to a more compact layout and
-  redesigns the scheduler with Day, Week, Month and All-Rules views that show
-  overlaps and gaps between runs. Silo gets episode artwork uploads, and the
-  image cropper, folder view and media server images behind a reverse proxy
-  are fixed. The anonymous telemetry now sends a heartbeat every 14 days.
+  Posterizarr 4.0.8 is a small hotfix for the web UI: dropdown menus in the
+  Action Center, Logs and other workspace cards were cut off since 4.0.7 and
+  now open fully.
 
-  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.7
+  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.8
 dependencies: []
 path: ""
 defaultUsername: ""
