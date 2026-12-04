@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-trailarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-trailarr/gallery-4.jpg
 releaseNotes: >-
-  Trailers that TMDB lists for an item now carry a TMDB badge, and "Upgrade To TMDB" now reaches older libraries by offering to monitor their items. The Download dialog picks a profile that matches the item and downloads the link you typed. A copy to another file system that stops part way is retried instead of leaving an empty trailer, Trailarr stops in about a second, and Remove Silence is much faster. Apprise, FastAPI and Angular are updated.
+  You can now put your own tags, such as "Reviewed", on media items, filter a view by tag and manage them in Settings > Tags. A new {video_name} placeholder names a trailer file after its video, so two trailers of one item no longer show as "Movie (2024) 2" in Plex and Jellyfin. H.265 MP4 trailers now play with a picture on Apple devices, and a known video saved with a bad id can be removed. yt-dlp and Apprise are updated.
 
 
-  Full release notes can be found at https://github.com/nandyalu/trailarr/releases/tag/v0.14.3
+  Full release notes can be found at https://github.com/nandyalu/trailarr/releases/tag/v0.14.4
 dependencies: []
 path: ""
 defaultUsername: "admin"
