@@ -7,6 +7,7 @@ logs:
   db: database system is ready to accept connections
 steps:
   - goto: http://${HOST_IP}:7330/register
+  - fill: {css: "#setup_token", value: "${env.server.SETUP_TOKEN}"}
   - fill: {label: Email, exact: true, value: verify@example.com}
   - fill: {label: Username, exact: true, value: verify}
   - fill: {label: Password, exact: true, value: Verify-Scrob-1}

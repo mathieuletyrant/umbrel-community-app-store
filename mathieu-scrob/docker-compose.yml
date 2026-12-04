@@ -19,6 +19,7 @@ services:
       PGID: "1000"
       DATABASE_URL: postgresql+asyncpg://scrob:scrob@mathieu-scrob_db_1:5432/scrob
       SECRET_KEY: ${APP_SEED}
+      SETUP_TOKEN: ${APP_PASSWORD}
       SERVER_URL: http://${DEVICE_DOMAIN_NAME:-umbrel.local}:7330
     extra_hosts:
       - host.docker.internal:host-gateway
