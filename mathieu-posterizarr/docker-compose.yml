@@ -7,7 +7,7 @@ services:
       APP_PORT: 8000
 
   server:
-    image: ghcr.io/fscorrupt/posterizarr:4.0.7@sha256:cce3aa0c25fa1a932605ef9b4640141d35409c0a7bc1111fa0bb8e9790c606f0
+    image: ghcr.io/fscorrupt/posterizarr:4.0.8@sha256:8c7079103f9eafc07cdc9a0a4a9ce4099b1cd14fabeef34172c0bb4877abb74b
     user: "1000:1000"
     restart: on-failure
     extra_hosts:
