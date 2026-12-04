@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   server:
-    image: ghcr.io/mathieuletyrant/lueur:0.23.1@sha256:467b21126bb6ed35773ec701271f552f1e10a29c3d26c043089b287ca3c8b4c2
+    image: ghcr.io/mathieuletyrant/lueur:0.23.2@sha256:3464cf43a8366b34f9eda1b1a602098c8cf2d06b5365e8381ff358c5a488977f
     restart: on-failure
     environment:
       TZ: Etc/UTC
