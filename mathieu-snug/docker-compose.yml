@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/mathieuletyrant/snug:0.22.2@sha256:721888f71e36cda1900ed13baeb16e08a9b3e2b9c731c0d57e69d1aa0d92e241
+    image: ghcr.io/mathieuletyrant/snug:0.22.3@sha256:f286061ff92343158355e9ca0a104faf0a3586e7228fb2630364d97706a863ac
     restart: on-failure
     environment:
       TZ: Etc/UTC
