@@ -7,7 +7,7 @@ name: Scrob
 tagline: Self-hosted tracker for the movies and shows you watch
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/icon.png
 # renovate: datasource=docker depName=bellamy/scrob
-version: "2.41.0"
+version: "2.42.0"
 port: 7330
 description: >-
   Scrob is a self-hosted tracker for the movies and TV shows you watch, a
@@ -59,10 +59,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/gallery-4.jpg
 releaseNotes: >-
-  Creating the first account now asks for a setup token: it is the default password shown by umbrelOS for this app. Existing accounts are not affected. This release also adds a list view for Next Up, Shows and Movies, homepage sections you can reorder or hide, optional spoiler protection for unwatched episodes, history pages per show, season and list, and watchlisted shows on the calendar. Trakt apps now connect without a client secret, and completed episodes no longer show in Next Up.
+  Lists and the watchlist can now remove titles automatically once you watch them (off by default, per list), and removed titles can be restored for seven days. Pages load faster: the session, user and settings lookups run together and TMDB data is served from cache while it refreshes. Fixes a connection buildup towards TMDB, shows the network of TVDB-only shows, and stops the person page and calendar from overflowing on phones.
 
 
-  Full release notes can be found at https://github.com/ellite/scrob/releases/tag/v2.41.0
+  Full release notes can be found at https://github.com/ellite/scrob/releases/tag/v2.42.0
 dependencies: []
 path: ""
 defaultUsername: ""
