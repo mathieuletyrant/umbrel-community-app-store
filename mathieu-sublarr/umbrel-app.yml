@@ -7,7 +7,7 @@ name: Sublarr
 tagline: All-in-one subtitle manager & translator for the *arr stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/abrechen2/sublarr
-version: "1.22.1"
+version: "1.23.0"
 port: 5765
 description: >-
   Sublarr is a self-hosted subtitle manager and LLM translator for anime and
@@ -52,11 +52,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  A short signs-only track can no longer replace a full subtitle: any download or translation that would keep under a quarter of the dialogue of the existing subtitle in the same language is refused, and a manual download that would do so fails with the reason instead of overwriting.
-  The upgrade history now links an upgrade to the previous download in the same language, and react-router is updated for two security advisories.
+  Post-processing webhooks, the Discord notification and the media-server refresh no longer follow redirects, and a provider can no longer point a subtitle download at an address inside your network.
+  A fresh PostgreSQL database no longer crashes at first start when the app and its worker create the tables at the same moment.
+  New API endpoints list subtitles that hold almost no dialogue or stop before half of the video, and can search those episodes again without deleting anything.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.22.1
+  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.23.0
 dependencies: []
 path: ""
 defaultUsername: ""
