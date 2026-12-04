@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/mcp,/mcp/*,/.well-known/*,/oauth2/*"
 
   server:
-    image: ghcr.io/cloeille/picsou-finance:1.3.8@sha256:2fb56fa467b98c52c9bd88e0c987697f20e8ecfb1533cefbd9b2ce184ad80ad0
+    image: ghcr.io/cloeille/picsou-finance:1.3.9@sha256:679fac94b518685533d106bb43402cbda8415680b395eaa49ad5335a4196d9e5
     restart: on-failure
     environment:
       TZ: Etc/UTC
@@ -32,7 +32,7 @@ services:
       - ${APP_DATA_DIR}/data/picsou:/data
 
   amex-auth:
-    image: ghcr.io/cloeille/picsou-finance/amex-auth:1.3.8@sha256:db980ae29700045d0ba58bbe5cbd262761e4443ebe1cb6ec5fb9dbfe641402ab
+    image: ghcr.io/cloeille/picsou-finance/amex-auth:1.3.9@sha256:364f4e855c6cb658537645e4f20f16c4d55f71be181e01c41fec202c22b8a848
     restart: on-failure
     init: true
     mem_limit: 1g
@@ -40,21 +40,21 @@ services:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   amundi-auth:
-    image: ghcr.io/cloeille/picsou-finance/amundi-auth:1.3.8@sha256:2a46d814fc2c30b2de649b633e7c1c8af661ad4299c137fd79429d46f334a5ce
+    image: ghcr.io/cloeille/picsou-finance/amundi-auth:1.3.9@sha256:fc0b0cfb0a62c48b447dc40235b2098641da66475e6dba05979da2f8e8066e73
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   banque-populaire-auth:
-    image: ghcr.io/cloeille/picsou-finance/banque-populaire-auth:1.3.8@sha256:4b9078367c551b2b0380d739b9a2f6c7ccb925b7323987e531473b42d6356fe4
+    image: ghcr.io/cloeille/picsou-finance/banque-populaire-auth:1.3.9@sha256:c056c9d4154b8e928100cffe87a3c584d6a91acd5359ef42d8ce0a58825893a6
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   bnp-auth:
-    image: ghcr.io/cloeille/picsou-finance/bnp-auth:1.3.8@sha256:59a18677db24cff46826a9f3e2290e93a01aedb6bc7cd9b78fe9814c5c721ba1
+    image: ghcr.io/cloeille/picsou-finance/bnp-auth:1.3.9@sha256:c687bf49547140d027efbfed5afa30bd1bf6b16ff7bf430ee6f38bce849b87b1
     restart: on-failure
     init: true
     mem_limit: 1g
@@ -62,42 +62,42 @@ services:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   bourse-direct-auth:
-    image: ghcr.io/cloeille/picsou-finance/bourse-direct-auth:1.3.8@sha256:e43b82bd6fba542af44819668007d327257f0d9e8c6e1fe3d85ecf3217cc5dce
+    image: ghcr.io/cloeille/picsou-finance/bourse-direct-auth:1.3.9@sha256:7da9a6898e94f5634ea908f24dd9f1efa8b8ae57a9acab5df7009055f366e12d
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   caisse-epargne-auth:
-    image: ghcr.io/cloeille/picsou-finance/caisse-epargne-auth:1.3.8@sha256:1a3312075d3437d67fc74b1724c53fd4eefd6fac971ce1b55bbc27511aec818d
+    image: ghcr.io/cloeille/picsou-finance/caisse-epargne-auth:1.3.9@sha256:fbff101131842e4f9d5e5dc4cb2ebb3b67a8f29abaef001e36e5a973b2b9b640
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   corum-auth:
-    image: ghcr.io/cloeille/picsou-finance/corum-auth:1.3.8@sha256:2e6148c5bb86e87f2d31b4cf3453de65c59798ed040a13348349eec625642d8e
+    image: ghcr.io/cloeille/picsou-finance/corum-auth:1.3.9@sha256:9aae48ec731d2caab9da87b049530b9d0f3c95c6a28bccd2efbccdbf5ea1756c
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   fortuneo-auth:
-    image: ghcr.io/cloeille/picsou-finance/fortuneo-auth:1.3.8@sha256:9a75d08d4ff1a4e01e967b1d043536ea6b1f5f025131bf0a9cb22a8605fd6eda
+    image: ghcr.io/cloeille/picsou-finance/fortuneo-auth:1.3.9@sha256:bc2725f7c4907a048e90b206a54cbc8c9210a1e1335b25827c811a2b012cac13
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   lbp-auth:
-    image: ghcr.io/cloeille/picsou-finance/lbp-auth:1.3.8@sha256:1d2a7d7d8e4c8d3214cc0c7fd538f6773c060497172fcc98969bcdf881b859ce
+    image: ghcr.io/cloeille/picsou-finance/lbp-auth:1.3.9@sha256:7790ed5a5c5dfb82412756805115f383601d162a5decebe41aab65c18744cb7f
     restart: on-failure
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   revolut-auth:
-    image: ghcr.io/cloeille/picsou-finance/revolut-auth:1.3.8@sha256:e17674f6cf361738f4374ee0be1fbe5b3f4ca30cfbadb453615f323651e05410
+    image: ghcr.io/cloeille/picsou-finance/revolut-auth:1.3.9@sha256:9fe0a9417d7c5f009d974a1080355ec9a588fbef5c026fae94b441c75ba26148
     restart: on-failure
     init: true
     mem_limit: 1g
@@ -107,7 +107,7 @@ services:
       - ${APP_DATA_DIR}/data/revolut-profiles:/data/revolut-profiles
 
   tr-auth:
-    image: ghcr.io/cloeille/picsou-finance/tr-auth:1.3.8@sha256:3b4d178a20b91b5ba369b56f37a0a0b9b0a5808336e7d8a13417c3b7c3475ffa
+    image: ghcr.io/cloeille/picsou-finance/tr-auth:1.3.9@sha256:ff8ce1c7f012ed7f8e3c7c87476ef8cd777d54f0d29d3d2d5b7e040545179584
     restart: on-failure
     mem_limit: 1g
     environment:
