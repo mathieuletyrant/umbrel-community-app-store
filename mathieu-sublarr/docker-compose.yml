@@ -7,7 +7,7 @@ services:
       APP_PORT: 5765
 
   server:
-    image: ghcr.io/abrechen2/sublarr:1.22.0@sha256:3123c75aaf593b6cefe7b31431dc07156075db96494ee6b0ebc77b33c5cf6975
+    image: ghcr.io/abrechen2/sublarr:1.22.1@sha256:de07c9fbc9bf79bae941fd39aa5f20e1f6cd46263aaf0dbaa99677fed0d7a134
     init: true
     environment:
       - PUID=1000
