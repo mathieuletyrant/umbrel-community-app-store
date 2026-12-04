@@ -53,11 +53,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-lueur/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-lueur/gallery-3.jpg
 releaseNotes: >-
-  HDR10 films are now tone-mapped when lueur analyses them, so their colors
-  on the lights match what you see instead of looking washed out or too dim.
+  Fixes a scan that could delete every analysis of a library when its disk
+  was not mounted, a strip LED that stayed black between two edge zones, and
+  a crash on a damaged analysis file. A library folder no longer also matches
+  folders whose name starts the same (movies and movies-4k). Analyses load
+  faster when a film starts.
 
   Full release notes can be found at
-  https://github.com/mathieuletyrant/lueur/releases/tag/v0.23.1
+  https://github.com/mathieuletyrant/lueur/releases/tag/v0.23.2
 dependencies: []
 path: ""
 defaultUsername: ""
