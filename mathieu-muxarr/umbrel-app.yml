@@ -56,12 +56,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-muxarr/gallery-4.jpg
 releaseNotes: >-
-  "Save as files" has a new switch, "Keep the region in file names": a Brazilian Portuguese subtitle is then saved as `Movie.pt-BR.srt`, the name Bazarr uses, so Bazarr doesn't download it again. It is off by default.
-  Track name templates no longer leave a loose separator or empty brackets when a placeholder is empty, and a template with `{trackname}` no longer grows the name on every scan.
-  Scans now skip the Samba and Unraid recycle folders.
+  A conversion is now refused when the output lost Dolby Vision or HDR data the source had, and the original file stays in place. MP4 files that carried their HDR tag only in the container keep it.
+  Atmos and DTS:X are detected from the stream itself and shown as "TrueHD Atmos", "E-AC-3 Atmos" or "DTS:X"; files already in the library get this after Force on the Library page.
+  The Jellyfin notification has a new switch, "Refresh only the converted file", and `Movie.pt.srt` and `Movie.pt-BR.srt` next to one video are now both merged.
 
 
-  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.21
+  Full release notes can be found at https://github.com/KirovAir/muxarr/releases/tag/v0.9.22
 dependencies: []
 path: ""
 defaultUsername: ""
