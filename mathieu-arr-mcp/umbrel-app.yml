@@ -7,7 +7,7 @@ name: arr-mcp
 tagline: One MCP server for your whole media stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/bardesss/arr-mcp
-version: "2.7.3"
+version: "2.7.4"
 port: 6061
 description: >-
   arr-mcp is a Model Context Protocol (MCP) server that lets an AI assistant
@@ -64,10 +64,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Playback history no longer breaks on a Plex episode that was deleted and whose
-  history entry lost its title: it is now grouped with its show like the others.
+  The tool list now survives MCP bridges that rewrite its schema: the ids of the
+  blocklist, indexer and metadata tools are declared in a form that a strict
+  client, such as Home Assistant's, no longer rejects along with every other tool.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#273-2026-12-02
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#274-2026-12-04
 
 dependencies: []
 path: ""
