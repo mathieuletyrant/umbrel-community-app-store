@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A fix for the hosted Quai Cloud (cloud.quai.stream) only: it starts again
-  after a change of its settings. Nothing changes for the Quai Home and Quai
-  Cloud running in this app.
+  Quai Home reconnects within seconds once Quai Cloud is back from a restart,
+  instead of staying unlinked for a while. Pushes to your iPhones resume sooner
+  after an update or a restart of either half.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.2
 dependencies: []
 path: ""
 defaultUsername: ""
