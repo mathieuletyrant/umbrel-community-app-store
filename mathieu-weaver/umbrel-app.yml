@@ -47,10 +47,10 @@ support: https://github.com/scryer-media/weaver/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/gallery-1.jpg
 releaseNotes: >-
-  Weaver 0.17.6 makes its BitTorrent client available without an environment variable; torrents still stay off until you turn them on in Settings. RAR and 7z sets that mix stored and compressed files now stream the stored files straight into place, SFV mismatches become a note on the job instead of failing it, and many archive and PAR2 repair fixes land. It also adds an MCP endpoint for API keys (on by default, switch in Settings > Security), terminal themes, and reworks the torrent GraphQL API. The database upgrades automatically.
+  Weaver 0.17.7 repairs PAR2 and PAR3 sets by byte columns, so some damaged jobs that used to fail now complete with fewer recovery blocks, and checks sets faster on SSDs. Its memory limits now fit together under the container's memory, a job no longer gets stuck in Verifying when a queue script is set, and older Sonarr and Radarr versions connect to its qBittorrent facade again. Many tunnel and torrent fixes land too. The database upgrades automatically.
 
 
-  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.6
+  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.7
 dependencies: []
 path: ""
 defaultUsername: "admin"
