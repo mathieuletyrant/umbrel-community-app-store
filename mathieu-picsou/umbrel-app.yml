@@ -65,18 +65,19 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  Picsou starts faster, and the Dashboard, Analysis and Goals pages load quicker:
-  changing the dashboard's time range no longer reloads the whole page. The dialog that
-  creates an access key is redesigned, with preset expiry durations.
+  Interactive Brokers now counts the cash in every currency and imports the trade history
+  since each account opened, with a step-by-step Flex Query guide. The CIC connector also
+  logs in to Crédit Mutuel livrets, and a new transaction hook lets an iOS Shortcut book card
+  payments on a manual account. A line with an ISIN is no longer priced through a ticker that
+  could be another listing.
 
 
-  Fixes: mortgages in a foreign currency are now converted to EUR in the real estate
-  summary, hidden accounts no longer show up in diversification and upcoming dividends,
-  privacy mode hides SCPI share counts and Amex points, and views refresh after a sync
-  or an import. Revoking a connected app now invalidates its OAuth and MCP tokens at
-  once.
+  Fixes: the La Banque Postale LDDS and Natixis managed-allocation PERs sync again, IBKR
+  positions without an Account ID go to the right account, securities history follows
+  converted and unlisted lines, and an Enable Banking account switched to manual keeps its
+  last balance. Long lists scroll more smoothly.
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.9
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.10
 dependencies: []
 path: ""
 defaultUsername: ""
