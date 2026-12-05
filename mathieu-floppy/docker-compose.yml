@@ -27,7 +27,7 @@ services:
       - host.docker.internal:host-gateway
 
   redis:
-    image: redis:8.12.0-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
+    image: redis:8.12.1-alpine@sha256:eb37f58646a901dc7727cf448cae36daaefaba79de33b5058dab79aa4c04aefb
     user: "1000:1000"
     restart: on-failure
     command: redis-server --appendonly yes --save "" --maxmemory 256mb --maxmemory-policy volatile-lru
