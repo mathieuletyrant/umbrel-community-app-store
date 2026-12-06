@@ -89,6 +89,12 @@
     { "matchPackageNames": ["ghcr.io/scryer-media/scryer"], "commitMessageTopic": "Scryer" },
     { "matchPackageNames": ["slskd/slskd"], "commitMessageTopic": "slskd" },
     { "matchPackageNames": ["ghcr.io/jimbos-slop-shop/shredarr"], "commitMessageTopic": "Shredarr" },
+    {
+      "matchPackageNames": ["ghcr.io/silo-server/silo-server"],
+      "commitMessageTopic": "Silo",
+      "versioning": "regex:^build-(?<major>\\d+)$",
+      "schedule": ["* 0-5 * * 1"]
+    },
     { "matchPackageNames": ["ghcr.io/jakejarvis/sofa"], "commitMessageTopic": "Sofa" },
     { "matchPackageNames": ["ghcr.io/lroffic/sortarr"], "commitMessageTopic": "Sortarr" },
     { "matchPackageNames": ["mrusse08/soularr"], "commitMessageTopic": "Soularr" },

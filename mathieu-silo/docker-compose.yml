@@ -1,0 +1,32 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: mathieu-silo_server_1
+      APP_PORT: 8080
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: ghcr.io/silo-server/silo-server:build-1897@sha256:8b652b0be194081936889b8ce48d5fc25cd8f71269d376a51170aada75678d07
+    restart: on-failure
+    stop_grace_period: 2m
+    hostname: "${DEVICE_HOSTNAME}"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Etc/UTC
+      PORT: "8080"
+      JF_PORT: "8096"
+      ABS_PORT: "13378"
+      SECRET_KEY: ${APP_SEED}
+      ENABLE_REDIS: "true"
+      ENABLE_MEILISEARCH: "false"
+      POSTGRES_TUNE_MEMORY: 2GB
+    ports:
+      - 8196:8096
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/transcode:/tmp/silo-transcode
+      - ${APP_DATA_DIR}/data/download-artifacts:/tmp/silo-download-artifacts
+      - ${UMBREL_ROOT}/data/storage/downloads:/downloads:ro

@@ -1,0 +1,12 @@
+timeout: 600
+fixtures: [movie, show]
+steps:
+  - goto: /
+  - see: Create the admin account
+  - fill: {css: "#setup-username", value: admin}
+  - fill: {css: "#setup-email", value: verify@example.com}
+  - fill: {css: "#setup-password", value: Verify-Silo-2026}
+  - fill: {css: "#setup-confirm-password", value: Verify-Silo-2026}
+  - click: {css: "button[type=submit]"}
+  - see: Create your profile
+  - shot: setup
