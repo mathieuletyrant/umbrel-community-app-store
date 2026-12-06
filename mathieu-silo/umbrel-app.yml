@@ -7,7 +7,7 @@ name: Silo
 tagline: A modern self-hosted media server that works with Jellyfin apps
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-silo/icon.png
 # renovate: datasource=docker depName=ghcr.io/silo-server/silo-server
-version: "build-1897"
+version: "build-1897-patch.1"
 port: 8193
 description: >-
   Silo is a self-hosted media server for your films and series, built on PostgreSQL and Redis
@@ -28,7 +28,7 @@ description: >-
   ⚙️ RESOURCES
 
 
-  PostgreSQL and Redis run inside the app's single container, with a 2 GB memory budget for
+  PostgreSQL and Redis run inside the app's single container, with a 512 MB memory budget for
   PostgreSQL.
 
 
@@ -64,7 +64,8 @@ repo: https://github.com/Silo-Server/silo-server
 support: https://github.com/Silo-Server/silo-server/issues
 gallery: []
 releaseNotes: >-
-  First version of Silo in this store.
+  PostgreSQL's memory budget goes from 2 GB to 512 MB, plenty for a home library, which frees
+  about 1.5 GB of RAM.
 dependencies: []
 permissions:
   - STORAGE_DOWNLOADS
