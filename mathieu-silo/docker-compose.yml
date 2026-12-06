@@ -22,7 +22,7 @@ services:
       SECRET_KEY: ${APP_SEED}
       ENABLE_REDIS: "true"
       ENABLE_MEILISEARCH: "false"
-      POSTGRES_TUNE_MEMORY: 2GB
+      POSTGRES_TUNE_MEMORY: 512MB
     ports:
       - 8196:8096
     volumes:
