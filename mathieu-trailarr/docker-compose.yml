@@ -7,7 +7,7 @@ services:
       APP_PORT: 7889
 
   trailarr:
-    image: nandyalu/trailarr:0.14.4@sha256:3bfef92f36778070f8e88e8922198a4114b2a7ecdee255b0f1da05405366f8b6
+    image: nandyalu/trailarr:0.14.5@sha256:106230c29adf935a84bd36d7bd1840d470aab7376a5229a8308dbaa3d567146d
     environment:
       - TZ=Etc/UTC
       - PUID=1000
