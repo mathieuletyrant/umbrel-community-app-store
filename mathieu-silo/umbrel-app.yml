@@ -64,8 +64,15 @@ repo: https://github.com/Silo-Server/silo-server
 support: https://github.com/Silo-Server/silo-server/issues
 gallery: []
 releaseNotes: >-
-  PostgreSQL's memory budget goes from 2 GB to 512 MB, plenty for a home library, which frees
-  about 1.5 GB of RAM.
+  About 350 builds since build-1897. Silo now takes nightly backups (optionally to an encrypted
+  S3 bucket), can restore a whole server or chosen parts of it, and backs up its database before
+  each migration. The web app is translated and gains a redesigned player, an "are you still
+  watching" prompt, box sets from TMDB collections and phone-friendly admin pages. The old
+  /api/v1 is retired: older Silo apps or scripts still calling it get 410 Gone and must move to
+  /api/v2 (Jellyfin clients use their own API and are unaffected).
+
+
+  Full release notes can be found at https://github.com/Silo-Server/silo-server/commits/main
 dependencies: []
 permissions:
   - STORAGE_DOWNLOADS
