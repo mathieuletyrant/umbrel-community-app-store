@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.16.5"
+version: "3.16.6"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -79,10 +79,11 @@ support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
   A release for the iPhone app, nothing changes on the server side: Home's
-  tiles now drag properly while the Home is being edited.
+  tiles now drag while the Home is being edited, and pushed pages can be
+  swiped back again.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.5
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.6
 dependencies: []
 path: ""
 defaultUsername: ""
