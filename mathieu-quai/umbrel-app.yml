@@ -79,11 +79,10 @@ support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
   A release for the iPhone app, nothing changes on the server side: Home's
-  tiles can be dragged again in edit mode, and the "to fix", requests and
-  alerts counters stay on one line on Home.
+  tiles now drag properly while the Home is being edited.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.4
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.5
 dependencies: []
 path: ""
 defaultUsername: ""
