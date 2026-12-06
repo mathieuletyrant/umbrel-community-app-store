@@ -7,7 +7,7 @@ name: Silo
 tagline: A modern self-hosted media server that works with Jellyfin apps
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-silo/icon.png
 # renovate: datasource=docker depName=ghcr.io/silo-server/silo-server
-version: "build-1897-patch.1"
+version: "build-2249"
 port: 8193
 description: >-
   Silo is a self-hosted media server for your films and series, built on PostgreSQL and Redis
