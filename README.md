@@ -68,6 +68,7 @@ Companions for Radarr and Sonarr, torrents behind a VPN, watch trackers, live TV
 - 🏠 [**Agregarr**](mathieu-agregarr): Plex Home collections from Trakt, IMDb, Letterboxd, Top 10s…
 - 🎨 [**Posterizarr**](mathieu-posterizarr): consistent posters and title cards for Plex
 - 🏷️ [**Labelarr**](mathieu-labelarr): TMDb keywords → Plex labels
+- 🎬 [**Silo**](mathieu-silo): a modern media server (pre-release) that Jellyfin apps can connect to
 - 📈 [**Tracearr**](mathieu-tracearr): monitoring for Plex, Jellyfin and Emby, with account-sharing detection
 - 💡 [**lueur**](mathieu-lueur): Ambilight for Jellyfin with Philips Hue, no Sync Box · *made here*
 - 🤔 [**SuggestArr**](mathieu-suggestarr): recommendations from your watch history, requested through Seerr
@@ -154,6 +155,7 @@ settings. Apps on your Umbrel reach each other by these addresses (copy them fro
 | Cleanuparr | `http://mathieu-cleanuparr_server_1:11011` | its account settings |
 | Maintainerr | `http://mathieu-maintainerr_server_1:6246` | none |
 | Tracearr | `http://mathieu-tracearr_server_1:3000` | its settings |
+| Silo | `http://mathieu-silo_server_1:8096` (Jellyfin-compatible) | Silo account, or an API key from its settings |
 | slskd | `http://mathieu-slskd_server_1:5030` | its options (`web.authentication.api_keys`) |
 | Byparr | `http://mathieu-byparr_server_1:8191` | none |
 | Shredarr | `http://mathieu-shredarr_server_1:8089` (Jellyfin webhook) | none |

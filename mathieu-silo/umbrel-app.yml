@@ -1,0 +1,74 @@
+manifestVersion: 1
+id: mathieu-silo
+storage:
+  dataRoot: data
+category: media
+name: Silo
+tagline: A modern self-hosted media server that works with Jellyfin apps
+icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-silo/icon.png
+# renovate: datasource=docker depName=ghcr.io/silo-server/silo-server
+version: "build-1897"
+port: 8193
+description: >-
+  Silo is a self-hosted media server for your films and series, built on PostgreSQL and Redis
+  for speed on large libraries. It plays your media in the browser and in its own Apple and
+  Android apps, with direct play, remux or transcoding (VA-API / Quick Sync on Intel), and it
+  speaks the Jellyfin protocol, so Jellyfin apps and tools can connect to it too. Audiobooks,
+  ebooks, podcasts and manga are available as beta library types.
+
+
+  ⚠️ PRE-RELEASE
+
+
+  Silo has no stable release yet: its settings and database can change between builds, and an
+  update cannot be rolled back. Try it next to your current media server rather than in place
+  of it, and back it up before updating.
+
+
+  ⚙️ RESOURCES
+
+
+  PostgreSQL and Redis run inside the app's single container, with a 2 GB memory budget for
+  PostgreSQL.
+
+
+  🛠️ SETUP INSTRUCTIONS
+
+
+  1. Open Silo and create your admin account in the setup wizard.
+
+  2. Add your libraries from the Umbrel's Downloads folder, mounted read-only:
+  /downloads/movies for films, /downloads/shows for series.
+
+  3. Hardware transcoding: when your Umbrel has a GPU, umbrelOS gives it to Silo automatically.
+  Choose VA-API (Intel / AMD) with the device /dev/dri/renderD128, or NVENC (NVIDIA), in
+  Silo's playback settings.
+
+
+  📺 JELLYFIN APPS
+
+
+  Point a Jellyfin app (Swiftfin, Jellyfin for Android TV, Infuse…) at
+  http://umbrel.local:8196, or your Umbrel's IP with port 8196, and sign in with your Silo
+  account. Other apps on the Umbrel reach the same Jellyfin-compatible address at
+  http://mathieu-silo_server_1:8096.
+
+
+  Silo has its own accounts, so the Umbrel login is not in front of it: its apps sign in
+  directly.
+developer: Silo Media
+website: https://siloserver.org
+submitter: Mathieu Le Tyrant
+submission: https://github.com/Silo-Server/silo-server
+repo: https://github.com/Silo-Server/silo-server
+support: https://github.com/Silo-Server/silo-server/issues
+gallery: []
+releaseNotes: >-
+  First version of Silo in this store.
+dependencies: []
+permissions:
+  - STORAGE_DOWNLOADS
+  - GPU
+path: ""
+defaultUsername: ""
+defaultPassword: ""
