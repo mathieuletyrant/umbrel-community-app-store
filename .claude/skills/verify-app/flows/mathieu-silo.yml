@@ -1,3 +1,4 @@
+verified: build-2249 on umbrelOS 2.0.1 (2026-12-06)
 timeout: 600
 fixtures: [movie, show]
 steps:
@@ -8,5 +9,5 @@ steps:
   - fill: {css: "#setup-password", value: Verify-Silo-2026}
   - fill: {css: "#setup-confirm-password", value: Verify-Silo-2026}
   - click: {css: "button[type=submit]"}
-  - see: Create your profile
+  - see: Name your server
   - shot: setup
