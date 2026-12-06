@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.16.2"
+version: "3.16.3"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai Home reconnects within seconds once Quai Cloud is back from a restart,
-  instead of staying unlinked for a while. Pushes to your iPhones resume sooner
-  after an update or a restart of either half.
+  Live Activities on your iPhone keep updating when Apple briefly throttles
+  pushes: Quai Cloud now holds the refused updates instead of resending them at
+  once, and download progress is pushed every 30 seconds.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.2
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.3
 dependencies: []
 path: ""
 defaultUsername: ""
