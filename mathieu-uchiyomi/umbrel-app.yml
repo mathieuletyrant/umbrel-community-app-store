@@ -61,7 +61,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
-releaseNotes: ""
+releaseNotes: >-
+  Health no longer flags the one-page chapters of web comics that are always posted as single images,
+  a Double spread now zooms and pans as one picture, and Discover's Newest wall keeps loading past five pages.
+  Blocking a translation group can now remove its downloaded chapters, and uploaded series are no longer watched for updates.
+
+
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.110.0
 dependencies: []
 path: ""
 defaultUsername: ""
