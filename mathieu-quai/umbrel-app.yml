@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai Home reconnects within seconds once Quai Cloud is back from a restart,
-  instead of staying unlinked for a while. Pushes to your iPhones resume sooner
-  after an update or a restart of either half.
+  Live Activities on your iPhone keep updating when Apple briefly throttles
+  pushes: Quai Cloud now holds the refused updates instead of resending them at
+  once, and download progress is pushed every 30 seconds.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.2
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.16.3
 dependencies: []
 path: ""
 defaultUsername: ""
