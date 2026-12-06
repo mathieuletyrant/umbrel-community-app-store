@@ -14,7 +14,7 @@ name: Uchiyomi
 tagline: Self-hosted manga server that downloads new chapters too
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/icon.png
 # renovate: datasource=docker depName=ghcr.io/angelosha/uchiyomi
-version: "0.109.0"
+version: "0.110.0"
 port: 8110
 description: >-
   Uchiyomi is a manga, manhwa and webtoon server that also downloads. It serves the CBZ, CBR,
@@ -61,7 +61,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
-releaseNotes: ""
+releaseNotes: >-
+  Health no longer flags the one-page chapters of web comics that are always posted as single images,
+  a Double spread now zooms and pans as one picture, and Discover's Newest wall keeps loading past five pages.
+  Blocking a translation group can now remove its downloaded chapters, and uploaded series are no longer watched for updates.
+
+
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.110.0
 dependencies: []
 path: ""
 defaultUsername: ""
