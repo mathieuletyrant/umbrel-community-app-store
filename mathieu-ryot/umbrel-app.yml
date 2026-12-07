@@ -59,12 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Usernames can no longer be changed after an account is created: the option
-  is gone from the security settings. The Ryot logo and default avatar are now
-  served from ryot.io.
+  Security fix: custom exercises, media items, people and groups can now only
+  be read by the user who created them. Before, anyone who knew such an item's
+  ID, even without logging in, could read its details.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.1
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.2
 dependencies: []
 path: ""
 defaultUsername: ""
