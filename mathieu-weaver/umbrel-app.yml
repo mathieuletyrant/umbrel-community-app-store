@@ -47,10 +47,10 @@ support: https://github.com/scryer-media/weaver/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/gallery-1.jpg
 releaseNotes: >-
-  Weaver 0.17.7 repairs PAR2 and PAR3 sets by byte columns, so some damaged jobs that used to fail now complete with fewer recovery blocks, and checks sets faster on SSDs. Its memory limits now fit together under the container's memory, a job no longer gets stuck in Verifying when a queue script is set, and older Sonarr and Radarr versions connect to its qBittorrent facade again. Many tunnel and torrent fixes land too. The database upgrades automatically.
+  Weaver 0.17.8 can link VPN provider accounts (Proton VPN, Mullvad, NordVPN, AirVPN and others) and turn their servers into WireGuard proxies, and torrents, their folders and files can now be renamed from the job page or the qBittorrent facade. An NZB can resume from a folder of files downloaded before, and the web UI is laid out for phones. The database upgrades automatically.
 
 
-  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.7
+  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.8
 dependencies: []
 path: ""
 defaultUsername: "admin"
