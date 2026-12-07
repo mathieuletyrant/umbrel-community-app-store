@@ -78,13 +78,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Free up space now groups each title's torrents (with their cross-seeds)
-  under one entry, and a title it removes shows as a mark on the disk
-  readings, so you can see where the room came from. The Storage page reads
-  correctly again.
+  Free up space's cross-seeds now unfold the way an activity does, and the
+  marks of a removal only appear on the apps that read them.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.20.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.20.1
 dependencies: []
 path: ""
 defaultUsername: ""
