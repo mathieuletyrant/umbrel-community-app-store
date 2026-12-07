@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.17.0"
+version: "3.18.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,11 +78,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Each tracker's bonus points are now kept with its ratio readings. Testing
-  an alert again on a Prowlarr proxy now runs that proxy's health check.
+  Trackers now have Ratio and Bonus points tabs, with a chart showing how each
+  tracker's bonus points evolve over time.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.17.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.18.0
 dependencies: []
 path: ""
 defaultUsername: ""
