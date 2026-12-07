@@ -78,11 +78,10 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Free up space's cross-seeds now unfold the way an activity does, and the
-  marks of a removal only appear on the apps that read them.
+  Free up space now shows each title's poster.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.20.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.21.0
 dependencies: []
 path: ""
 defaultUsername: ""
