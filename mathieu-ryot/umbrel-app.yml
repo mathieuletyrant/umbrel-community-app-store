@@ -7,7 +7,7 @@ name: Ryot
 tagline: Track the movies, shows, books, games and workouts of your life in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/icon.png
 # renovate: datasource=docker depName=ghcr.io/ignisda/ryot
-version: "10.6.1"
+version: "10.6.2"
 port: 8010
 description: >-
   Ryot ("Roll Your Own Tracker") keeps track of everything you watch, read,
@@ -59,12 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Usernames can no longer be changed after an account is created: the option
-  is gone from the security settings. The Ryot logo and default avatar are now
-  served from ryot.io.
+  Security fix: custom exercises, media items, people and groups can now only
+  be read by the user who created them. Before, anyone who knew such an item's
+  ID, even without logging in, could read its details.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.1
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.2
 dependencies: []
 path: ""
 defaultUsername: ""
