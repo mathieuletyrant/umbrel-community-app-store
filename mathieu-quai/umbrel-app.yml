@@ -78,13 +78,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Free up space is now worked out in the background every 15 minutes, so the
-  page shows its result at once instead of computing it on open. Indexer alerts
-  now only read Prowlarr, since Radarr 7 and Sonarr 4 no longer have an indexer
-  status endpoint.
+  The requests waiting, the To fix list and Upcoming are now worked out in the
+  background (every minute, or every 5 minutes for Upcoming), so they open at
+  once and change less abruptly. Free up space shows seed time, and keeps a
+  silent service's titles while saying since when it stopped answering; the
+  Storage tile shows what is only seeding. Notifications now say why in a few
+  words and name titles rather than releases.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.23.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.24.0
 dependencies: []
 path: ""
 defaultUsername: ""
