@@ -80,3 +80,4 @@ services:
       QUAI_QBITTORRENT_USERNAME: admin
     volumes:
       - ${APP_DATA_DIR}/data/home:/data
+      - ${UMBREL_ROOT}/data/storage/downloads:/downloads:ro
