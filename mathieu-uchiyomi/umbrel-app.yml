@@ -14,7 +14,7 @@ name: Uchiyomi
 tagline: Self-hosted manga server that downloads new chapters too
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/icon.png
 # renovate: datasource=docker depName=ghcr.io/angelosha/uchiyomi
-version: "0.110.0"
+version: "0.111.0"
 port: 8110
 description: >-
   Uchiyomi is a manga, manhwa and webtoon server that also downloads. It serves the CBZ, CBR,
