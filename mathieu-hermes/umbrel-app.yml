@@ -58,10 +58,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  Bug-fix release: Telegram topics and streamed previews, session /resume and /handoff handling, approvals bound to the right sender in shared chats, and sessions saved without a provider now reopen on the right model.
+  Hermes 1.0: a redesigned dashboard, an Inbox for scheduled-job results, a /mcp picker to manage MCP servers and tools, automatic prompt-cache lifetime, and subagents that can be resumed and no longer have a step cap by default. Dashboard chats now run in the gateway (set dashboard.sessions to legacy for the old behaviour), /reload-mcp and /reload-skills became /reload mcp and /reload skills, and generic webhooks must now send the X-Webhook-Signature-V2 and X-Webhook-Timestamp headers. Feishu, DingTalk, WeCom, QQ Bot, Weixin and Yuanbao moved to plugins, and existing setups are migrated automatically.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
 dependencies: []
 path: ""
 defaultUsername: "admin"
