@@ -56,14 +56,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-4.jpg
 releaseNotes: >-
-  A bug-fix release. The top-tags report now shows real co-occurring tags
-  instead of placeholder ones, and the bootstrap profile tool no longer
-  advertises a project scope that did nothing. With the hybrid (Cloudflare)
-  backend, a memory deleted locally is no longer brought back by the cloud
-  copy.
+  A bug-fix release. Refused MCP tool calls (unknown tool, local-only tool over
+  HTTP) are now reported as errors instead of successes, an invalid
+  `tag_match` value is rejected instead of silently matching any tag, and a
+  memory whose metadata carried its own `content_hash` no longer shows the
+  wrong hash in search results.
 
 
-  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.2.2
+  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.3.0
 dependencies: []
 path: ""
 defaultUsername: mcp
