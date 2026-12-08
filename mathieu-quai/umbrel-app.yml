@@ -86,7 +86,8 @@ dependencies: []
 path: ""
 defaultUsername: ""
 deterministicPassword: true
-permissions: []
+permissions:
+  - STORAGE_DOWNLOADS
 environment:
   - name: QUAI_CLOUD_URL
     services:
