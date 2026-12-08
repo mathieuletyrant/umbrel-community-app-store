@@ -7,7 +7,7 @@ name: Chaptarr
 tagline: Ebook and audiobook manager — the Readarr successor
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-chaptarr/icon.png
 # renovate: datasource=docker depName=robertlordhood/chaptarr
-version: "0.9.1000-patch.1"
+version: "0.9.1001"
 port: 8790
 description: >-
   Chaptarr is a re-work of the retired Readarr that manages ebooks and
@@ -42,4 +42,12 @@ support: https://hub.docker.com/r/robertlordhood/chaptarr
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-chaptarr/gallery-1.jpg
 releaseNotes: >-
-  Updates the Chaptarr 0.9.1000 image to upstream's latest rebuild of that release.
+  Seerr and other apps connected through Chaptarr now see books you already have as complete, the
+  API returns each book's last search time, and audio tag writing (off by default) gains series
+  tags, embedded cover art and a length check that skips mismatched files. The book list, author
+  list and Wanted are faster on large libraries (the first start after updating builds new database
+  indexes, which can take a while on very large libraries), with fixes for MyAnonaMouse, Calibre,
+  OIDC login loops, PostgreSQL ID counters and hardlinked imports.
+
+
+  Full release notes can be found at https://github.com/Chaptarr/chaptarr/releases/tag/v0.9.1001
