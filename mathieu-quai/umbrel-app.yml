@@ -78,15 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The requests waiting, the To fix list and Upcoming are now worked out in the
-  background (every minute, or every 5 minutes for Upcoming), so they open at
-  once and change less abruptly. Free up space shows seed time, and keeps a
-  silent service's titles while saying since when it stopped answering; the
-  Storage tile shows what is only seeding. Notifications now say why in a few
-  words and name titles rather than releases.
+  The iPhone app now follows the phone's light or dark appearance. Nothing
+  changes on the Umbrel side: this release keeps the server in step with the
+  app's version.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.24.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.25.0
 dependencies: []
 path: ""
 defaultUsername: ""
