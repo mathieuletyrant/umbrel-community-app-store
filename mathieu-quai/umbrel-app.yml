@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.25.1"
+version: "3.26.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,12 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  In the iPhone app, sheets now use the system's own navigation bar and close
-  button. Nothing changes on the Umbrel side: this release keeps the server in
-  step with the app's version.
+  In the iPhone app, the Home tiles now share one consistent design. Nothing
+  changes on the Umbrel side: this release keeps the server in step with the
+  app's version.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.25.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.26.0
 dependencies: []
 path: ""
 defaultUsername: ""
