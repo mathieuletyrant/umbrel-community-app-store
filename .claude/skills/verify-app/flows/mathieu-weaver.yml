@@ -1,4 +1,4 @@
-verified: 0.17.8 on umbrelOS 2.0.1 (2026-12-07)
+verified: 0.17.9 on umbrelOS 2.0.1 (2026-12-08)
 steps:
   - goto: /
   - fill: {label: Username, value: admin}

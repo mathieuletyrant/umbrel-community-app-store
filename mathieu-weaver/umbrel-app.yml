@@ -7,7 +7,7 @@ name: Weaver
 tagline: Usenet downloader with built-in repair and extraction
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/icon.png
 # renovate: datasource=docker depName=ghcr.io/scryer-media/weaver
-version: "0.17.8"
+version: "0.17.9"
 port: 9390
 description: >-
   Weaver is a self-hosted Usenet downloader written in Rust. Downloading,
@@ -47,10 +47,10 @@ support: https://github.com/scryer-media/weaver/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/gallery-1.jpg
 releaseNotes: >-
-  Weaver 0.17.8 can link VPN provider accounts (Proton VPN, Mullvad, NordVPN, AirVPN and others) and turn their servers into WireGuard proxies, and torrents, their folders and files can now be renamed from the job page or the qBittorrent facade. An NZB can resume from a folder of files downloaded before, and the web UI is laid out for phones. The database upgrades automatically.
+  Weaver 0.17.9 is a bug-fix release. Cancelling several downloads at once no longer deletes the files of the torrents among them unless you tick the new option, removing a Usenet download from the detail panel asks for confirmation, and the panel now closes with its button, Escape or a second click. A password in an NZB's file name no longer appears in the job's name or folder.
 
 
-  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.8
+  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.9
 dependencies: []
 path: ""
 defaultUsername: "admin"
