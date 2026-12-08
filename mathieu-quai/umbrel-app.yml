@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.21.0"
+version: "3.22.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,10 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Free up space now shows each title's poster.
+  Free up space now tells which titles only seed from the disk: when a download's
+  files are no longer hardlinked into the library, deleting it frees the space
+  without touching what you watch.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.21.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.22.0
 dependencies: []
 path: ""
 defaultUsername: ""
