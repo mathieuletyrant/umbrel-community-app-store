@@ -78,12 +78,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Free up space now tells which titles only seed from the disk: when a download's
-  files are no longer hardlinked into the library, deleting it frees the space
-  without touching what you watch.
+  Free up space is now worked out in the background every 15 minutes, so the
+  page shows its result at once instead of computing it on open. Indexer alerts
+  now only read Prowlarr, since Radarr 7 and Sonarr 4 no longer have an indexer
+  status endpoint.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.22.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.23.0
 dependencies: []
 path: ""
 defaultUsername: ""
