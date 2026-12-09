@@ -7,7 +7,7 @@ name: Ryot
 tagline: Track the movies, shows, books, games and workouts of your life in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/icon.png
 # renovate: datasource=docker depName=ghcr.io/ignisda/ryot
-version: "10.6.4"
+version: "10.6.5"
 port: 8010
 description: >-
   Ryot ("Roll Your Own Tracker") keeps track of everything you watch, read,
@@ -59,12 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Ryot Pro keys are now verified through ryot.io instead of contacting the
-  licensing service directly from your server. Only the Pro key is sent, and
-  nothing changes for the community version.
+  Security fix: collection recommendations are now only shown to members of
+  that collection, so other users can no longer read recommendations from a
+  collection they don't belong to.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.4
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.5
 dependencies: []
 path: ""
 defaultUsername: ""
