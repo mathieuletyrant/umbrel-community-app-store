@@ -54,11 +54,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-2.jpg
 releaseNotes: >-
-  Posterizarr 4.0.8 is a small hotfix for the web UI: dropdown menus in the
-  Action Center, Logs and other workspace cards were cut off since 4.0.7 and
-  now open fully.
+  Posterizarr 4.0.9 adds a MediUX set browser with a saved set library, an
+  importer for ThePosterDB set ZIP downloads, and optional 1:1 square art.
+  Apprise and Telegram notifications now carry artwork and full run summaries,
+  and fixes land for Jellyfin/Emby requests, Plex custom agent IDs, manual
+  season titles and custom dynamic overlay previews.
 
-  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.8
+  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.9
 dependencies: []
 path: ""
 defaultUsername: ""
