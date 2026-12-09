@@ -62,13 +62,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
 releaseNotes: >-
-  MangaDex covers load again, the reader can turn pages without the animation, and a zoomed webtoon
-  can be dragged sideways. A chapter downloaded during a library scan now shows up at once, and the
-  Admin stats and Art tab load faster on large libraries.
-  The embedded database is now sized to the machine's memory instead of PostgreSQL's small defaults.
+  A maintenance release: Keiyoushi extensions install again in Uchiyomi's separate extension engine,
+  which now runs a patched Suwayomi image. This Umbrel app doesn't run that engine, so nothing
+  changes for the manga server itself.
 
 
-  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.111.0
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.111.1
 dependencies: []
 path: ""
 defaultUsername: ""
