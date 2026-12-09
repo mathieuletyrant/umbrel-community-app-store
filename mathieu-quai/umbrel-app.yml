@@ -78,12 +78,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  "For you" now draws its suggestions from what the household actually watches
-  in Jellyfin, and shows a fresh selection on each visit. A title's page can
-  play its trailer, and people's filmographies list their latest work first.
+  A season's page now lists all of its episodes. The "For you" rows and its
+  home screen tile get a tidier layout.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.28.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.29.0
 dependencies: []
 path: ""
 defaultUsername: ""
