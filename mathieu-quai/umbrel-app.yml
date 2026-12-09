@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.27.0"
+version: "3.28.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,15 +78,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Title pages now show cast and crew, people's pages, where to watch and
-  recommendations from Seerr, and a new "For you" section suggests titles based
-  on your library. Search can add titles straight to Radarr and Sonarr (now, for
-  later, or a series' next seasons). The Library gains search, sorting and cards,
-  and a title's page lists its files and seasons with a Search now button. Quai
-  Home and the iPhone app are faster and lighter.
+  "For you" now draws its suggestions from what the household actually watches
+  in Jellyfin, and shows a fresh selection on each visit. A title's page can
+  play its trailer, and people's filmographies list their latest work first.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.27.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.28.0
 dependencies: []
 path: ""
 defaultUsername: ""
