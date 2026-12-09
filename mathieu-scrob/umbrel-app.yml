@@ -59,10 +59,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/gallery-4.jpg
 releaseNotes: >-
-  Lists and the watchlist can now remove titles automatically once you watch them (off by default, per list), and removed titles can be restored for seven days. Pages load faster: the session, user and settings lookups run together and TMDB data is served from cache while it refreshes. Fixes a connection buildup towards TMDB, shows the network of TVDB-only shows, and stops the person page and calendar from overflowing on phones.
+  Episodes can be marked watched up to a given one in a single step from the history. Plex webhooks now respect the "Libraries to sync" selection, Emby syncs play counts and last-played dates and reads the right user from its webhooks, and Kodi matches title-only episodes to the show you already have. Also fixes Trakt sign-in, rating posters on detail and request pages, the public profile failing on empty genre lists, and next-up showing episodes that haven't aired yet; device sign-in tokens get a read-only scope.
 
 
-  Full release notes can be found at https://github.com/ellite/scrob/releases/tag/v2.42.0
+  Full release notes can be found at https://github.com/ellite/scrob/releases/tag/v2.43.0
 dependencies: []
 path: ""
 defaultUsername: ""
