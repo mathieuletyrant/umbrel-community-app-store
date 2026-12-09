@@ -42,10 +42,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/gallery-4.jpg
 releaseNotes: >-
-  TV show collections get a configurable overlay scope to cut processing time, and movie rules can now use TMDB franchise properties. Adds Romanian, fixes the UI and unknown API routes when a base path is set, and replaces the outbound request retry library. The database gains a column on first start, applied automatically.
+  Adds a "Remaining disk space (%)" rule for Radarr and Sonarr, and collection deletes can now be repeated on additional Radarr/Sonarr servers. Radarr's "unmonitor and delete" action works again, PGP-encrypted email is fixed, and several trash, playlist and Jellyfin episode fixes land. The database gains a column on first start, applied automatically.
 
 
-  Full release notes can be found at https://github.com/Maintainerr/Maintainerr/releases/tag/v3.33.0
+  Full release notes can be found at https://github.com/Maintainerr/Maintainerr/releases/tag/v3.34.0
 dependencies: []
 path: ""
 defaultUsername: ""
