@@ -78,12 +78,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  In the iPhone app, Upcoming's "This week" section now ends on Sunday. Nothing
-  changes on the Umbrel side: this release keeps the server in step with the
-  app's version.
+  Title pages now show cast and crew, people's pages, where to watch and
+  recommendations from Seerr, and a new "For you" section suggests titles based
+  on your library. Search can add titles straight to Radarr and Sonarr (now, for
+  later, or a series' next seasons). The Library gains search, sorting and cards,
+  and a title's page lists its files and seasons with a Search now button. Quai
+  Home and the iPhone app are faster and lighter.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.26.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.27.0
 dependencies: []
 path: ""
 defaultUsername: ""
