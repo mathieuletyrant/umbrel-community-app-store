@@ -57,7 +57,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  The media library now warns when the library's qBittorrent client appends
+  ".!qB" to incomplete files: without links, qBittorrent can rename the stored
+  files during a recheck, so Plex or Jellyfin think they were deleted. The
+  warning says which qBittorrent option to untick.
+
+
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.72
 dependencies: []
 path: ""
 defaultUsername: ""
