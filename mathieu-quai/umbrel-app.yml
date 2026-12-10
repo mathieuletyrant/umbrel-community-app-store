@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.29.0"
+version: "3.30.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,11 +78,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A season's page now lists all of its episodes. The "For you" rows and its
-  home screen tile get a tidier layout.
+  For you's ideas can now be swiped: right to add one, left to mark it already
+  seen or not interested. A long press lists the titles an idea comes from, to
+  set one aside so no more ideas come from it, until it is brought back from
+  the list under the ideas. Other ideas now scrolls back to the top and greys
+  the rows while the new ones load.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.29.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.30.0
 dependencies: []
 path: ""
 defaultUsername: ""
