@@ -13,13 +13,11 @@ services:
     stop_grace_period: 1m
     volumes:
       - ${APP_DATA_DIR}/data/hermes:/opt/data
+      - ${APP_DATA_DIR}/data/managed:/etc/hermes:ro
     environment:
       TZ: Etc/UTC
       HERMES_UID: "1000"
       HERMES_GID: "1000"
-      HERMES_DASHBOARD: "1"
-      HERMES_DASHBOARD_HOST: "0.0.0.0"
-      HERMES_DASHBOARD_PORT: "9119"
       HERMES_DASHBOARD_BASIC_AUTH_USERNAME: "admin"
       HERMES_DASHBOARD_BASIC_AUTH_PASSWORD: ${APP_PASSWORD}
       HERMES_DASHBOARD_BASIC_AUTH_SECRET: ${APP_SEED}

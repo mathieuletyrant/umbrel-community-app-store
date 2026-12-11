@@ -7,18 +7,18 @@ name: Hermes Agent
 tagline: The self-improving AI agent, reachable from your phone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/icon.png
 # renovate: datasource=docker depName=nousresearch/hermes-agent
-version: "1.0.1"
+version: "1.0.1-patch.1"
 port: 18791
 description: >-
   Hermes Agent by Nous Research is an AI agent that gets better the more you
   use it: it writes its own skills, remembers your preferences across
   sessions, runs scheduled tasks, browses the web, drives a terminal and talks
-  to MCP servers. Chat with it from its web dashboard, from Telegram, Discord,
+  to MCP servers. Chat with it from its web app, from Telegram, Discord,
   Signal and other messaging apps, or from your phone.
 
 
   This version runs the official Hermes image as Nous publishes it, with
-  Hermes's own dashboard and login, so the same address works from a browser,
+  Hermes's own Webapp and login, so the same address works from a browser,
   Hermes Desktop and mobile clients. Its OpenAI-compatible API is also on, for
   apps such as Open WebUI.
 
@@ -30,15 +30,14 @@ description: >-
   app's settings in umbrelOS (Default credentials). The password is unique to
   your Umbrel.
 
-  2. Open the Chat tab and run the setup wizard, or add your provider key
-  (OpenRouter, Anthropic, OpenAI, Nous Portal…) in the Keys page and pick a
-  model in Models.
+  2. Add your provider key (OpenRouter, Anthropic, OpenAI, Nous Portal…) and
+  pick a model in Settings › Models.
 
-  3. From your phone: in Hermex (iOS), add a Hermes dashboard server with
+  3. From Hermes Desktop: in Settings › Machines, add a Remote machine with
   `http://umbrel.local:18791` (or the address you reach your Umbrel by) and the
-  same username and password. Hermes Desktop works the same way, in
-  Settings → Gateways → Remote gateway. Outside your home network, use
-  Tailscale or a tunnel to that address.
+  same username and password. Mobile clients such as Hermex (iOS) take the
+  same address and login. Outside your home network, use Tailscale or a
+  tunnel to that address.
 
   4. Other apps on your Umbrel reach the OpenAI-compatible API at
   `http://mathieu-hermes_server_1:8642/v1`, with the default password as API
@@ -58,7 +57,7 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  Hermes 1.0.1 is a maintenance release on top of 1.0.0, with a large batch of fixes. MCP servers can now be installed and managed from the app, models are set up on a single Settings › Models page, and the sidebar has new layout options. It also includes a security update of the dashboard's HTML sanitizer.
+  The app now opens Hermes's Webapp, served by the gateway, in place of the Web Dashboard, which Hermes has deprecated and is removing. The address, username and password stay the same: sign in once more in each browser and app. Chats started in the browser now run in the gateway, so they are shared with Desktop and messaging.
 
 
   Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1
