@@ -7,7 +7,7 @@ name: Trailarr
 tagline: Automatically download trailers for your Radarr/Sonarr library
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-trailarr/icon.png
 # renovate: datasource=docker depName=nandyalu/trailarr
-version: "0.14.5"
+version: "0.15.0"
 port: 7889
 description: >-
   Trailarr automatically downloads and manages trailers for the movies and TV
@@ -57,10 +57,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-trailarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-trailarr/gallery-4.jpg
 releaseNotes: >-
-  Trailarr now downloads one trailer at a time: starting several downloads from the UI used to run them all at once, which could use more memory than the container allowed and stop Trailarr. A waiting download now shows as "Queued" in the library pages.
+  ⚠️ Each trailer profile is now for movies or for series. The upgrade sets this from the profile's filters or name, and disables a profile when it can't tell: open each profile marked "Needs review" in Settings > Profiles, set its Media Type and enable it again. A profile used for both movies and series must become two profiles (Duplicate Profile).
 
 
-  Full release notes can be found at https://github.com/nandyalu/trailarr/releases/tag/v0.14.5
+  Series profiles can now download one trailer per season, profiles can filter on tags, pick trailers in the original language, start from presets and be exported or imported. Trailer files are no longer created executable, and an "Official Trailer" is now preferred over numbered ones.
+
+
+  Full release notes can be found at https://github.com/nandyalu/trailarr/releases/tag/v0.15.0
 dependencies: []
 path: ""
 defaultUsername: "admin"
