@@ -7,7 +7,7 @@ name: Hermes Agent
 tagline: The self-improving AI agent, reachable from your phone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/icon.png
 # renovate: datasource=docker depName=nousresearch/hermes-agent
-version: "1.0.0"
+version: "1.0.1"
 port: 18791
 description: >-
   Hermes Agent by Nous Research is an AI agent that gets better the more you
@@ -58,10 +58,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  Hermes 1.0: a redesigned dashboard, an Inbox for scheduled-job results, a /mcp picker to manage MCP servers and tools, automatic prompt-cache lifetime, and subagents that can be resumed and no longer have a step cap by default. Dashboard chats now run in the gateway (set dashboard.sessions to legacy for the old behaviour), /reload-mcp and /reload-skills became /reload mcp and /reload skills, and generic webhooks must now send the X-Webhook-Signature-V2 and X-Webhook-Timestamp headers. Feishu, DingTalk, WeCom, QQ Bot, Weixin and Yuanbao moved to plugins, and existing setups are migrated automatically.
+  Hermes 1.0.1 is a maintenance release on top of 1.0.0, with a large batch of fixes. MCP servers can now be installed and managed from the app, models are set up on a single Settings › Models page, and the sidebar has new layout options. It also includes a security update of the dashboard's HTML sanitizer.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1
 dependencies: []
 path: ""
 defaultUsername: "admin"
