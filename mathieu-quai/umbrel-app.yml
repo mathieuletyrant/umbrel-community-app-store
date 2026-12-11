@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.31.0"
+version: "3.32.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -78,13 +78,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  For you's ideas can now be filtered from the screen's menu: by genre, by
-  rating (7 or 8 and more), or down to the ideas that come from a title the
-  home watched. The 20 ideas shown are drawn from those the filters keep, and
-  each idea now carries its genres, as Seerr names them.
+  For you now lists every idea Quai Home keeps, the best first, instead of a
+  draw of 20: a filter keeps every idea that passes, so it no longer shows
+  ideas the unfiltered list didn't. "Other ideas" is gone, and the Home tile
+  shows the best four.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.31.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.32.0
 dependencies: []
 path: ""
 defaultUsername: ""
