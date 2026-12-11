@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Hermes reads /etc/hermes/config.yaml as a managed layer over the user's config.yaml: it turns on the
+# gateway's Webapp on the address the deprecated Web Dashboard used.
+dir="${APP_DATA_DIR}/data/managed"
+mkdir -p "${dir}"
+cat > "${dir}/config.yaml" <<'YAML'
+webapp:
+  enabled: true
+  host: 0.0.0.0
+  port: 9119
+YAML
