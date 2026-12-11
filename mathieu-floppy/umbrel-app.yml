@@ -7,7 +7,7 @@ name: Floppy
 tagline: Track movies, TV, anime, books, games and music in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/icon.png
 # renovate: datasource=docker depName=ghcr.io/dannyvfilms/floppy
-version: "26.12.5-patch.2"
+version: "26.12.10"
 port: 8743
 description: >-
   Floppy is a self-hosted media tracker and diary for everything you watch,
@@ -65,7 +65,20 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/gallery-4.jpg
 releaseNotes: >-
-  Updates the bundled Redis to 8.12.2, a security release (Lua debugger, ACL and Sentinel fixes). Nothing changes in Floppy itself.
+  Large collections and lists load much faster, and collection cards open the
+  owned-copy editor directly. A single Save for later button sends a title to
+  your Plex Watchlist or to Seerr, Home rows use one Filter menu, and the
+  Statistics page is shorter with summary cards that open detailed breakdowns.
+  YouTube Takeout imports count watch time more realistically, and many fixes
+  land for anime and TV tracking and for Plex, Tautulli, Audiobookshelf and
+  Steam imports.
+
+
+  Floppy upgrades its database on the first start (new permanent identities for
+  saved titles); upstream advises backing up your Floppy data first.
+
+
+  Full release notes can be found at https://github.com/dannyvfilms/Floppy/releases/tag/v26.12.10
 dependencies: []
 path: ""
 defaultUsername: ""

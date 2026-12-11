@@ -1,4 +1,4 @@
-verified: 26.12.5 on umbrelOS 2.0.1 (2026-12-04)
+verified: 26.12.10 on umbrelOS 2.0.1 (2026-12-11)
 # Browsed by IP over plain HTTP like a real install: Django's CSRF check is what a wrong origin breaks.
 vars:
   HOST_IP: echo umbrel-host.test
