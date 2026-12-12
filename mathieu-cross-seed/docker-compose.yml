@@ -7,7 +7,7 @@ services:
       APP_PORT: 2468
 
   daemon:
-    image: ghcr.io/cross-seed/cross-seed:7.0.0-33@sha256:ac6d4cc4130d90fc5fbb778111fb79ae0470a6564d33167e61821be1dee0be0d
+    image: ghcr.io/cross-seed/cross-seed:7.0.0-34@sha256:feb1af15eb00d15e9342c280becff3c29e92c61eb15b72aa8e8d5dfdc2fa8b14
     user: "1000:1000"
     init: true
     restart: on-failure
