@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  The app now opens Hermes's Webapp, served by the gateway, in place of the Web Dashboard, which Hermes has deprecated and is removing. The address, username and password stay the same: sign in once more in each browser and app. Chats started in the browser now run in the gateway, so they are shared with Desktop and messaging.
+  A large maintenance release: faster sidebar and composer, a quicker code highlighter, and many fixes across the gateway, the Webapp and the CLI. Voice gains Gemini Transcribe for speech-to-text, ElevenLabs Realtime and Grok as live voice engines, spoken progress and voice-answered approvals. Conversation summaries are now prepared ahead of time, goals re-check what blocks them and resume on their own, and `openai/gpt-6.3-astra` joins the OpenRouter and Nous Portal model pickers.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3
 dependencies: []
 path: ""
 defaultUsername: "admin"
