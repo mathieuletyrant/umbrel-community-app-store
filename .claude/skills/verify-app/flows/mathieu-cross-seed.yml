@@ -1,4 +1,4 @@
-verified: 7.0.0-33 on umbrelOS 2.0.1 (2026-11-08)
+verified: 7.0.0-34 on umbrelOS 2.0.1 (2026-12-12)
 requires: [transmission]
 setup:
   - >-
