@@ -7,7 +7,7 @@ name: D3X
 tagline: V3X's companion tool for cross-seeding, uploads and seed tracking
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/icon.png
 # renovate: datasource=docker depName=ghcr.io/v3x0rv3x/d3x
-version: "1.1.72"
+version: "1.1.73"
 port: 8733
 description: >-
   D3X is the open-source companion tool of the V3X tracker. It talks to your
@@ -57,13 +57,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  The media library now warns when the library's qBittorrent client appends
-  ".!qB" to incomplete files: without links, qBittorrent can rename the stored
-  files during a recheck, so Plex or Jellyfin think they were deleted. The
-  warning says which qBittorrent option to untick.
+  Publishing a movie or a series has a new "I modified this release" box: it
+  opens a field for the original release's exact name and what was added or
+  removed (tracks, subtitles, default track), which V3X shows on the torrent's
+  page. When V3X's staff has suspended your uploads, D3X now says so plainly
+  instead of showing the "upload_blocked" code.
 
 
-  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.72
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.73
 dependencies: []
 path: ""
 defaultUsername: ""
