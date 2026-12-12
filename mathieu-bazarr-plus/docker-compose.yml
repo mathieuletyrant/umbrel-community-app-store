@@ -1,0 +1,29 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: mathieu-bazarr-plus_server_1
+      APP_PORT: 6767
+      PROXY_AUTH_WHITELIST: "/api/*"
+
+  server:
+    image: ghcr.io/lavx/bazarr:2.8.0@sha256:0f097fd270387146ead3b11ddc55a97463a5a16e0fd41d2a73badba56aa8f982
+    restart: on-failure
+    environment:
+      TZ: Etc/UTC
+      PUID: 1000
+      PGID: 1000
+      FLARESOLVERR_URL: http://mathieu-bazarr-plus_flaresolverr_1:8191/v1
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${UMBREL_ROOT}/data/storage/downloads:/downloads
+
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:v3.5.2@sha256:c80ae007ce2ccdcd217a12426e4f039ef763ff90738c808d38810c3e59323767
+    restart: on-failure
+    shm_size: 1gb
+    mem_limit: 2g
+    environment:
+      TZ: Etc/UTC
+      LOG_LEVEL: warning

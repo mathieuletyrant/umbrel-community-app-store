@@ -59,6 +59,7 @@ Companions for Radarr and Sonarr, torrents behind a VPN, watch trackers, live TV
 **🗣️ Subtitles and files**
 
 - 🌍 [**Lingarr**](mathieu-lingarr): translates subtitles (LibreTranslate, DeepL, OpenAI…)
+- 📝 [**Bazarr+**](mathieu-bazarr-plus): Bazarr fork that also works without Sonarr or Radarr: plugin providers, AI translation, OCR, subtitle editor
 - 💬 [**Sublarr**](mathieu-sublarr): subtitle manager and LLM translator, a Bazarr + Lingarr alternative
 - ✂️ [**Muxarr**](mathieu-muxarr): strips unwanted audio and subtitle tracks without re-encoding
 - ⚙️ [**Tdarr**](mathieu-tdarr): automated transcoding and library health checks
@@ -136,6 +137,7 @@ settings. Apps on your Umbrel reach each other by these addresses (copy them fro
 | Readarr | `http://readarr_server_1:8787` | Settings → General |
 | Prowlarr | `http://prowlarr_server_1:9696` | Settings → General |
 | Bazarr | `http://bazarr_server_1:6767` | Settings → General → Security |
+| Bazarr+ | `http://mathieu-bazarr-plus_server_1:6767` | Settings → General → Security |
 | Jellyseerr | `http://jellyseerr_server_1:5055` | Settings → General |
 | Overseerr | `http://overseerr_server_1:5055` | Settings → General |
 | SABnzbd | `http://sabnzbd_web_1:8080` | Config → General |

@@ -1,0 +1,41 @@
+verified: 2.8.0 on umbrelOS 2.0.1 (2026-12-12)
+requires: [radarr]
+timeout: 480
+vars:
+  RADARR_API_KEY: docker exec radarr_server_1 sed -n 's:.*<ApiKey>\(.*\)</ApiKey>.*:\1:p' /config/config.xml
+logs:
+  server: Backend is ready
+steps:
+  - goto: /setup
+  - see: Welcome to Bazarr+
+  - click: {role: button, name: Get started}
+  - click: {role: radio, name: "Fetch subtitles for my Sonarr, Radarr or Sportarr library"}
+  - click: {role: button, name: Continue, exact: true}
+  - click: {role: button, name: Continue without Sonarr}
+  - fill: {label: Address, value: radarr_server_1}
+  - fill: {label: API key, value: "${RADARR_API_KEY}"}
+  - click: {role: button, name: Test}
+  - see: Connected to Radarr
+  - click: {role: button, name: Continue, exact: true}
+  - click: {role: button, name: Continue without Sportarr}
+  - click: {role: button, name: Continue without a server}
+  - click: {role: button, name: Continue without requests}
+  - see: Subtitle languages
+  - click: {role: button, name: Continue, exact: true}
+  # Installs and enables the recommended providers; Bazarr+ restarts once to load them.
+  - click: {role: button, name: recommended providers}
+  - see: Enable and configure providers
+  - click: {role: button, name: Continue, exact: true}
+  - see: {text: Translation is set up, reload: true}
+  - click: {role: button, name: Continue, exact: true}
+  - see: General basics
+  - click: {role: button, name: Continue, exact: true}
+  - see: Radarr connected (1 instance)
+  - see: subtitle providers enabled
+  - click: {role: button, name: Finish}
+  - url: /discover
+  - goto: /settings/connections
+  - click: {role: tab, name: Radarr}
+  - see: http://radarr_server_1:7878
+  - see: Key stored
+  - shot: connections
