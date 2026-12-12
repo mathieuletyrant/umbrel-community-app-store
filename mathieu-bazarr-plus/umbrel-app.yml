@@ -1,0 +1,86 @@
+manifestVersion: 1
+id: mathieu-bazarr-plus
+storage:
+  dataRoot: data
+category: media
+name: Bazarr+
+tagline: Subtitles for movies, TV and sports, with or without Sonarr and Radarr
+icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/icon.png
+# renovate: datasource=docker depName=ghcr.io/lavx/bazarr
+version: "2.8.0"
+port: 6768
+description: >-
+  Bazarr+ is a hard fork of Bazarr. It keeps what Bazarr does (language profiles, scheduled
+  searches, scoring, sync) and no longer needs Sonarr or Radarr: its Discover page finds and
+  downloads a subtitle for any film or show by name, and it can index folders of your Downloads or
+  a Jellyfin or Emby library by itself. It also connects to any number of Sonarr, Radarr and
+  Sportarr servers, and refreshes Plex, Jellyfin, Emby and Silo.
+
+
+  Subtitle providers are plugins installed from its Subtitle Hub (70+, OpenSubtitles.org included).
+  It translates subtitles with an AI provider of your choice (OpenRouter, OpenAI-compatible such as
+  Ollama, Gemini) or Google Translate, turns image subtitles (PGS, VobSub) into text, writes
+  bilingual subtitles, and has a subtitle editor with video preview. No telemetry.
+
+
+  A Cloudflare solver (FlareSolverr) comes with the app and is already set, for the providers that
+  need one.
+
+
+  ℹ️ Bazarr+ is not an update of the Bazarr app of the Umbrel App Store: it is a separate app with
+  its own data, and both can run side by side. To move over, make a backup in Bazarr (System →
+  Backups) and restore it in Bazarr+; the change can't be undone, Bazarr can't read the data back.
+
+
+  🛠️ SETUP INSTRUCTIONS
+
+
+  1. Open the app and follow its setup wizard. Connecting a library is optional.
+
+  2. Sonarr, Radarr and your media server are added in the wizard or in Settings → Connections.
+  The addresses of the apps on your Umbrel are listed at
+  https://github.com/mathieuletyrant/umbrel-community-app-store#-connecting-apps. For Sonarr and
+  Radarr, Bazarr+ asks for the name and the port apart: `radarr_server_1` and 7878,
+  `sonarr_server_1` and 8989; the API key is in their Settings → General. Your Downloads folder is
+  at /downloads, as in Sonarr and Radarr, so no path mapping is needed.
+
+  3. Install your subtitle providers in Subtitle Hub → Marketplace, then make a language profile
+  in Settings → Languages.
+
+  4. Other apps on your Umbrel reach Bazarr+ at `http://mathieu-bazarr-plus_server_1:6767`. Plex,
+  and devices on your network, use `http://umbrel.local:6768`: paths under `/api` skip the Umbrel
+  login and are protected by Bazarr+'s own API keys.
+
+  5. Bazarr+ answers on umbrel.local, an IP address or a Tailscale machine name. For a domain of
+  your own (Cloudflare Tunnel, reverse proxy), enter it in this app's settings in umbrelOS, or it
+  shows "Bazarr+ does not recognize this address".
+developer: LavX
+website: https://lavx.github.io/bazarr/
+submitter: Mathieu Le Tyrant
+submission: https://github.com/mathieuletyrant/umbrel-community-app-store/issues/964
+repo: https://github.com/LavX/bazarr
+support: https://github.com/LavX/bazarr/issues
+gallery:
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-1.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-2.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-3.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-4.jpg
+releaseNotes: >-
+  First release of Bazarr+ in this store, with version 2.8.0 "Cortex": AI translation runs inside
+  Bazarr+, subtitle providers and translators are plugins installed from two hubs, subtitle tracks
+  inside a video can be extracted, edited, synced or turned from images into text (OCR), and local
+  folders, Jellyfin and Emby libraries can be indexed without Sonarr or Radarr.
+
+
+  Full release notes can be found at https://github.com/LavX/bazarr/releases/tag/v2.8.0
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+permissions:
+  - STORAGE_DOWNLOADS
+environment:
+  - name: BAZARR_ALLOWED_HOSTS
+    services:
+      - server
+    note: Only if you open Bazarr+ from a domain of your own (Cloudflare Tunnel, reverse proxy) — the domain without https://, e.g. bazarr.example.com; several are separated by commas. Leave empty for umbrel.local, the IP or Tailscale.
