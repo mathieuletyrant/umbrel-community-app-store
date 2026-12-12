@@ -6,7 +6,7 @@ steps:
   - fill: {label: Username, value: admin}
   - fill: {label: Password, exact: true, value: "${env.server.HERMES_DASHBOARD_BASIC_AUTH_PASSWORD}"}
   - click: {role: button, name: Sign in}
-  - see: Welcome to Hermes
-  # the next step needs a provider key
-  - see: I have an API key
+  # a provider needs an external key
+  - click: {role: button, name: I'll choose a provider later}
+  - see: No chats yet
   - shot: dashboard
