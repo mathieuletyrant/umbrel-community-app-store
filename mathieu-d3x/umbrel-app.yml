@@ -57,14 +57,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  Publishing a movie or a series has a new "I modified this release" box: it
-  opens a field for the original release's exact name and what was added or
-  removed (tracks, subtitles, default track), which V3X shows on the torrent's
-  page. When V3X's staff has suspended your uploads, D3X now says so plainly
-  instead of showing the "upload_blocked" code.
+  Each analysis now asks V3X whether the torrents in your client that announce
+  to it are still listed there. Those whose listing was removed, replaced or
+  archived are shown above the tabs with the reason and, when there is one, the
+  listing that took over; "Retirer du client" removes such a torrent from the
+  client without touching its files. The "État" and "Sur V3X" columns sort with
+  a click, and a new "États" row hides or shows the releases of a given state.
 
 
-  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.73
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.74
 dependencies: []
 path: ""
 defaultUsername: ""
