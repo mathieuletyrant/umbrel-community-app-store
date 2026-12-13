@@ -7,7 +7,7 @@ name: Sublarr
 tagline: All-in-one subtitle manager & translator for the *arr stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/abrechen2/sublarr
-version: "1.23.0"
+version: "1.24.0"
 port: 5765
 description: >-
   Sublarr is a self-hosted subtitle manager and LLM translator for anime and
@@ -52,12 +52,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  Post-processing webhooks, the Discord notification and the media-server refresh no longer follow redirects, and a provider can no longer point a subtitle download at an address inside your network.
-  A fresh PostgreSQL database no longer crashes at first start when the app and its worker create the tables at the same moment.
-  New API endpoints list subtitles that hold almost no dialogue or stop before half of the video, and can search those episodes again without deleting anything.
+  The setup wizard now offers translation and every automation with a switch, and ends with a summary; Settings show hints for missing or broken setup.
+  Activity lists what runs now and what is scheduled, the History tab records everything Sublarr does with an undo for changes that have a backup, and subtitle backups now go to a hidden .sublarr/backups folder instead of next to the video.
+  New opt-in tools remove sign cues from SRT files, extract or drop embedded tracks and unwanted audio languages, and audit subtitles that belong to another episode; the Sonarr/Radarr timeout is now a setting.
+  With two Sonarr or Radarr instances, existing settings stay with the first one: check the second instance's settings once.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.23.0
+  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.24.0
 dependencies: []
 path: ""
 defaultUsername: ""
