@@ -40,7 +40,7 @@ services:
     restart: on-failure
 
   server:
-    image: linuxserver/transmission:4.1.4@sha256:3a8ecd4ebbc9ec657ccddba674a067db20eb28a25d61146698580d724599c7cb
+    image: linuxserver/transmission:4.1.5@sha256:5965c4fa29bdc5f2da0be179e12724c80c4afce1a839fcec265d534bd414c180
     network_mode: service:gluetun
     depends_on:
       - gluetun
@@ -61,7 +61,7 @@ services:
     restart: on-failure
 
   port-sync:
-    image: linuxserver/transmission:4.1.4@sha256:3a8ecd4ebbc9ec657ccddba674a067db20eb28a25d61146698580d724599c7cb
+    image: linuxserver/transmission:4.1.5@sha256:5965c4fa29bdc5f2da0be179e12724c80c4afce1a839fcec265d534bd414c180
     network_mode: service:gluetun
     depends_on:
       - server
