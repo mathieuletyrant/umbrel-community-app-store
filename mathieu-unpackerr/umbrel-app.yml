@@ -7,7 +7,7 @@ name: Unpackerr
 tagline: Extract archived downloads so Radarr, Sonarr and Lidarr can import them
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-unpackerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/unpackerr/unpackerr
-version: "v1.1.0-patch.1"
+version: "v1.1.1"
 port: 5657
 description: >-
   Some releases arrive as .rar, .7z or .zip archives instead of a playable
@@ -39,7 +39,13 @@ repo: https://github.com/Unpackerr/unpackerr
 support: https://github.com/Unpackerr/unpackerr/issues
 gallery: []
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  Fixes ntfy notifications that showed the raw JSON payload instead of the
+  message, improves the help text of the webhook form (it now shows the Go
+  template calls you can use), and adds an Arabic translation of the web
+  interface. Dependencies, including the Alpine base image, are updated.
+
+
+  Full release notes can be found at https://github.com/Unpackerr/unpackerr/releases/tag/v1.1.1
 dependencies: []
 path: ""
 defaultUsername: ""
