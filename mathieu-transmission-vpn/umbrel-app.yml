@@ -82,7 +82,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-transmission-vpn/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-transmission-vpn/gallery-3.jpg
 releaseNotes: >-
-  Refreshes the Transmission 4.1.4 image to the latest linuxserver build (base image and package updates).
+  Transmission 4.1.5 is a security and bugfix release. It fixes several ways a malicious peer could crash Transmission or make it use excessive memory, and updates the bundled miniupnpc.
+  It also fixes a disk write error (full disk, exceeded quota) making other torrents re-download data endlessly, a rare crash when removing a torrent, and lowers memory use when receiving data.
+  In the web interface, errors when adding or renaming torrents now show the server's reason, and edited labels appear at once.
+
+
+  Full release notes can be found at https://github.com/transmission/transmission/releases/tag/4.1.5
 dependencies: []
 path: "/transmission/web/"
 defaultUsername: ""
