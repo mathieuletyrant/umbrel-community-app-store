@@ -19,11 +19,13 @@ services:
       AMUNDI_AUTH_URL: http://mathieu-picsou_amundi-auth_1:8001
       BANQUE_POPULAIRE_AUTH_URL: http://mathieu-picsou_banque-populaire-auth_1:8001
       BNP_AUTH_URL: http://mathieu-picsou_bnp-auth_1:8001
+      BRICKS_AUTH_URL: http://mathieu-picsou_bricks-auth_1:8001
       BOURSE_DIRECT_AUTH_URL: http://mathieu-picsou_bourse-direct-auth_1:8001
       CAISSE_EPARGNE_AUTH_URL: http://mathieu-picsou_caisse-epargne-auth_1:8001
       CORUM_AUTH_URL: http://mathieu-picsou_corum-auth_1:8001
       FORTUNEO_AUTH_URL: http://mathieu-picsou_fortuneo-auth_1:8001
       LBP_AUTH_URL: http://mathieu-picsou_lbp-auth_1:8001
+      PREMIERE_BRIQUE_AUTH_URL: http://mathieu-picsou_premiere-brique-auth_1:8001
       REVOLUT_AUTH_URL: http://mathieu-picsou_revolut-auth_1:8002
       TR_AUTH_URL: http://mathieu-picsou_tr-auth_1:8001
       MCP_PROTOCOL: STREAMABLE
@@ -68,6 +70,14 @@ services:
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
+  bricks-auth:
+    image: ghcr.io/cloeille/picsou-finance/bricks-auth:1.3.12@sha256:92c582e854d878697b9d9422f13abc9ffaadfc096291416dbff1b86ddd006581
+    restart: on-failure
+    init: true
+    mem_limit: 1g
+    environment:
+      APP_SIDECAR_API_KEY: ${APP_SEED}
+
   caisse-epargne-auth:
     image: ghcr.io/cloeille/picsou-finance/caisse-epargne-auth:1.3.12@sha256:a50b52006cec45c853cf7859648f49d16ba51eaa77574dd7d90f3bd3b1ab5064
     restart: on-failure
@@ -92,6 +102,14 @@ services:
   lbp-auth:
     image: ghcr.io/cloeille/picsou-finance/lbp-auth:1.3.12@sha256:26fba104f948f5e1c06988aef0e79c78b1a5b427eed7dd72a66e711d2ab45bfd
     restart: on-failure
+    mem_limit: 1g
+    environment:
+      APP_SIDECAR_API_KEY: ${APP_SEED}
+
+  premiere-brique-auth:
+    image: ghcr.io/cloeille/picsou-finance/premiere-brique-auth:1.3.12@sha256:431637b27c1928fac7c6fe17198ec13855b2be53e873d6d87db8924d842b4210
+    restart: on-failure
+    init: true
     mem_limit: 1g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
