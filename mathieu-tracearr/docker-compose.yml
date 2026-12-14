@@ -7,7 +7,7 @@ services:
       APP_PORT: 3000
 
   server:
-    image: ghcr.io/connorgallopo/tracearr:supervised-3.3.0@sha256:87081340eccd02c143e683a1c60924f645e0af716f24ab587a218ee5bedaa575
+    image: ghcr.io/connorgallopo/tracearr:supervised-3.3.1@sha256:74414b49cc979cc34ad2e80c5318253f6a3492f4577109c6f8e0db5fa5faa6ab
     init: true
     shm_size: 512mb
     mem_limit: 3g
