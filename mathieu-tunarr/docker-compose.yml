@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/device.xml,/discover.json,/lineup.json,/lineup_status.json,/stream/*,/streams/*,/api/channels.m3u,/api/xmltv.xml"
 
   server:
-    image: ghcr.io/chrisbenincasa/tunarr:2026.11.3@sha256:2652fda0d1058975e586916c32943562dd846cc13416fec727ac7aee181825d9
+    image: ghcr.io/chrisbenincasa/tunarr:2026.12.0@sha256:8072c205234c0c383e50ddbf856c14f7738db7cbc0e18c6ec5abfeb6deeed817
     environment:
       - TZ=Etc/UTC
     volumes:
