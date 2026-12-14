@@ -1,4 +1,4 @@
-verified: 1.1.75 on umbrelOS 2.0.1 (2026-12-14)
+verified: 1.1.76 on umbrelOS 2.0.1 (2026-12-14)
 steps:
   - goto: /
   - see: Analyser mon client

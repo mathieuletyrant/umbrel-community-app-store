@@ -7,7 +7,7 @@ name: D3X
 tagline: V3X's companion tool for cross-seeding, uploads and seed tracking
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/icon.png
 # renovate: datasource=docker depName=ghcr.io/v3x0rv3x/d3x
-version: "1.1.75"
+version: "1.1.76"
 port: 8733
 description: >-
   D3X is the open-source companion tool of the V3X tracker. It talks to your
@@ -57,15 +57,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  Cross-seed now flags a V3X listing whose torrent is already in your client
-  but announces to another tracker, not V3X, with a new "Même torrent, autre
-  tracker" badge (counted and filterable in the "États" row). It shows the
-  info-hash and the tracker so you can find that torrent, explains why D3X
-  can't add V3X's copy next to it, and warns against adding V3X's announce URL
-  to it. For the same video, a listing still usable on your copy is preferred.
+  "Add to my client" now leaves a dated trace on every request. When a request
+  is refused before reaching the client (a folder the client can't see, a
+  missing links folder, an occupied location), the row shows "Non ajouté" with
+  the time and the reason instead of silently going back to "à ajouter", a
+  message sums up what got in and what didn't once the queue is empty, and the
+  History keeps each request. History also names batch decisions in plain words.
 
 
-  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.75
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.76
 dependencies: []
 path: ""
 defaultUsername: ""
