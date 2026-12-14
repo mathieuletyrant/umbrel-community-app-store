@@ -55,12 +55,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tunarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tunarr/gallery-3.jpg
 releaseNotes: >-
-  Adds experimental automatic channel creation, a "Rebuild each cycle" option
-  for slot schedules, and control over when scheduled library scans run.
-  Fixes streams freezing after library scans, keeps media source connections
-  alive, and uses less memory for the XMLTV guide.
+  Adds Remote Streams: external video URLs, online videos (yt-dlp) and live
+  streams (streamlink) can be scheduled on channels using the ErsatzTV next
+  backend. Keyword search gets selectable fields and a multi-line filter box,
+  Settings > General is rebuilt with tabs, and Italian is now available. The
+  container now runs Tunarr as user 1000 instead of root, taking ownership of
+  its existing data automatically. Also fixes audio drift, Jellyfin streams
+  that kept transcoding after viewers left, and many scheduling and scan issues.
 
-  Full release notes can be found at https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.11.3
+  Full release notes can be found at https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.0
 
 dependencies: []
 path: ""

@@ -11,6 +11,8 @@ services:
     image: ghcr.io/chrisbenincasa/tunarr:2026.12.0@sha256:8072c205234c0c383e50ddbf856c14f7738db7cbc0e18c6ec5abfeb6deeed817
     environment:
       - TZ=Etc/UTC
+      - PUID=1000
+      - PGID=1000
     volumes:
       - ${APP_DATA_DIR}/data/config:/config/tunarr
       - ${UMBREL_ROOT}/data/storage/downloads:/downloads:ro
