@@ -7,7 +7,7 @@ name: Picsou
 tagline: Track bank accounts, brokerage, crypto and net worth in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/icon.png
 # renovate: datasource=docker depName=ghcr.io/cloeille/picsou-finance
-version: "1.3.11"
+version: "1.3.12"
 port: 8484
 description: >-
   Picsou is a self-hosted personal finance dashboard: bank accounts, livrets,
@@ -45,9 +45,9 @@ description: >-
 
   The connectors that log in through a browser (BNP Paribas, La Banque
   Postale, Caisse d'Epargne, Banque Populaire, Fortuneo, Amex, Revolut,
-  Trade Republic, Bourse Direct, Amundi, Corum) are included too, each in
-  its own small container that starts a browser only while it signs in. A
-  sign-in can use up to 1 GB of memory.
+  Trade Republic, Bourse Direct, Amundi, Corum, Bricks.co, La Première
+  Brique) are included too, each in its own small container that starts a
+  browser only while it signs in. A sign-in can use up to 1 GB of memory.
 
 
   MCP: create an access key in Picsou → Settings → Access keys and point
@@ -65,19 +65,21 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  Interactive Brokers now counts the cash in every currency and imports the trade history
-  since each account opened, with a step-by-step Flex Query guide. The CIC connector also
-  logs in to Crédit Mutuel livrets, and a new transaction hook lets an iOS Shortcut book card
-  payments on a manual account. A line with an ISIN is no longer priced through a ticker that
-  could be another listing.
+  Recurring payments in Budget can now be edited in place (label, amount, frequency, next
+  due date, category) without losing the series. A new La Première Brique connector imports
+  loan capital, open subscriptions and the wallet balance, and the Bricks.co connector is now
+  included too. Sync shows the last successful import after a failure and explains what went
+  wrong, and Caisse d'Épargne, Banque Populaire, DEGIRO and Sofidy reuse the saved session for
+  scheduled imports.
 
 
-  Fixes: the La Banque Postale LDDS and Natixis managed-allocation PERs sync again, IBKR
-  positions without an Account ID go to the right account, securities history follows
-  converted and unlisted lines, and an Enable Banking account switched to manual keeps its
-  last balance. Long lists scroll more smoothly.
+  Fixes: Caisse d'Épargne and Banque Populaire refresh expiring tokens during an import,
+  several connectors keep a renewed session after a failed read and retry once on temporary
+  outages, Fortuneo finds PEAs again, and scrolling and security dialogs behave better. The
+  update runs database migrations automatically.
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.10
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.12
+
 dependencies: []
 path: ""
 defaultUsername: ""
