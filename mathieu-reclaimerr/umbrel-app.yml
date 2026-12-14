@@ -7,7 +7,7 @@ name: Reclaimerr
 tagline: Rule-based cleanup for Jellyfin, Plex and Emby libraries
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/jessielw/reclaimerr
-version: "0.6.25"
+version: "0.6.26"
 port: 8011
 description: >-
   Reclaimerr frees disk space on your media server without surprises. It syncs
@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Season cleanup rules gain Season finale downloaded and Days since season finale imported, which start a grace period once the finale is in the library (quality upgrades keep the original import date). Integrations with the new delete_requests:create token scope can file delete requests on behalf of a linked media server user. Series sync no longer attaches a Sonarr entry to a different show sharing the same TMDB ID, and auto delete wraps correctly on the candidates page.
+  Disk-pressure cleanup can now start a configurable review period when free space falls below the start threshold: only the oldest eligible items needed to reach the recovery target get a Leaving Soon deadline, and free space and eligibility are checked again before deletion. A review period of 0 keeps the previous timing. Leaving Soon collections on the media server no longer include disk-pressure-only candidates until they are selected for review or scheduled for deletion.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0625---2026-12-13
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0626---2026-12-14
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
