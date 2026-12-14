@@ -16,5 +16,5 @@ steps:
   - see: Connect your Jellyfin server
   - click: {role: button, name: Skip}
   - see: No servers connected
-  - see: supervised-v3.3.0
+  - see: supervised-v3.3.1
   - shot: dashboard
