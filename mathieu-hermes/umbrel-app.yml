@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  A large maintenance release: faster sidebar and composer, a quicker code highlighter, and many fixes across the gateway, the Webapp and the CLI. Voice gains Gemini Transcribe for speech-to-text, ElevenLabs Realtime and Grok as live voice engines, spoken progress and voice-answered approvals. Conversation summaries are now prepared ahead of time, goals re-check what blocks them and resume on their own, and `openai/gpt-6.3-astra` joins the OpenRouter and Nous Portal model pickers.
+  A maintenance release focused on speed and reliability: the gateway, the Webapp and the CLI get many fixes, chats switch and render faster, and resuming long sessions is quicker. Goals that run out of turns can now be continued from their card or with `/goal continue`, and the default goal budget rises from 20 to 250 turns. Live voice can run GPT-Live on Nous credits, audio and video files reach GPT-6.3 Astra natively, and the CLI stays usable and refuses new worktrees when the disk is nearly full.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4
 dependencies: []
 path: ""
 defaultUsername: "admin"
