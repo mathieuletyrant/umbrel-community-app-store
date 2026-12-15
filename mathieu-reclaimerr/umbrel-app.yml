@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Fixes Radarr/Sonarr tag rules when several instances are connected: cleanup scans, previews and "Why does this match?" now use the tags of the selected instance. Rules with no instance selected still use the combined tags of all instances.
+  Candidate cards now show the Radarr/Sonarr tags of the instances their rules select, and Media Details combines the tags of all enabled instances; run Sync Media to fill them in for existing items. Automatic cleanup rechecks tag rules right before deleting and holds a candidate when the rule no longer matches or its tags can't be read. Approving a protection also updates the displayed tags.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0627---2026-12-15
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0628---2026-12-15
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
