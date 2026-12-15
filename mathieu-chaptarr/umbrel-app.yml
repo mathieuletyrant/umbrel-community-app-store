@@ -42,12 +42,13 @@ support: https://hub.docker.com/r/robertlordhood/chaptarr
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-chaptarr/gallery-1.jpg
 releaseNotes: >-
-  Seerr and other apps connected through Chaptarr now see books you already have as complete, the
-  API returns each book's last search time, and audio tag writing (off by default) gains series
-  tags, embedded cover art and a length check that skips mismatched files. The book list, author
-  list and Wanted are faster on large libraries (the first start after updating builds new database
-  indexes, which can take a while on very large libraries), with fixes for MyAnonaMouse, Calibre,
-  OIDC login loops, PostgreSQL ID counters and hardlinked imports.
+  Chaptarr now reads every useful text tag from EPUB, Kindle, PDF and audio files (such as an M4B's
+  narrator) and lists them in File Details, and matching is stricter: an ASIN no longer decides a
+  match by itself, genres and keywords no longer count, and pen names only match an author you have
+  under that name. Wanted > Missing no longer lists books that aren't out yet in your format, and
+  the Books page and Bookshelf load a page at a time on large libraries. The first start after
+  updating fills in new sort keys and cleans up duplicate lookups, which can take a while on very
+  large libraries, and Books Overview options may need setting again.
 
 
-  Full release notes can be found at https://github.com/Chaptarr/chaptarr/releases/tag/v0.9.1001
+  Full release notes can be found at https://github.com/Chaptarr/chaptarr/releases/tag/v0.9.1002
