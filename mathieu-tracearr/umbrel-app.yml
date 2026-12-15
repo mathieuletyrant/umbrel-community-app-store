@@ -45,12 +45,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tracearr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tracearr/gallery-4.jpg
 releaseNotes: >-
-  Music library sync no longer fails on artist or album tags containing a null byte, plays
-  over time charts drop to zero on days without plays, and newsletter album art stays square.
-  Long IPv6 addresses stay inside the history IP column, and date formats keep weekday and
-  month names in your language. The image also moves to Node 26.15.0 for its security fixes.
+  Fresh installs start again (a 3.3.1 install that failed to start finishes setup on its next
+  start), and the bundled database no longer logs a failed TimescaleDB extension update on every
+  start. Library history no longer fills with decades of empty days for titles with a missing or
+  pre-2015 added date, and codec and resolution totals no longer count a title twice. The image
+  is also smaller.
 
-  Full release notes can be found at https://github.com/connorgallopo/Tracearr/releases/tag/v3.3.1
+  Full release notes can be found at https://github.com/connorgallopo/Tracearr/releases/tag/v3.3.2
 dependencies: []
 path: ""
 defaultUsername: ""
