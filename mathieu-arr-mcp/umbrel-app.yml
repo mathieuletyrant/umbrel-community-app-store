@@ -64,11 +64,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Watch history is cleaner: a play recorded without a title is now merged into
-  the item it belongs to, and a play a media server stored twice now counts
-  once.
+  search_media can now find a Lidarr album by its title (kind "album"). Saving
+  the configuration no longer breaks long lines in config.yaml.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#281-2026-12-07
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#290-2026-12-15
 
 dependencies: []
 path: ""
