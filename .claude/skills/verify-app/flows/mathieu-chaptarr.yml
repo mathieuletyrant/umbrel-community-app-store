@@ -5,9 +5,9 @@ steps:
   - see: Authentication Required
   - click: {role: button, name: Plex}
   - click: "Forms (Login Page)"
-  - fill: {css: "input >> nth=0", value: admin}
-  - fill: {css: "input >> nth=1", value: Verify-Chaptarr-1}
+  - fill: {css: "input >> nth=1", value: admin}
   - fill: {css: "input >> nth=2", value: Verify-Chaptarr-1}
+  - fill: {css: "input >> nth=3", value: Verify-Chaptarr-1}
   - click: {role: button, name: Save}
   - see: No authors found
   - wait: 3000
