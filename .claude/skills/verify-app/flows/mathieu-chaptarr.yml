@@ -1,4 +1,4 @@
-verified: 0.9.1001 on umbrelOS 2.0.1 (2026-12-08)
+verified: 0.9.1002 on umbrelOS 2.0.1 (2026-12-15)
 egress: true
 steps:
   - goto: /
