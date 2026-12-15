@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.32.1"
+version: "3.33.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -53,7 +53,10 @@ description: >-
   For qBittorrent, give the address of your qBittorrent app
   (http://qbittorrent_server_1:8080, or
   http://mathieu-qbittorrent-vpn_gluetun_1:8080 for qBittorrent VPN) and its
-  password. The keys stay in this app's data and never leave the Umbrel. Keys
+  password. With Transmission instead, or beside it, give
+  http://transmission_server_1:9091 (or
+  http://mathieu-transmission-vpn_gluetun_1:9091 for Transmission VPN); Deluge
+  and rTorrent are set the same way. The keys stay in this app's data and never leave the Umbrel. Keys
   already saved in this app's settings in umbrelOS keep working, and show as
   "Env" in that page.
 
@@ -78,11 +81,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Fixes a display bug: a poster still loading no longer makes the list it is
-  in loop on its shimmer animation.
+  Quai now follows downloads from Transmission, Deluge and rTorrent as well as
+  qBittorrent: add yours in Quai's Services page. When Radarr and Sonarr use
+  several download clients, Quai reads all of them instead of only the first.
+  Upcoming is now shown as a calendar, on its screen and on its Home tile.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.32.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.33.0
 dependencies: []
 path: ""
 defaultUsername: ""
