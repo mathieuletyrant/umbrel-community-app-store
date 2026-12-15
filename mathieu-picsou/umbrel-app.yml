@@ -7,7 +7,7 @@ name: Picsou
 tagline: Track bank accounts, brokerage, crypto and net worth in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/icon.png
 # renovate: datasource=docker depName=ghcr.io/cloeille/picsou-finance
-version: "1.3.12"
+version: "1.3.13"
 port: 8484
 description: >-
   Picsou is a self-hosted personal finance dashboard: bank accounts, livrets,
@@ -65,20 +65,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  Recurring payments in Budget can now be edited in place (label, amount, frequency, next
-  due date, category) without losing the series. A new La Première Brique connector imports
-  loan capital, open subscriptions and the wallet balance, and the Bricks.co connector is now
-  included too. Sync shows the last successful import after a failure and explains what went
-  wrong, and Caisse d'Épargne, Banque Populaire, DEGIRO and Sofidy reuse the saved session for
-  scheduled imports.
+  Picsou can now be installed as an app from its Settings: open it over HTTPS and select
+  Install Picsou. When the browser offers no installation prompt, Picsou shows the steps for
+  your device, including iPhone, iPad and Windows.
 
-
-  Fixes: Caisse d'Épargne and Banque Populaire refresh expiring tokens during an import,
-  several connectors keep a renewed session after a failed read and retry once on temporary
-  outages, Fortuneo finds PEAs again, and scrolling and security dialogs behave better. The
-  update runs database migrations automatically.
-
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.12
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.13
 
 dependencies: []
 path: ""
