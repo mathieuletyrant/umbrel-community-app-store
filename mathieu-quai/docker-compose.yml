@@ -73,11 +73,14 @@ services:
       QUAI_RADARR_WEB_URL: http://${DEVICE_DOMAIN_NAME}:7878
       QUAI_SONARR_WEB_URL: http://${DEVICE_DOMAIN_NAME}:8989
       QUAI_JELLYFIN_URL: http://jellyfin_server_1:8096
+      QUAI_PLEX_URL: http://host.docker.internal:32400
       QUAI_RECLAIMERR_URL: http://mathieu-reclaimerr_server_1:8000
       QUAI_SEERR_URL: http://jellyseerr_server_1:5055
       QUAI_CLEANUPARR_URL: http://mathieu-cleanuparr_server_1:11011
       QUAI_PROWLARR_URL: http://prowlarr_server_1:9696
       QUAI_QBITTORRENT_USERNAME: admin
+    extra_hosts:
+      - host.docker.internal:host-gateway
     volumes:
       - ${APP_DATA_DIR}/data/home:/data
       - ${UMBREL_ROOT}/data/storage/downloads:/downloads:ro

@@ -15,9 +15,9 @@ description: >-
   app closed.
 
 
-  It watches Radarr, Sonarr, qBittorrent and Jellyfin over your Umbrel's
+  It watches Radarr, Sonarr, qBittorrent and Jellyfin or Plex over your Umbrel's
   network and pushes Live Activities to the iPhones you pair: a download from
-  search to import, what plays on Jellyfin (with Play/Pause). What goes wrong
+  search to import, what plays on Jellyfin or Plex (with Play/Pause). What goes wrong
   and may last is an alert, a plain notification when it starts and when it's
   over: a service that stops answering, the media disk running low, a problem
   Radarr, Sonarr or Prowlarr report. What the stack removed on its own can be
@@ -47,8 +47,8 @@ description: >-
   app.
 
   3. In Quai's Services page, paste the API key of each service you use:
-  Radarr and Sonarr (Settings → General), Jellyfin (Dashboard → API Keys),
-  and optionally Seerr, Reclaimerr, Cleanuparr and Prowlarr. Their Umbrel
+  Radarr and Sonarr (Settings → General), Jellyfin (Dashboard → API Keys) or
+  Plex (the server owner's X-Plex-Token), and optionally Seerr, Reclaimerr, Cleanuparr and Prowlarr. Their Umbrel
   addresses are already filled in, and each key is checked as you save it.
   For qBittorrent, give the address of your qBittorrent app
   (http://qbittorrent_server_1:8080, or
@@ -81,13 +81,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai now follows downloads from Transmission, Deluge and rTorrent as well as
-  qBittorrent: add yours in Quai's Services page. When Radarr and Sonarr use
-  several download clients, Quai reads all of them instead of only the first.
-  Upcoming is now shown as a calendar, on its screen and on its Home tile.
+  Quai now works with Plex as well as Jellyfin, or with both: what plays on
+  Plex shows on your iPhone, with Play/Pause. Paste your Plex token in Quai's
+  Services page, where Plex's address on your Umbrel is already filled in.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.33.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.34.0
 dependencies: []
 path: ""
 defaultUsername: ""
