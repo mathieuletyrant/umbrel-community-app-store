@@ -44,7 +44,7 @@ services:
     restart: on-failure
 
   cloud:
-    image: ghcr.io/mathieuletyrant/quai:3.33.0@sha256:5605e46b68c2830cbecac070907a8c2abc7f1a5e94f5b69a898b4ab565473019
+    image: ghcr.io/mathieuletyrant/quai:3.34.0@sha256:620cda3b4cd55d7fdb0f48ae0eff11d1d5f134d9ceec7a7c7db776a12f960571
     restart: on-failure
     environment:
       TZ: Etc/UTC
@@ -53,7 +53,7 @@ services:
       - ${APP_DATA_DIR}/data/quai:/keys:ro
 
   home:
-    image: ghcr.io/mathieuletyrant/quai-home:3.33.0@sha256:d03f22f9f8bd19eec88e79c5723b91ad5eb82370c9cf884e0ab230f4f0d9ec22
+    image: ghcr.io/mathieuletyrant/quai-home:3.34.0@sha256:368e17e5243c90600ab037677caceea1327efbe01c47ecbc2852572c22a6fcef
     restart: on-failure
     command:
       - sh
@@ -73,11 +73,14 @@ services:
       QUAI_RADARR_WEB_URL: http://${DEVICE_DOMAIN_NAME}:7878
       QUAI_SONARR_WEB_URL: http://${DEVICE_DOMAIN_NAME}:8989
       QUAI_JELLYFIN_URL: http://jellyfin_server_1:8096
+      QUAI_PLEX_URL: http://host.docker.internal:32400
       QUAI_RECLAIMERR_URL: http://mathieu-reclaimerr_server_1:8000
       QUAI_SEERR_URL: http://jellyseerr_server_1:5055
       QUAI_CLEANUPARR_URL: http://mathieu-cleanuparr_server_1:11011
       QUAI_PROWLARR_URL: http://prowlarr_server_1:9696
       QUAI_QBITTORRENT_USERNAME: admin
+    extra_hosts:
+      - host.docker.internal:host-gateway
     volumes:
       - ${APP_DATA_DIR}/data/home:/data
       - ${UMBREL_ROOT}/data/storage/downloads:/downloads:ro
