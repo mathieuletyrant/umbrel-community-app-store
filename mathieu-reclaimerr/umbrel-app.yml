@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Candidate cards now show the Radarr/Sonarr tags of the instances their rules select, and Media Details combines the tags of all enabled instances; run Sync Media to fill them in for existing items. Automatic cleanup rechecks tag rules right before deleting and holds a candidate when the rule no longer matches or its tags can't be read. Approving a protection also updates the displayed tags.
+  Cleanup rules get a Watch history option, Any copy, which counts watches recorded before a file was re-added or a library was rebuilt; Current copy stays the default. Rules can also use a new hardlink count condition on media files.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0628---2026-12-15
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0630---2026-12-16
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
