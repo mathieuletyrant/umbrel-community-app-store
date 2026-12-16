@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.35.0"
+version: "3.36.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,14 +81,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The space a deletion or a seed cleanup gives back is now worked out from the
-  copies of the files on the media disk (which torrents share them, and
-  whether a copy outside the torrents still holds them), not guessed from
-  sizes. A removal that freed nothing says why, for example "Deleted · 1
-  torrent left". What Quai last worked out is kept across restarts.
+  The iPhone app gains themes and a custom color, follows the iPhone's text
+  size, and a title's page takes its poster's colors and uses the width of a
+  wide screen. The Home tiles can be moved and Wanted shows posters. The
+  app's first screen scans the pairing code or opens a demo home, which now
+  has a poster and a summary for every title. The Upcoming tile's calendar
+  lists as many things as a day has dots.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.35.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.36.0
 dependencies: []
 path: ""
 defaultUsername: ""
