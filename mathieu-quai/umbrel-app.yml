@@ -81,11 +81,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Fix: when a seed cleanup removes a title that has already left the library,
-  Quai now reports the space it gave back.
+  The space a deletion or a seed cleanup gives back is now worked out from the
+  copies of the files on the media disk (which torrents share them, and
+  whether a copy outside the torrents still holds them), not guessed from
+  sizes. A removal that freed nothing says why, for example "Deleted · 1
+  torrent left". What Quai last worked out is kept across restarts.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.34.2
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.35.0
 dependencies: []
 path: ""
 defaultUsername: ""
