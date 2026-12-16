@@ -54,14 +54,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-2.jpg
 releaseNotes: >-
-  Posterizarr 4.0.10 makes Apprise notifications configurable: a new compact
-  style (now the default) or the detailed one, optional artwork attachments,
-  and for Recently Added runs a message per item, a single summary with the
-  total runtime, or both. All three options are in the config editor under
-  Language & Notifications. The dashboard's Recently Added cards now load
-  cached WebP thumbnails instead of the full-size artwork.
+  Posterizarr 4.0.11 adds MediUX as an artwork provider: it can be placed in
+  the provider order, limited to your preferred creators, and MediUX YAML
+  links can be imported in the set browser. Episode title cards can now be
+  blurred to avoid spoilers for shows carrying a Plex label or Jellyfin/Emby
+  tag of your choice. This release also makes CSV exports, Sonarr/Radarr
+  matching and concurrent runs more reliable.
 
-  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.10
+  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.11
 dependencies: []
 path: ""
 defaultUsername: ""
