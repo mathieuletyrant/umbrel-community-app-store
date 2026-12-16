@@ -7,7 +7,7 @@ name: Hermes Agent
 tagline: The self-improving AI agent, reachable from your phone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/icon.png
 # renovate: datasource=docker depName=nousresearch/hermes-agent
-version: "1.0.4"
+version: "1.0.5"
 port: 18791
 description: >-
   Hermes Agent by Nous Research is an AI agent that gets better the more you
@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  A maintenance release focused on speed and reliability: the gateway, the Webapp and the CLI get many fixes, chats switch and render faster, and resuming long sessions is quicker. Goals that run out of turns can now be continued from their card or with `/goal continue`, and the default goal budget rises from 20 to 250 turns. Live voice can run GPT-Live on Nous credits, audio and video files reach GPT-6.3 Astra natively, and the CLI stays usable and refuses new worktrees when the disk is nearly full.
+  A patch release that rolls up 358 upstream changes. Named SSH machines can now be used as agent devices, with a new `hermes machines` command, and plugins can keep skill edits out of the automatic background reviews. Media generation gains Kling 4.5 Preview, HappyWan reference audio, video end frames and camera controls, Codex shows when its quota resets, and the plugin catalog has new entries.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5
 dependencies: []
 path: ""
 defaultUsername: "admin"
