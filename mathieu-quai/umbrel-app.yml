@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.34.0"
+version: "3.34.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,12 +81,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai now works with Plex as well as Jellyfin, or with both: what plays on
-  Plex shows on your iPhone, with Play/Pause. Paste your Plex token in Quai's
-  Services page, where Plex's address on your Umbrel is already filled in.
+  Fixes: when Reclaimerr carries out a deletion, Quai now reports the space
+  it freed even if no iPhone had opened Upcoming beforehand. In the week view,
+  the dots now take the colour of their service, like their rows.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.34.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.34.1
 dependencies: []
 path: ""
 defaultUsername: ""
