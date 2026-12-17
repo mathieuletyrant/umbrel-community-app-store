@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.36.0"
+version: "3.37.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,15 +81,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The iPhone app gains themes and a custom color, follows the iPhone's text
-  size, and a title's page takes its poster's colors and uses the width of a
-  wide screen. The Home tiles can be moved and Wanted shows posters. The
-  app's first screen scans the pairing code or opens a demo home, which now
-  has a poster and a summary for every title. The Upcoming tile's calendar
-  lists as many things as a day has dots.
+  A title's page shows the torrents seeding its files, and a movie or a
+  series can be deleted from the app, with its torrents or leaving them
+  seeding. The Library's posters show the facts each iPhone chooses, and it
+  sorts by rating. To fix, the requests and For you follow an action wherever
+  it was done, and Upcoming ties torrents to titles by what Radarr and Sonarr
+  imported.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.36.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.37.0
 dependencies: []
 path: ""
 defaultUsername: ""
