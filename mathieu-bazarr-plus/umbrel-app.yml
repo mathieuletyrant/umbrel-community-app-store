@@ -7,7 +7,7 @@ name: Bazarr+
 tagline: Subtitles for movies, TV and sports, with or without Sonarr and Radarr
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/icon.png
 # renovate: datasource=docker depName=ghcr.io/lavx/bazarr
-version: "2.8.1"
+version: "2.8.2"
 port: 6768
 description: >-
   Bazarr+ is a hard fork of Bazarr. It keeps what Bazarr does (language profiles, scheduled
