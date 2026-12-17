@@ -66,15 +66,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-4.jpg
 releaseNotes: >-
-  WhisperAI is now a plugin installed from the Plugin Hub, with local models and a per-title choice
-  of whether it runs as a fallback, on demand or not at all. The remaining built-in subtitle
-  providers and the automatic translation move to the official plugin catalog: Bazarr+ installs
-  their replacements and carries your settings over at the first start. Silo is now refreshed
-  through its API v2, phone menus and spacing are tidier, and long titles no longer fail with
-  "File name too long". The database is updated automatically at the first start.
+  Subtitle sync gains a fourth engine, LAPSE (off until you set it up), FFsubsync now runs in its
+  own process so a stalled sync no longer blocks Bazarr+, and Settings → Subtitles can cap how many
+  syncs run at once. Forced subtitles are found again through the Provider Hub and no longer get
+  replaced or mislabelled by normal ones. Backups can be uploaded in System → Backup, the Jobs
+  Manager shows WhisperAI's progress and how long each job took, and the Series view can filter
+  continuing and ended shows. The database is updated automatically at the first start.
 
 
-  Full release notes can be found at https://github.com/LavX/bazarr/releases/tag/v2.8.1
+  Full release notes can be found at https://github.com/LavX/bazarr/releases/tag/v2.8.2
 dependencies: []
 path: ""
 defaultUsername: ""
