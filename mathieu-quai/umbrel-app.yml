@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.37.1"
+version: "3.37.2"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,12 +81,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Deleting a title now says how much space comes back from its own files,
-  whether a torrent holds them or not. On the iPhone, a title's page shows
-  its size once instead of twice.
+  A title's page and Delete now find every torrent seeding its files by the
+  library's own file. Before, they counted 0 torrents once the torrent a file
+  was imported from was gone, or for a file imported by hand, while others
+  still seeded it.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.37.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.37.2
 dependencies: []
 path: ""
 defaultUsername: ""
