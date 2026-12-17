@@ -81,15 +81,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A title's page shows the torrents seeding its files, and a movie or a
-  series can be deleted from the app, with its torrents or leaving them
-  seeding. The Library's posters show the facts each iPhone chooses, and it
-  sorts by rating. To fix, the requests and For you follow an action wherever
-  it was done, and Upcoming ties torrents to titles by what Radarr and Sonarr
-  imported.
+  Deleting a title now says how much space comes back from its own files,
+  whether a torrent holds them or not. On the iPhone, a title's page shows
+  its size once instead of twice.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.37.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.37.1
 dependencies: []
 path: ""
 defaultUsername: ""
