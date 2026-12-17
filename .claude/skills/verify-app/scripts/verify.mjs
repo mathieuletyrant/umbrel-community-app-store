@@ -691,10 +691,10 @@ async function runSteps(ctx, appId, port, steps, out, {page, final = true, vars 
 					break
 				case 'see':
 					if (arg.reload) await seeWithReload(page, arg)
-					else await locate(page, arg).waitFor({state: 'visible'})
+					else await locate(page, arg).waitFor({state: 'visible', timeout: arg.timeout})
 					break
 				case 'click':
-					await locate(page, arg).click()
+					await locate(page, arg).click({timeout: arg.timeout})
 					break
 				case 'fill':
 					await locate(page, arg).fill(interpolate(arg.value, appId, vars))
