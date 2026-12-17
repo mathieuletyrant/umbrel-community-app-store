@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/_i/*"
 
   server:
-    image: ghcr.io/ignisda/ryot:v10.6.5@sha256:d834ed8dcc3d0f6548dcf0a07c365b7f6aeedc5a41f40105092b67f41493a4e3
+    image: ghcr.io/ignisda/ryot:v10.6.6@sha256:fc731064f8684f3f959b135759a07b160c36729368c6487ef81686be130d8024
     restart: on-failure
     depends_on:
       db:
