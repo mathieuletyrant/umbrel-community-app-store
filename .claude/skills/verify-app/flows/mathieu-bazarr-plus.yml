@@ -25,7 +25,8 @@ steps:
   # Installs and enables the recommended providers; Bazarr+ restarts once to load them.
   - click: {role: button, name: recommended providers}
   - see: Enable and configure providers
-  - click: {role: button, name: Continue, exact: true}
+  # Continue stays disabled until all 40 are installed and enabled (about 2 minutes).
+  - click: {role: button, name: Continue, exact: true, timeout: 240000}
   - see: {text: Translation is set up, reload: true}
   - click: {role: button, name: Continue, exact: true}
   - see: General basics

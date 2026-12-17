@@ -139,6 +139,7 @@ steps:                        # run on http://localhost:<port>, in order
   - click: Fresh Start                        # string = visible text
   - click: {role: button, name: Continue}     # or {css}, {label}, {placeholder}, {text}; add exact: true
   - click: {css: "[role=dialog] li", text: Films}   # css + text = the css matches that contain text
+  - click: {role: button, name: Continue, timeout: 240000}   # click/see wait 30 s; timeout (ms) for a slow one
   - fill: {label: Password, exact: true, value: secret}
   - select: {css: "#arr-type", value: radarr}
   - check: {label: I agree}
