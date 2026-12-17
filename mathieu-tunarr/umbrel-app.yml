@@ -7,7 +7,7 @@ name: Tunarr
 tagline: Turn your media library into live TV channels
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tunarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/chrisbenincasa/tunarr
-version: "2026.12.0"
+version: "2026.12.1"
 port: 8023
 description: >-
   Tunarr builds classic, always-on TV channels out of the movies, shows and
@@ -55,15 +55,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tunarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tunarr/gallery-3.jpg
 releaseNotes: >-
-  Adds Remote Streams: external video URLs, online videos (yt-dlp) and live
-  streams (streamlink) can be scheduled on channels using the ErsatzTV next
-  backend. Keyword search gets selectable fields and a multi-line filter box,
-  Settings > General is rebuilt with tabs, and Italian is now available. The
-  container now runs Tunarr as user 1000 instead of root, taking ownership of
-  its existing data automatically. Also fixes audio drift, Jellyfin streams
-  that kept transcoding after viewers left, and many scheduling and scan issues.
+  Filler can now have its own audio level, the XMLTV, HDHomeRun and Features
+  settings pages are rebuilt, and Tunarr warns when a channel's watermark is
+  disabled by its transcode config. Fixes playback that didn't start during
+  subtitle gaps, QSV subtitle burn-in, guide times after a channel update,
+  playlist order in slot schedules and RTSP remote streams. Library scans are
+  faster and no longer overlap, and dependencies are updated with security fixes.
 
-  Full release notes can be found at https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.0
+  Full release notes can be found at https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.1
 
 dependencies: []
 path: ""
