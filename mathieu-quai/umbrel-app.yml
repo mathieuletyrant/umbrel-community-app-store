@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.37.2"
+version: "3.38.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,13 +81,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A title's page and Delete now find every torrent seeding its files by the
-  library's own file. Before, they counted 0 torrents once the torrent a file
-  was imported from was gone, or for a file imported by hand, while others
-  still seeded it.
+  This release changes the iPhone app only; Quai Home and Quai Cloud work as
+  before. The Library's filter and the Home's Wanted tile now show the titles
+  that aren't out yet, and the Home's Storage tile shows the same figures as
+  the Storage screen.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.37.2
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.38.0
 dependencies: []
 path: ""
 defaultUsername: ""
