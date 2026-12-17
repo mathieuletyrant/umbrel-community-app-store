@@ -1,4 +1,4 @@
-verified: 2.8.1 on umbrelOS 2.0.1 (2026-12-15)
+verified: 2.8.2 on umbrelOS 2.0.1 (2026-12-17)
 requires: [radarr]
 timeout: 480
 vars:
