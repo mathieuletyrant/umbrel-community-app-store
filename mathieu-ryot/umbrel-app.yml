@@ -7,7 +7,7 @@ name: Ryot
 tagline: Track the movies, shows, books, games and workouts of your life in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/icon.png
 # renovate: datasource=docker depName=ghcr.io/ignisda/ryot
-version: "10.6.5"
+version: "10.6.6"
 port: 8010
 description: >-
   Ryot ("Roll Your Own Tracker") keeps track of everything you watch, read,
@@ -59,12 +59,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Security fix: collection recommendations are now only shown to members of
-  that collection, so other users can no longer read recommendations from a
-  collection they don't belong to.
+  Security fix: a logged-in user could get a download link for another user's
+  uploads or account exports; links are now only signed for your own files.
+  Nightly metadata updates no longer drop an entry when two of them share a
+  person, studio or group, and duplicate genres created by that race are
+  merged automatically on first start.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.5
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.6
 dependencies: []
 path: ""
 defaultUsername: ""
