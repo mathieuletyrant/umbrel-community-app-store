@@ -82,12 +82,11 @@ support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
   This release changes the iPhone app only; Quai Home and Quai Cloud work as
-  before. The Library's filter and the Home's Wanted tile now show the titles
-  that aren't out yet, and the Home's Storage tile shows the same figures as
-  the Storage screen.
+  before. The Services screen is now a grid that includes the VPN's card, and
+  the Home's Services tile shows the VPN too.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.38.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.40.0
 dependencies: []
 path: ""
 defaultUsername: ""
