@@ -81,12 +81,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  This release changes the iPhone app only; Quai Home and Quai Cloud work as
-  before. The Services screen is now a grid that includes the VPN's card, and
-  the Home's Services tile shows the VPN too.
+  This release fixes the iPhone app only: its App Store icon shows the ring
+  again instead of a solid block. Quai Home and Quai Cloud work as before.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.40.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.40.1
 dependencies: []
 path: ""
 defaultUsername: ""
