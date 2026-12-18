@@ -135,6 +135,10 @@ environment:
     services:
       - home
     note: Optional. A Reclaimerr API key (Settings → Integrations, scopes candidates:manage and system:read, and events:read to hear when it deleted a title), to list scheduled deletions under To fix and keep a title.
+  - name: QUAI_GLUETUN_API_KEY
+    services:
+      - home
+    note: Optional, rather set in Quai's Services page. For qBittorrent VPN, its default password shown in umbrelOS, so Quai shows the VPN and can restart it.
   - name: QUAI_QBITTORRENT_URL
     services:
       - home

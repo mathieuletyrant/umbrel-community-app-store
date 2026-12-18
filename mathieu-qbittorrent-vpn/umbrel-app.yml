@@ -9,7 +9,7 @@ name: qBittorrent VPN
 tagline: qBittorrent behind a VPN, with a kill switch and port forwarding
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-qbittorrent-vpn/icon.png
 # renovate: datasource=docker depName=ghcr.io/hotio/qbittorrent
-version: "5.3.1-patch.1"
+version: "5.3.1-patch.2"
 port: 8185
 description: >-
   The qBittorrent BitTorrent client, with all of its traffic sent through your
@@ -72,6 +72,12 @@ description: >-
   their settings (⋯ → Settings → Connections) and Transmission can be
   uninstalled. On a fresh install they still add a Transmission download
   client that points at the official app: delete it.
+
+
+  Quai can show whether the VPN is up and restart it from the iPhone: in
+  Quai's Services page, set Gluetun to
+  http://mathieu-qbittorrent-vpn_gluetun_1:8000 with this app's default
+  password as its key.
 developer: qBittorrent
 website: https://www.qbittorrent.org/
 submitter: Mathieu Le Tyrant
@@ -83,7 +89,8 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-qbittorrent-vpn/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-qbittorrent-vpn/gallery-3.jpg
 releaseNotes: >-
-  Rebuilt qBittorrent 5.3.1 image from hotio with the latest base system updates.
+  Quai can now read the VPN's status, address and forwarded port from Gluetun, and restart the VPN,
+  with this app's default password as its key.
 dependencies: []
 path: ""
 defaultUsername: "admin"

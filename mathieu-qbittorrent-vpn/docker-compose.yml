@@ -26,6 +26,12 @@ services:
         routes = ["PUT /v1/vpn/status"]
         auth = "apikey"
         apikey = "$$CONTROL_API_KEY"
+
+        [[roles]]
+        name = "quai"
+        routes = ["GET /v1/vpn/status", "GET /v1/publicip/ip", "GET /v1/openvpn/portforwarded", "PUT /v1/vpn/status"]
+        auth = "apikey"
+        apikey = "$$QUAI_API_KEY"
         TOML
         exec /gluetun-entrypoint
     environment:
@@ -35,6 +41,7 @@ services:
       PUBLICIP_FILE: /gluetun/ip
       HTTP_CONTROL_SERVER_AUTH_CONFIG_FILEPATH: /tmp/auth.toml
       CONTROL_API_KEY: ${APP_SEED:?APP_SEED is not set}
+      QUAI_API_KEY: ${APP_PASSWORD:?APP_PASSWORD is not set}
     volumes:
       - ${APP_DATA_DIR}/data/gluetun:/gluetun
     restart: on-failure
