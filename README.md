@@ -145,6 +145,7 @@ settings. Apps on your Umbrel reach each other by these addresses (copy them fro
 | Transmission | `http://transmission_server_1:9091` (RPC: `/transmission/rpc`) | none |
 | Transmission VPN | `http://mathieu-transmission-vpn_gluetun_1:9091` (RPC: `/transmission/rpc`) | none |
 | qBittorrent VPN | `http://mathieu-qbittorrent-vpn_gluetun_1:8080` | `admin` and the app's default password (umbrelOS) |
+| qBittorrent VPN (Gluetun control server) | `http://mathieu-qbittorrent-vpn_gluetun_1:8000` | header `X-API-Key`: the app's default password (umbrelOS) |
 | Gluetun (HTTP proxy) | host `mathieu-gluetun_gluetun_1`, port `8888`, username `proxy` | its default password |
 | Plex | `http://host.docker.internal:32400` | your Plex token |
 | Jellyfin | `http://jellyfin_server_1:8096` | Dashboard → API Keys |
