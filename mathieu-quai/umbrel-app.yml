@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.40.1"
+version: "3.41.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,11 +81,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  This release fixes the iPhone app only: its App Store icon shows the ring
-  again instead of a solid block. Quai Home and Quai Cloud work as before.
+  A title's page now shows Bazarr's subtitles per episode and offers an
+  interactive search. The Trackers screen shows the state of every Prowlarr
+  indexer, a failed pairing names the Quai Cloud it asked with help one tap away,
+  and freeing space no longer depends on the order torrents are listed in. On
+  iPhone, the Library shows small posters four in a row, and a What's new screen
+  appears once after an update.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.40.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.41.0
 dependencies: []
 path: ""
 defaultUsername: ""
