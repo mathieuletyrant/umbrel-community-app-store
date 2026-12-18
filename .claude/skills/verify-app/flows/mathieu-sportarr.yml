@@ -1,4 +1,4 @@
-verified: 4.1.14.1124 on umbrelOS 2.0.1 (2026-12-15)
+verified: 4.1.15.1125 on umbrelOS 2.0.1 (2026-12-18)
 egress: true
 steps:
   - goto: /

@@ -7,7 +7,7 @@ name: Sportarr
 tagline: PVR for sports — monitors leagues, grabs releases, organizes your library
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sportarr/icon.png
 # renovate: datasource=docker depName=sportarr/sportarr
-version: "4.1.14.1124"
+version: "4.1.15.1125"
 port: 1867
 description: >-
   Sportarr is a sports PVR built in the style of Sonarr and Radarr. It monitors
@@ -42,13 +42,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sportarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sportarr/gallery-4.jpg
 releaseNotes: >-
-  Each league now has its own event-age limits for automatic downloads and upgrades, and the Test button on a Torznab or Newznab indexer runs a real query. A second Jellyfin plugin build targets Jellyfin 12. Fixes cover DVR recording windows and their notifications, deep sync of large leagues, season mismatches, imports of part files and Telegram notifications.
+  Security release: the IPTV stream debug page now requires a login, as it could expose the username and password of an Xtream Codes IPTV source to anyone who could reach Sportarr. An event re-booked after a failed DVR recording keeps its padding and wider window, and Jellyfin offers plugin updates again.
 
 
-  Settings and the database carry over; the new league limits are unlimited until you set them.
+  Settings and the database carry over. If Sportarr is reachable from outside your home network and you use an Xtream Codes source, change that IPTV password.
 
 
-  Full release notes can be found at https://github.com/Sportarr/Sportarr/releases/tag/v4.1.14.1124
+  Full release notes can be found at https://github.com/Sportarr/Sportarr/releases/tag/v4.1.15.1125
 
 dependencies: []
 path: ""
