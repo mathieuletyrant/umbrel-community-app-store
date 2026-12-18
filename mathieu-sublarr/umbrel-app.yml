@@ -7,7 +7,7 @@ name: Sublarr
 tagline: All-in-one subtitle manager & translator for the *arr stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/abrechen2/sublarr
-version: "1.24.0"
+version: "1.24.1"
 port: 5765
 description: >-
   Sublarr is a self-hosted subtitle manager and LLM translator for anime and
@@ -52,13 +52,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  The setup wizard now offers translation and every automation with a switch, and ends with a summary; Settings show hints for missing or broken setup.
-  Activity lists what runs now and what is scheduled, the History tab records everything Sublarr does with an undo for changes that have a backup, and subtitle backups now go to a hidden .sublarr/backups folder instead of next to the video.
-  New opt-in tools remove sign cues from SRT files, extract or drop embedded tracks and unwanted audio languages, and audit subtitles that belong to another episode; the Sonarr/Radarr timeout is now a setting.
-  With two Sonarr or Radarr instances, existing settings stay with the first one: check the second instance's settings once.
+  The stream sweep now removes every embedded subtitle track whose language is not in your language profile (SDH and forced included) without writing a sidecar first; the original still goes to the trash and can be undone.
+  Cleanup switches and dialogs now say which languages are kept, pending originals are easier to review, a short rate limit parks a provider for minutes instead of an hour, and bulk approvals postpone items instead of failing.
+  Repair tools get their own pages, the duplicate-dialogue check can run weekly (off by default), and language profiles can require a minimum quality before an original replaces a machine translation.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.24.0
+  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.24.1
 dependencies: []
 path: ""
 defaultUsername: ""
