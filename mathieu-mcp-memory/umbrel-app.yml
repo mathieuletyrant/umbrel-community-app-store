@@ -56,16 +56,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-4.jpg
 releaseNotes: >-
-  Dates in searches are now read as written: "january 2025", "november 5,
-  2025" or "15 january 2025" search that month or day instead of the most
-  recent one. Search and recall no longer return consolidation run logs in
-  place of memories, hybrid search ranks keyword-only matches properly, and
-  short documents are stored as one chunk instead of being dropped. The
-  dashboard's memory graph gains relationship-type filters and is easier to
-  read when dense.
+  Markdown documents no longer lose short sections next to a long one, and a
+  "#" comment inside a code block no longer cuts it apart. Recall now honours
+  "last 2 weeks"-style windows even when the query has another time word. The
+  dashboard's search refreshes after you create or edit a memory, and Ctrl+K /
+  Cmd+K focus the search box again. An optional tool profile can advertise
+  fewer MCP tools to clients.
 
 
-  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.4.0
+  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.5.0
 dependencies: []
 path: ""
 defaultUsername: mcp
