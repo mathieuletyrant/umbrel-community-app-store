@@ -64,10 +64,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  search_media can now find a Lidarr album by its title (kind "album"). Saving
-  the configuration no longer breaks long lines in config.yaml.
+  A new read-only Tracearr adapter lets the assistant read Tracearr's
+  monitoring data. get_playback now shows the play method and what transcoded
+  and why, and household reports say what nobody played. Setup hints now point
+  to the page where each service keeps its API key.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#290-2026-12-15
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2100-2026-12-19
 
 dependencies: []
 path: ""
