@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Cleanup rules get a Watch history option, Any copy, which counts watches recorded before a file was re-added or a library was rebuilt; Current copy stays the default. Rules can also use a new hardlink count condition on media files.
+  Sign-in through OIDC can now skip the login page with AUTH_SSO_AUTO_LOGIN, and SERVICE_TLS_VERIFY lets Reclaimerr accept untrusted certificates from connected services. Season cleanup now reports the removed Sonarr copy's file sizes in History and in Cleanup Files Removed notifications when another copy remains.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0630---2026-12-16
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0631---2026-12-19
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
