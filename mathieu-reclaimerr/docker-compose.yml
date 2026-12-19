@@ -7,7 +7,7 @@ services:
       APP_PORT: 8000
 
   server:
-    image: ghcr.io/jessielw/reclaimerr:0.6.30@sha256:584ae0789f7aab928762d1d00360da9cc07e697402429c92bf130a263bdfe5f1
+    image: ghcr.io/jessielw/reclaimerr:0.6.31@sha256:c62d04881666dca84a96366c7955b4b07407516b0773ca8f467b4062da507ac7
     environment:
       - TZ=Etc/UTC
       - PUID=1000
