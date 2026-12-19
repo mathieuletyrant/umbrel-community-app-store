@@ -62,14 +62,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
 releaseNotes: >-
-  The Add to library dialog now sets a series' preferred and blocked scanlation groups before the
-  first download, very large folders (thousands of chapters) are indexed again, and a bracketed
-  year or scan tag in a file name is no longer read as the chapter number. Saved offline chapters
-  are easier to manage, the iPhone app signs in with Password AutoFill, and the app no longer
-  drops into offline mode behind a Cloudflare Tunnel.
+  ComicVine can now be chosen as a library's metadata provider for comics (with a free API key
+  under Admin → Settings), and chapters can be translated ahead in the background from the series
+  page. Folders that mix loose chapters with subfolders now index each subfolder as its own
+  series, and the 18+ filter can hide whole libraries or apply a genre to chosen libraries only.
 
 
-  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.112.0
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.113.0
 dependencies: []
 path: ""
 defaultUsername: ""
