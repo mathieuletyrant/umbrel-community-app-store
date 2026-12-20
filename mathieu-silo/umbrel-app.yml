@@ -64,12 +64,11 @@ repo: https://github.com/Silo-Server/silo-server
 support: https://github.com/Silo-Server/silo-server/issues
 gallery: []
 releaseNotes: >-
-  About 500 builds since build-2249. Server settings, backups, Discord, MDBList, AI providers
-  and official plugins can now be set from environment variables, and secrets read from files.
-  Titles get 1–10 ratings with half stars, a movie's page shows the collections it is in, the
-  admin Activity page is redesigned, and the web app offers 14 more languages. Notifications
-  now cover only the next episode and wanted titles: the favourites, watchlist and continue
-  watching notification options are gone.
+  About 500 builds since build-2744. Series can follow their own episode order and seasons
+  can be arranged by hand, people can report problems with a
+  title, admins get playback Insights and a password policy, and private MDBList lists sync
+  into collections. Hardware transcoding now deinterlaces on NVENC, QSV and VAAPI and burns in
+  image subtitles on NVIDIA GPUs. Playback marks an item watched when it reaches the end credits.
 
 
   Full release notes can be found at https://github.com/Silo-Server/silo-server/commits/main
