@@ -64,9 +64,9 @@ support: https://github.com/bitr8/agregarr-dev/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-agregarr/gallery-1.jpg
 releaseNotes: >-
-  A feature release. Overlay sets can be exported, imported, applied and removed as a bundle, Home screen rotations can swap collections every 2 to 6 weeks, and collection schedules now run from a fixed start time, with the next sync shown in the form. Sign-in is limited to the Plex server owner and the users allowed on it (existing users keep access). Also a minimum runtime filter for auto-requested movies, Trakt custom lists past 250 items, a TMDB ID option for TV placeholder folders, safer saving of settings, and many fixes to overlays, posters and syncs.
+  A bug fix release. Trailer placeholders download again: the bundled yt-dlp is updated so it can get past YouTube's new JavaScript challenge. YouTube now also asks for sign-in, so set up the YouTube cookies file in Settings > Downloads for trailer placeholders to work.
 
-  Full release notes can be found at https://github.com/bitr8/agregarr-dev/releases/tag/v2.15.0
+  Full release notes can be found at https://github.com/bitr8/agregarr-dev/releases/tag/v2.15.1
 
 dependencies: []
 path: ""
