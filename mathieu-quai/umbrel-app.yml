@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.44.0"
+version: "3.44.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,14 +81,11 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Settings on iOS now has an "Add or request" menu, and Copy diagnostics is left
-  to the report. Reports now also hide a key changed since setup and a
-  password containing an @, and leave out Docker's health checks and repeated
-  iOS lines. On iOS, clearing the Library's search no longer opens the title under
-  it, and the current tab is read only once at launch.
+  On iOS, the "Add or request" choice now says where each option sends the
+  title, and the request option is hidden when no Seerr is connected.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.44.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.44.1
 dependencies: []
 path: ""
 defaultUsername: ""
