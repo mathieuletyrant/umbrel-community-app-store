@@ -14,7 +14,7 @@ name: Uchiyomi
 tagline: Self-hosted manga server that downloads new chapters too
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/icon.png
 # renovate: datasource=docker depName=ghcr.io/angelosha/uchiyomi
-version: "0.113.0"
+version: "0.114.0"
 port: 8110
 description: >-
   Uchiyomi is a manga, manhwa and webtoon server that also downloads. It serves the CBZ, CBR,
@@ -62,13 +62,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
 releaseNotes: >-
-  ComicVine can now be chosen as a library's metadata provider for comics (with a free API key
-  under Admin → Settings), and chapters can be translated ahead in the background from the series
-  page. Folders that mix loose chapters with subfolders now index each subfolder as its own
-  series, and the 18+ filter can hide whole libraries or apply a genre to chosen libraries only.
+  You can now choose which chapters to save offline from a series' More → Chapters menu: the next
+  few, from the beginning, every unread chapter, the whole series, or a hand-picked set. Saves wait
+  in a per-account queue, and a new Offline page shows each save's progress, size and speed, with
+  pause, resume, cancel and retry.
 
 
-  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.113.0
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.114.0
 dependencies: []
 path: ""
 defaultUsername: ""
