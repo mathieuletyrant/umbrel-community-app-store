@@ -7,7 +7,7 @@ name: Picsou
 tagline: Track bank accounts, brokerage, crypto and net worth in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/icon.png
 # renovate: datasource=docker depName=ghcr.io/cloeille/picsou-finance
-version: "1.3.14"
+version: "1.3.15"
 port: 8484
 description: >-
   Picsou is a self-hosted personal finance dashboard: bank accounts, livrets,
@@ -65,13 +65,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  Each kind of account now has its own page, accounts and positions are added and edited in
-  clearer windows, and the Budget lists operations in a table with a single date range. A
-  categorization can be undone, La Première Brique wallet operations are imported as
-  transactions, and a Kraken Nano balance now syncs as XNO. Also fixes accounts the bank
-  stopped listing keeping their last balance, and many layout issues on phones and tablets.
+  La Première Brique loans are now one crowdfunding account with each loan's details, schedule,
+  upcoming and late instalments and monthly repayments, and its history is rebuilt from the first
+  import; the next sync moves the per-loan accounts of earlier versions into it automatically. The
+  dark theme is now grey, figures are laid out as table rows, and edit forms hide amounts in privacy
+  mode. Also fixes Budget transaction categories after a reload, sync status in the accounts list,
+  Enable Banking zero balances, a wrong Finary password locking its tab, and La Banque Postale
+  accounts without savings.
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.14
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.15
 
 dependencies: []
 path: ""
