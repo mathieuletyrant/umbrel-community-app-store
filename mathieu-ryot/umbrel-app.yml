@@ -59,14 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Security fix: a logged-in user could get a download link for another user's
-  uploads or account exports; links are now only signed for your own files.
-  Nightly metadata updates no longer drop an entry when two of them share a
-  person, studio or group, and duplicate genres created by that race are
-  merged automatically on first start.
+  Security fix: a logged-in user could edit or overwrite a workout belonging
+  to another user if they knew its ID; workout edits now require that you own
+  the workout.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.6
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.7
 dependencies: []
 path: ""
 defaultUsername: ""
