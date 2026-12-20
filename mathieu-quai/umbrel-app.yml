@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.42.0"
+version: "3.43.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,13 +81,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Search now goes through Radarr and Sonarr instead of Seerr, so a home without
-  Seerr can find and add movies and series too. Seerr is only used for requests,
-  the Requests screen and For you; a title added from Quai takes the quality
-  profile, folder and tags of the last title added to Radarr or Sonarr.
+  Quai Home now keeps its logs so they can go into a report, and the app can
+  share one report file with its own logs, Quai Home's and any crashes. On iOS,
+  a title on its way in Live now opens its page, and closing a title opened from
+  the Library's search no longer opens it again.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.42.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.43.0
 dependencies: []
 path: ""
 defaultUsername: ""
