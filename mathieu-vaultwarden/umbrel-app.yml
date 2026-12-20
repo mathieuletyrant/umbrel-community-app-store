@@ -7,7 +7,7 @@ name: Vaultwarden
 tagline: Bitwarden-compatible password server with encrypted offsite backups
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/icon.png
 # renovate: datasource=docker depName=vaultwarden/server
-version: "1.37.5-patch.2"
+version: "1.38.0"
 port: 8189
 description: >-
   Vaultwarden is an unofficial Bitwarden-compatible server for your encrypted
