@@ -81,13 +81,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai Home now keeps its logs so they can go into a report, and the app can
-  share one report file with its own logs, Quai Home's and any crashes. On iOS,
-  a title on its way in Live now opens its page, and closing a title opened from
-  the Library's search no longer opens it again.
+  Settings on iOS now has an "Add or request" menu, and Copy diagnostics is left
+  to the report. Reports now also hide a key changed since setup and a
+  password containing an @, and leave out Docker's health checks and repeated
+  iOS lines. On iOS, clearing the Library's search no longer opens the title under
+  it, and the current tab is read only once at launch.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.43.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.44.0
 dependencies: []
 path: ""
 defaultUsername: ""
