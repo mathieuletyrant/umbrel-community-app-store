@@ -7,7 +7,7 @@ name: Vaultwarden
 tagline: Bitwarden-compatible password server with encrypted offsite backups
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/icon.png
 # renovate: datasource=docker depName=vaultwarden/server
-version: "1.37.5-patch.2"
+version: "1.38.0"
 port: 8189
 description: >-
   Vaultwarden is an unofficial Bitwarden-compatible server for your encrypted
@@ -58,7 +58,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-vaultwarden/gallery-3.jpg
 releaseNotes: >-
-  Updates the backup service to the latest rebuild of its 1.27.3 image.
+  This release fixes two security issues (admin panel role changes and account
+  recovery enrollment) and bundles web vault 2026.11.5. It adds Bitwarden's V2
+  account encryption, login with a passkey, Sends limited to specific people,
+  the Send controls policy and experimental custom roles. It is required for
+  Bitwarden clients 2026.12.0 and newer. The account recovery policy now
+  requires the Single organization policy by default, as in Bitwarden.
+
+
+  Full release notes can be found at https://github.com/dani-garcia/vaultwarden/releases/tag/1.38.0
 dependencies: []
 path: ""
 defaultUsername: ""
