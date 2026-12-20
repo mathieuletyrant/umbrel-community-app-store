@@ -44,7 +44,7 @@ services:
     restart: on-failure
 
   cloud:
-    image: ghcr.io/mathieuletyrant/quai:3.42.0@sha256:4b4c980e13a7b9e12eb499ab42a68c95533a09a57fddd66b36de977ad99b079a
+    image: ghcr.io/mathieuletyrant/quai:3.43.0@sha256:431afe09dd0af6614ce3e417b8f651d2e8696c7f49d9067e74698f59663749aa
     restart: on-failure
     environment:
       TZ: Etc/UTC
@@ -53,7 +53,7 @@ services:
       - ${APP_DATA_DIR}/data/quai:/keys:ro
 
   home:
-    image: ghcr.io/mathieuletyrant/quai-home:3.42.0@sha256:acf3b86740947cbd3da652a111f9dfb3e0b9b7bddf2b737683b4c949c667f0e5
+    image: ghcr.io/mathieuletyrant/quai-home:3.43.0@sha256:ba0fce2dac5d7c5da4ebe4387aa4eb343cfa0e11a0089253c4409f8bef32c0e2
     restart: on-failure
     command:
       - sh
