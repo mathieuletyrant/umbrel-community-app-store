@@ -42,13 +42,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-3.jpg
 releaseNotes: >-
-  Each job can now carry its own taste context for AI recommendations, used even when
-  AI mode comes from the global setting. Discover jobs now honour streaming provider
-  exclusions properly (the TVOD option is hidden for them), and large Plex libraries
-  are fetched page by page so the whole library is read.
+  SuggestArr can now use Floppy as a watch-history source, tracks suggestions per user
+  (one person's rejection no longer hides a title from everyone) and can cap how many
+  suggestions per user wait for approval. Jobs gain a country-of-origin filter, Trakt
+  Smart Lists can be imported, and AI jobs rotate the watch history they send and handle
+  provider timeouts gracefully. The database is migrated automatically on first start;
+  older versions can't be reinstalled afterwards.
 
 
-  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.7.0
+  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.8.0
 dependencies: []
 path: ""
 defaultUsername: ""
