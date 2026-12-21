@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.45.0"
+version: "3.46.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,15 +81,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The Home gets boards you swipe between, and a Transfers tile that follows
-  your download clients' speeds. Silo can be the media server, beside Jellyfin
-  and Plex. A series' page can delete a season and monitor it again, a movie
-  added for later gets an interactive search, and the Trackers screen shows
-  each tracker's downloads. The library loads lighter, and a title deleted in
-  Radarr or Sonarr now ends its activities.
+  The Transfers tile opens every torrent, live, and reads both speeds in full.
+  A title added now, or a request you approve, can have its release picked by
+  an interactive search. A long press in Live now removes a title that is on
+  its way, and another app can open a movie or a series in Quai through a
+  title link. A pull on Trackers refreshes everything again, and the iPhone
+  app fills the iPhone Duo's screen.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.45.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.46.0
 dependencies: []
 path: ""
 defaultUsername: ""
