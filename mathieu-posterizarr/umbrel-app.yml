@@ -54,14 +54,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-2.jpg
 releaseNotes: >-
-  Posterizarr 4.0.11 adds MediUX as an artwork provider: it can be placed in
-  the provider order, limited to your preferred creators, and MediUX YAML
-  links can be imported in the set browser. Episode title cards can now be
-  blurred to avoid spoilers for shows carrying a Plex label or Jellyfin/Emby
-  tag of your choice. This release also makes CSV exports, Sonarr/Radarr
-  matching and concurrent runs more reliable.
+  Posterizarr 4.0.12 lets you choose a compact or detailed style for Discord
+  notifications and can optionally alert you when a title change rebuilds an
+  overlay. Plex poster resets can now cover all libraries with exclusions,
+  from the Web UI too, and Runtime History shows local poster previews. It
+  also fixes image routes behind Basic Auth, uploads over missing artwork and
+  MediUX IDs containing "-set-".
 
-  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.11
+  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.12
 dependencies: []
 path: ""
 defaultUsername: ""
