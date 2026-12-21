@@ -7,7 +7,7 @@ name: Weaver
 tagline: Usenet downloader with built-in repair and extraction
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/icon.png
 # renovate: datasource=docker depName=ghcr.io/scryer-media/weaver
-version: "0.17.9"
+version: "0.18.1"
 port: 9390
 description: >-
   Weaver is a self-hosted Usenet downloader written in Rust. Downloading,
@@ -47,10 +47,10 @@ support: https://github.com/scryer-media/weaver/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/gallery-1.jpg
 releaseNotes: >-
-  Weaver 0.17.9 is a bug-fix release. Cancelling several downloads at once no longer deletes the files of the torrents among them unless you tick the new option, removing a Usenet download from the detail panel asks for confirmation, and the panel now closes with its button, Escape or a second click. A password in an NZB's file name no longer appears in the job's name or folder.
+  Weaver 0.18.1 (0.18.0 was not published) adds Usenet uploads with PAR2/PAR3 and NZB output, off until you accept the rights notice on the Upload screen, and lets you create v1, v2 or hybrid torrents from a file or folder. Torrents gain I2P support through your own I2P router, WebRTC peers (on by default, can be turned off in Settings → Torrents), four encryption modes, super-seeding and copyable magnet links. The interface gets a phone and tablet layout and sixteen more languages, uploaded zip/tar/7z archives of NZBs are unpacked into separate jobs, and many repair, history and tracker fixes are included.
 
 
-  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.17.9
+  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.18.1
 dependencies: []
 path: ""
 defaultUsername: "admin"
