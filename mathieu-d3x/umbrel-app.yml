@@ -7,7 +7,7 @@ name: D3X
 tagline: V3X's companion tool for cross-seeding, uploads and seed tracking
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/icon.png
 # renovate: datasource=docker depName=ghcr.io/v3x0rv3x/d3x
-version: "1.1.77"
+version: "1.1.78"
 port: 8733
 description: >-
   D3X is the open-source companion tool of the V3X tracker. It talks to your
@@ -57,17 +57,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  Publish gets a "Freeleech 7 jours dès la mise en ligne" checkbox: D3X turns on
-  the site's 7-day freeleech right after the upload, paid with your V3X tokens
-  (price and balance shown, never ticked by default; if the site refuses, the
-  release is still published and nothing is charged). A cross-seed stuck on
-  "Vérification incomplète" now follows the client: once the torrent is at 100 %
-  there, D3X starts it and the row switches to "En seed" without a click on
-  "Revérifier". When D3X sees the folder but the release is no longer in it, the
-  message names the missing release instead of sending you to the client folders.
+  Cross-seed now works with qBittorrent 4.3 and 4.4, common on seedboxes: instead
+  of showing "Illisible (… HTTP 404)" on every torrent of such a client, D3X reads
+  the torrent's file list, as it already does for Transmission, Deluge and
+  rTorrent. A torrent the client really doesn't know keeps its original error.
 
 
-  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.77
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.78
 dependencies: []
 path: ""
 defaultUsername: ""
