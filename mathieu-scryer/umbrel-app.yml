@@ -7,7 +7,7 @@ name: Scryer
 tagline: A whole *arr stack in one app — movies, series and anime
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scryer/icon.png
 # renovate: datasource=docker depName=ghcr.io/scryer-media/scryer
-version: "0.23.3"
+version: "0.24.0"
 port: 8380
 description: >-
   Scryer replaces Sonarr, Radarr, Prowlarr and Bazarr with a single native
@@ -45,10 +45,13 @@ support: https://github.com/scryer-media/scryer/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scryer/gallery-1.jpg
 releaseNotes: >-
-  Fixes rules built from a chain of helper rules, such as the TRaSH Guides group reputation rule, which failed in 0.23.2 with "native evaluation nesting exceeds limit 64" and held downloads for review. Rules evaluate as they did in 0.23.1 again. Imports already held for review by this error stay held until imported or dismissed by hand.
+  Adds additional quality profiles per library (keep a 1080p and a 2160p file of the same title), transcoding in beta (off until you create a transcode profile and set up a machine to run it), poster overlays for Plex, Jellyfin, Emby and Silo, saved filters, a notification center, new interface styles and eleven new languages. A movie download that is a Blu-ray folder is now read as a disc instead of importing its largest clip: without a transcode profile on its quality profile, the import is held for review.
 
 
-  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.23.3
+  The first start after the update rebuilds the wanted items and the title search index, and queues a background artwork refresh. Automatic subtitle downloads are stricter: the source or release group has to match too, and searches skip unmonitored titles.
+
+
+  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.24.0
 dependencies: []
 path: ""
 defaultUsername: ""
