@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.44.1"
+version: "3.45.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,11 +81,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  On iOS, the "Add or request" choice now says where each option sends the
-  title, and the request option is hidden when no Seerr is connected.
+  The Home gets boards you swipe between, and a Transfers tile that follows
+  your download clients' speeds. Silo can be the media server, beside Jellyfin
+  and Plex. A series' page can delete a season and monitor it again, a movie
+  added for later gets an interactive search, and the Trackers screen shows
+  each tracker's downloads. The library loads lighter, and a title deleted in
+  Radarr or Sonarr now ends its activities.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.44.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.45.0
 dependencies: []
 path: ""
 defaultUsername: ""
