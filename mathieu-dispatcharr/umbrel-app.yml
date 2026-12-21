@@ -54,13 +54,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-dispatcharr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-dispatcharr/gallery-4.jpg
 releaseNotes: >-
-  Fixes plugins that open network sockets with a context manager, and keeps plugin
-  data directories stable when a plugin repository removes or replaces a plugin.
-  New plugin file uploads are now stored in the plugin's persistent data folder so
-  they survive plugin updates; files uploaded before this version may need to be
-  uploaded again after a plugin update.
+  Channel groups can now be ordered by hand, the TV Guide can search programs,
+  and the HDHomeRun tuner count can be set in Stream Settings. Advanced stream
+  analysis is now on by default for smoother joins and buffering, live streams
+  can use random User-Agents, and a safe mode helps recover from startup
+  problems. This release also brings many proxy, recording and plugin fixes,
+  plus security fixes (Django 6.0.11 and tighter per-user access rules).
 
-  Full release notes can be found at https://github.com/Dispatcharr/Dispatcharr/releases/tag/v0.34.1
+  Full release notes can be found at https://github.com/Dispatcharr/Dispatcharr/releases/tag/v0.35.0
 dependencies: []
 path: ""
 defaultUsername: ""
