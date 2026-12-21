@@ -36,7 +36,7 @@ services:
     restart: on-failure
 
   server:
-    image: ghcr.io/v3x0rv3x/d3x:1.1.77@sha256:2d85afe4374d91fb4feb3cd63a5346361f9b29a716b1da1aa1ce23b9aefe632b
+    image: ghcr.io/v3x0rv3x/d3x:1.1.78@sha256:44558dbf6dca4bbd32a8c5157246a0b8a0274cb54f44c58badcce00e79dc7026
     restart: on-failure
     stop_grace_period: 1m
     environment:
