@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.46.0"
+version: "3.47.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,15 +81,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The Transfers tile opens every torrent, live, and reads both speeds in full.
-  A title added now, or a request you approve, can have its release picked by
-  an interactive search. A long press in Live now removes a title that is on
-  its way, and another app can open a movie or a series in Quai through a
-  title link. A pull on Trackers refreshes everything again, and the iPhone
-  app fills the iPhone Duo's screen.
+  Adding a title now has two separate switches, Monitor and Search, and a
+  title's page can turn Monitor on or off. A Radarr or Sonarr that has no
+  webhook to Quai now raises an alert, and Quai reads their history in the
+  meantime so downloads are still followed. A title added for an interactive
+  search opens its releases at once.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.46.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.47.0
 dependencies: []
 path: ""
 defaultUsername: ""
