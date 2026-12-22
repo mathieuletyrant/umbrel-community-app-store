@@ -56,7 +56,8 @@ description: >-
   password. With Transmission instead, or beside it, give
   http://transmission_server_1:9091 (or
   http://mathieu-transmission-vpn_gluetun_1:9091 for Transmission VPN); Deluge
-  and rTorrent are set the same way. The keys stay in this app's data and never leave the Umbrel. Keys
+  and rTorrent are set the same way. Maintainerr takes no key, only its
+  address: http://mathieu-maintainerr_server_1:6246. The keys stay in this app's data and never leave the Umbrel. Keys
   already saved in this app's settings in umbrelOS keep working, and show as
   "Env" in that page.
 
@@ -81,12 +82,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Fixes download clients set with a path in their address (behind a reverse
-  proxy, or with a custom RPC path): Quai Home now calls the client's RPC at
-  that path instead of the default one, so its downloads are followed again.
+  Quai now reads Maintainerr: the deletions it plans show on the To fix list
+  and in Upcoming, and Keep takes a title out of them. Add Maintainerr in
+  Quai's Services page with its address alone
+  (http://mathieu-maintainerr_server_1:6246), it needs no key. The Journal
+  also shows the title edits made from the app, successful or failed.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.48.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.49.0
 dependencies: []
 path: ""
 defaultUsername: ""
