@@ -81,15 +81,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A title's quality profile, folder, tags and series type can now be changed
-  from its page. Quai Home can reach a service that sits behind a reverse
-  proxy: its access headers (a Cloudflare Access service token, say) are set
-  in the Services page. Today, the Lock Screen, the Home and a title's page
-  now show what just happened, and actions on a title are faster on large
-  libraries.
+  Fixes download clients set with a path in their address (behind a reverse
+  proxy, or with a custom RPC path): Quai Home now calls the client's RPC at
+  that path instead of the default one, so its downloads are followed again.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.48.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.48.1
 dependencies: []
 path: ""
 defaultUsername: ""
