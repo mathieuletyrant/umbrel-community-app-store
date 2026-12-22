@@ -7,7 +7,7 @@ name: Boxarr
 tagline: Weekly box office tracking that syncs with Radarr
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-boxarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/iongpt/boxarr
-version: "2.4.0"
+version: "2.4.1"
 port: 8891
 description: >-
   Boxarr is an automated box office tracking application that integrates with
@@ -38,10 +38,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-boxarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-boxarr/gallery-3.jpg
 releaseNotes: >-
-  Boxarr can now ask for its own login, chosen in the new Settings → Security section: off (as before), its own username and password, or an external sign-in proxy. With sign-in on, scripts use an API key from the same page, and the widgets can require a token. After the upgrade sign-in stays off and a banner asks you to choose; on Umbrel the Umbrel login still guards Boxarr either way.
+  Fixes a region code that Box Office Mojo doesn't know (such as `UK` instead of `GB`, or a typo) showing the US & Canada chart as that region's. Boxarr reports the region as unknown again; correct the code, then update any week that has the wrong films. Only region codes set through the environment, `local.yaml` or the API were affected, the regions offered in Settings are all real.
 
 
-  Full release notes can be found at https://github.com/iongpt/boxarr/releases/tag/v2.4.0
+  Full release notes can be found at https://github.com/iongpt/boxarr/releases/tag/v2.4.1
 dependencies: []
 path: ""
 defaultUsername: ""
