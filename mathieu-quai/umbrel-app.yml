@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.47.0"
+version: "3.48.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -81,14 +81,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Adding a title now has two separate switches, Monitor and Search, and a
-  title's page can turn Monitor on or off. A Radarr or Sonarr that has no
-  webhook to Quai now raises an alert, and Quai reads their history in the
-  meantime so downloads are still followed. A title added for an interactive
-  search opens its releases at once.
+  A title's quality profile, folder, tags and series type can now be changed
+  from its page. Quai Home can reach a service that sits behind a reverse
+  proxy: its access headers (a Cloudflare Access service token, say) are set
+  in the Services page. Today, the Lock Screen, the Home and a title's page
+  now show what just happened, and actions on a title are faster on large
+  libraries.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.47.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.48.0
 dependencies: []
 path: ""
 defaultUsername: ""
