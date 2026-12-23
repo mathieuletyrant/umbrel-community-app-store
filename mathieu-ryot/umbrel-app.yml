@@ -59,13 +59,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Security fix: disabling a user now ends their access at once. Their
-  sessions, access links and pending two-factor logins are revoked, and
-  sessions created by earlier versions stop working too. Re-enabling the
-  account requires a fresh login.
+  Privacy fixes for instances with several users, recommended for all of
+  them. Shared collections now show other users' IDs instead of their login
+  names (admins still see names), reviews of private collections are only
+  visible to their authors, and workout details only list media consumed by
+  the workout's owner. Adding an item to a collection now uses the collection
+  you selected, even when another owner has one with the same name.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.6.8
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.0
 dependencies: []
 path: ""
 defaultUsername: ""
