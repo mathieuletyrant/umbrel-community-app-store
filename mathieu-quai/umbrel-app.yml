@@ -82,14 +82,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A security fix for the Quai Cloud: a request that carries neither an
-  iPhone's token nor a pairing code is no longer passed on to the Quai Home
-  linked to it, the Cloud answers it itself. What a Quai Home answers through
-  the Cloud is also always sent as data, never as a page a browser would run.
-  Paired iPhones and pairing work as before.
+  Each service Quai is connected to (Radarr, Sonarr, Plex, Jellyfin, Seerr,
+  the download clients and the others) now has its own tile, on the iPhone
+  app's Home and in its tile gallery, with the service's version and its main
+  figures. In the journal and on the Lock Screen's Live Activity, a long
+  title is no longer cut in its middle: it wraps onto a second line.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.50.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.51.0
 dependencies: []
 path: ""
 defaultUsername: ""
