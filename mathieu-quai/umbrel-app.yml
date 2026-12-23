@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.50.0"
+version: "3.50.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -82,15 +82,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The console has a tile gallery, with a new Downloaded tile, the Transfers
-  tile's last 24 hours and two more Storage views; Recently added is now
-  Added to library. A playback shows its poster, its player and its viewer,
-  and each iPhone chooses the viewers it follows. Downloaded is a new flow
-  event, and today's releases can be a notification at the time each iPhone
-  chooses. The Activity tab is easier to read.
+  A security fix for the Quai Cloud: a request that carries neither an
+  iPhone's token nor a pairing code is no longer passed on to the Quai Home
+  linked to it, the Cloud answers it itself. What a Quai Home answers through
+  the Cloud is also always sent as data, never as a page a browser would run.
+  Paired iPhones and pairing work as before.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.50.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.50.1
 dependencies: []
 path: ""
 defaultUsername: ""
