@@ -1,4 +1,4 @@
-verified: 10.6.8 on umbrelOS 2.0.1 (2026-12-22)
+verified: 10.7.0 on umbrelOS 2.0.1 (2026-12-23)
 logs:
   db: database system is ready to accept connections
 steps:
