@@ -1,0 +1,20 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: mathieu-shoko_server_1
+      APP_PORT: 8111
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: shokoanime/server:v6.0.1@sha256:bbecc1a8e5257469accd1577268ed250260fedac7b209292a23ee780f49e39f1
+    restart: on-failure
+    shm_size: 256m
+    environment:
+      TZ: Etc/UTC
+      PUID: 1000
+      PGID: 1000
+    volumes:
+      - ${APP_DATA_DIR}/data/shoko:/home/shoko/.shoko
+      - ${UMBREL_ROOT}/data/storage/downloads:/downloads

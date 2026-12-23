@@ -42,6 +42,7 @@ Companions for Radarr and Sonarr, torrents behind a VPN, watch trackers, live TV
 - 🧩 [**Scryer**](mathieu-scryer): a whole *arr stack (movies, series, anime) in one binary
 - ⚽ [**Sportarr**](mathieu-sportarr): a PVR for sports leagues and events
 - 🦸 [**Kapowarr**](mathieu-kapowarr): comic book library manager
+- 🌸 [**Shoko**](mathieu-shoko): anime collection manager that identifies files by hash on AniDB, for Jellyfin, Plex and Kodi
 - 📚 [**Uchiyomi**](mathieu-uchiyomi): manga, manhwa and webtoon server and reader that downloads new chapters too
 - 📖 [**Chaptarr**](mathieu-chaptarr): ebooks and audiobooks, the Readarr successor
 - 📰 [**Weaver**](mathieu-weaver): Usenet downloader with PAR2 repair and extraction built in
@@ -159,6 +160,7 @@ settings. Apps on your Umbrel reach each other by these addresses (copy them fro
 | Maintainerr | `http://mathieu-maintainerr_server_1:6246` | none |
 | Tracearr | `http://mathieu-tracearr_server_1:3000` | its settings |
 | Silo | `http://mathieu-silo_server_1:8096` (Jellyfin-compatible) | Silo account, or an API key from its settings |
+| Shoko | `http://mathieu-shoko_server_1:8111` | your Shoko account (username and password) |
 | slskd | `http://mathieu-slskd_server_1:5030` | its options (`web.authentication.api_keys`) |
 | Byparr | `http://mathieu-byparr_server_1:8191` | none |
 | Shredarr | `http://mathieu-shredarr_server_1:8089` (Jellyfin webhook) | none |
