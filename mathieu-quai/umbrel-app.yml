@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.49.0"
+version: "3.50.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -82,14 +82,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai now reads Maintainerr: the deletions it plans show on the To fix list
-  and in Upcoming, and Keep takes a title out of them. Add Maintainerr in
-  Quai's Services page with its address alone
-  (http://mathieu-maintainerr_server_1:6246), it needs no key. The Journal
-  also shows the title edits made from the app, successful or failed.
+  The console has a tile gallery, with a new Downloaded tile, the Transfers
+  tile's last 24 hours and two more Storage views; Recently added is now
+  Added to library. A playback shows its poster, its player and its viewer,
+  and each iPhone chooses the viewers it follows. Downloaded is a new flow
+  event, and today's releases can be a notification at the time each iPhone
+  chooses. The Activity tab is easier to read.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.49.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.50.0
 dependencies: []
 path: ""
 defaultUsername: ""
