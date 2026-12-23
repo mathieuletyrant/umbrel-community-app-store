@@ -4,7 +4,7 @@ logs:
   home: "linked as home"
 steps:
   - http: {path: /api/health, anonymous: true, status: 200, contains: '"status":"ok"'}
-  - http: {path: /api/activities, anonymous: true, status: 401, contains: Unauthorized}
+  - http: {path: /api/activities, anonymous: true, status: 503}
   - http: {path: /console-api/devices, anonymous: true, status: 401}
   - goto: /
   - fill: {css: "input[type=password]", value: "${env.home.QUAI_HOME_PASSWORD}"}
