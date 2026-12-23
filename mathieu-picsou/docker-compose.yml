@@ -123,6 +123,7 @@ services:
     shm_size: 512m
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
+      SIDECAR_PORT: 8002
     volumes:
       - ${APP_DATA_DIR}/data/revolut-profiles:/data/revolut-profiles
 
