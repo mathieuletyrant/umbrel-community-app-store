@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.51.0"
+version: "3.51.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -82,14 +82,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Each service Quai is connected to (Radarr, Sonarr, Plex, Jellyfin, Seerr,
-  the download clients and the others) now has its own tile, on the iPhone
-  app's Home and in its tile gallery, with the service's version and its main
-  figures. In the journal and on the Lock Screen's Live Activity, a long
-  title is no longer cut in its middle: it wraps onto a second line.
+  Two fixes in Quai's cloud relay, the service that links the iPhone app to
+  your Umbrel when you are away from home. Messages on the home link are now
+  size-limited before the link is authenticated, and the limit on push
+  notifications now holds when a connection drops and comes back.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.51.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.51.1
 dependencies: []
 path: ""
 defaultUsername: ""
