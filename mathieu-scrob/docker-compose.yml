@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: bellamy/scrob:2.43.1@sha256:c952de05eb8e755b33d25a469b6ecc2b4d11b5bfec2175275ef3c5bd45042490
+    image: bellamy/scrob:2.43.2@sha256:ac2a926d9157fb6ce61f8692f6853617f107c832d7a6b5896ce97c3de736a34d
     restart: on-failure
     depends_on:
       db:
