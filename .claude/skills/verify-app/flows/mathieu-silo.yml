@@ -1,4 +1,4 @@
-verified: build-2744 on umbrelOS 2.0.1 (2026-12-13)
+verified: build-3243 on umbrelOS 2.0.1 (2026-12-20)
 timeout: 600
 fixtures: [movie, show]
 steps:
