@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/mcp,/mcp/*,/.well-known/*,/oauth2/*"
 
   server:
-    image: ghcr.io/cloeille/picsou-finance:1.3.15@sha256:4c3b3006b33315806e040923db4ee21ee2177440b4ef9cb957bcdf81a04d06c0
+    image: ghcr.io/cloeille/picsou-finance:1.3.16@sha256:1592325327b857198d95495b300cc4a30a466428147a732bc51fd77a8104a9ca
     restart: on-failure
     environment:
       TZ: Etc/UTC
@@ -34,7 +34,7 @@ services:
       - ${APP_DATA_DIR}/data/picsou:/data
 
   amex-auth:
-    image: ghcr.io/cloeille/picsou-finance/amex-auth:1.3.15@sha256:d88e7738341d41d1c0d3bcd2ef687f098b4676af8a342e07d3e2ae5297bc0b45
+    image: ghcr.io/cloeille/picsou-finance/amex-auth:1.3.16@sha256:bf3040bfb6e976fcb28c13ed9e6831b5420329c2bd9dbc790ded4ed50d5baf2e
     restart: on-failure
     init: true
     mem_limit: 1g
@@ -116,7 +116,7 @@ services:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
   revolut-auth:
-    image: ghcr.io/cloeille/picsou-finance/revolut-auth:1.3.15@sha256:8a9574f3671c0bccf4740033d08482b42825da2cc94b5eacedeb10a29aaa6fc4
+    image: ghcr.io/cloeille/picsou-finance/revolut-auth:1.3.16@sha256:01450568b2f3c862ab15789ef11601691eff7131d4444e9451730bac35ac9bd1
     restart: on-failure
     init: true
     mem_limit: 1g
