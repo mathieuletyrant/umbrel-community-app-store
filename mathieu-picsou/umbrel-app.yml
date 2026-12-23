@@ -47,7 +47,7 @@ description: >-
   Postale, Caisse d'Epargne, Banque Populaire, Fortuneo, Amex, Revolut,
   Trade Republic, Bourse Direct, Amundi, Corum, Bricks.co, La Première
   Brique) are included too, each in its own small container that starts a
-  browser only while it signs in. A sign-in can use up to 1 GB of memory.
+  browser only while it signs in. A sign-in can use up to 2 GB of memory.
 
 
   MCP: create an access key in Picsou → Settings → Access keys and point
@@ -65,15 +65,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  La Première Brique loans are now one crowdfunding account with each loan's details, schedule,
-  upcoming and late instalments and monthly repayments, and its history is rebuilt from the first
-  import; the next sync moves the per-loan accounts of earlier versions into it automatically. The
-  dark theme is now grey, figures are laid out as table rows, and edit forms hide amounts in privacy
-  mode. Also fixes Budget transaction categories after a reload, sync status in the accounts list,
-  Enable Banking zero balances, a wrong Finary password locking its tab, and La Banque Postale
-  accounts without savings.
+  Revolut now signs in through a browser you drive inside Picsou: Picsou no longer stores your Revolut
+  phone number and passcode (saved ones are deleted), and each Revolut sync needs you to sign in again.
+  American Express can reconnect by itself if you opt in, properties and loans count in your net worth
+  from their purchase date, and past balances are rebuilt from synced transactions for more banks. The
+  BNP Paribas, Bricks.co and La Première Brique connectors get up to 2 GB of memory, as 1 GB could stop
+  a sign-in midway. Also fixes many sync, budget and net worth issues.
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.15
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.16
 
 dependencies: []
 path: ""

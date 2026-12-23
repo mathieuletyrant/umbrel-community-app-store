@@ -38,6 +38,7 @@ services:
     restart: on-failure
     init: true
     mem_limit: 1g
+    shm_size: 512m
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
@@ -59,7 +60,7 @@ services:
     image: ghcr.io/cloeille/picsou-finance/bnp-auth:1.3.16@sha256:30de7655413c0a277da902b7150321ab4bc4bd6db2aa23f26d865f930b581a08
     restart: on-failure
     init: true
-    mem_limit: 1g
+    mem_limit: 2g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
@@ -74,7 +75,7 @@ services:
     image: ghcr.io/cloeille/picsou-finance/bricks-auth:1.3.16@sha256:ae030767dde8f1fda8cc66bda011705e01994b4d2c1ff19a6d073f0891ad8c60
     restart: on-failure
     init: true
-    mem_limit: 1g
+    mem_limit: 2g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
@@ -110,7 +111,7 @@ services:
     image: ghcr.io/cloeille/picsou-finance/premiere-brique-auth:1.3.16@sha256:7ef8dca449191d712ee2c3c7da74978472b605a526cd3441775ef63dbe4bf470
     restart: on-failure
     init: true
-    mem_limit: 1g
+    mem_limit: 2g
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
 
@@ -119,6 +120,7 @@ services:
     restart: on-failure
     init: true
     mem_limit: 1g
+    shm_size: 512m
     environment:
       APP_SIDECAR_API_KEY: ${APP_SEED}
     volumes:
