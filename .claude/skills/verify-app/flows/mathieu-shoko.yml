@@ -1,3 +1,4 @@
+verified: 6.0.1 on umbrelOS 2.0.1 (2026-12-23)
 timeout: 420
 logs:
   server: Shoko Server. v6
@@ -13,4 +14,6 @@ steps:
   - click: {role: button, name: Next}
   # The next step needs an AniDB account, and AniDB's UDP API.
   - see: Adding Your AniDB Account
+  - wait: 2000
+  - see: An AniDB account is required to use Shoko.
   - shot: anidb-account
