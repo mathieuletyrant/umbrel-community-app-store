@@ -1,0 +1,19 @@
+verified: 6.0.1 on umbrelOS 2.0.1 (2026-12-23)
+timeout: 420
+logs:
+  server: Shoko Server. v6
+steps:
+  - goto: /
+  - see: Welcome, and thank you for installing Shoko!
+  - click: {role: button, name: Continue}
+  - see: Shoko is an anime cataloging program
+  - click: {role: button, name: Continue}
+  - see: Creating Your Account
+  - fill: {label: Username, value: verify}
+  - fill: {label: Password, value: Verify-Shoko-1}
+  - click: {role: button, name: Next}
+  # The next step needs an AniDB account, and AniDB's UDP API.
+  - see: Adding Your AniDB Account
+  - wait: 2000
+  - see: An AniDB account is required to use Shoko.
+  - shot: anidb-account

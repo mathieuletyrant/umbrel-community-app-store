@@ -1,0 +1,65 @@
+manifestVersion: 1
+id: mathieu-shoko
+storage:
+  dataRoot: data
+category: media
+name: Shoko
+tagline: Your anime collection, identified and organised by itself
+icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shoko/icon.png
+# renovate: datasource=docker depName=shokoanime/server
+version: "6.0.1"
+port: 8113
+description: >-
+  Shoko is an anime collection manager. Point it at the folders that hold your anime and it
+  hashes every file, recognises the exact release on AniDB, and brings in titles, episode lists,
+  artwork, tags and staff, plus TMDB metadata. No renaming by hand and no naming scheme to
+  follow: files are identified by what they are, not by what they are called.
+
+
+  From there it keeps the collection in order. It can rename and move files to a layout of your
+  choice, shows which episodes you are missing, follows what you have watched and syncs it with
+  your AniDB list. Its web interface gives you the dashboard, the collection and every tool to
+  fix an unrecognised file.
+
+
+  Shoko is not a player: your media server plays the files and takes its metadata from Shoko,
+  through Shokofin for Jellyfin, Shoko Relay for Plex, or Shokodi and Nakamori for Kodi.
+
+
+  🛠️ SETUP INSTRUCTIONS
+
+
+  1. You need a free AniDB account (anidb.net): Shoko identifies your files with it.
+
+  2. Open the app and follow the first-run setup: create your Shoko account, sign in to AniDB,
+  then add a managed folder. Your Downloads folder is at `/downloads` inside Shoko, so anime
+  kept in Downloads/anime is `/downloads/anime`.
+
+  3. Jellyfin: install the Shokofin plugin and give it the address
+  `http://mathieu-shoko_server_1:8111` with your Shoko account. Jellyfin sees the same files at
+  the same `/downloads` paths.
+
+  4. Plex: Shoko Relay reaches Shoko at `http://127.0.0.1:8113`.
+
+
+  Shoko has its own accounts, so this app opens without the Umbrel login: that is what lets
+  media server plugins and desktop clients reach it. Finish the first-run setup right after
+  installing.
+developer: Shoko
+website: https://shokoanime.com
+submitter: Mathieu Le Tyrant
+submission: https://github.com/mathieuletyrant/umbrel-community-app-store/issues/1029
+repo: https://github.com/ShokoAnime/ShokoServer
+support: https://discord.gg/vpeHDsg
+gallery:
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shoko/gallery-1.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shoko/gallery-2.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shoko/gallery-3.jpg
+  - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-shoko/gallery-4.jpg
+releaseNotes: ""
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+permissions:
+  - STORAGE_DOWNLOADS

@@ -89,6 +89,7 @@
     { "matchPackageNames": ["bellamy/scrob"], "commitMessageTopic": "Scrob" },
     { "matchPackageNames": ["ghcr.io/scryer-media/scryer"], "commitMessageTopic": "Scryer" },
     { "matchPackageNames": ["slskd/slskd"], "commitMessageTopic": "slskd" },
+    { "matchPackageNames": ["shokoanime/server"], "commitMessageTopic": "Shoko" },
     { "matchPackageNames": ["ghcr.io/jimbos-slop-shop/shredarr"], "commitMessageTopic": "Shredarr" },
     {
       "matchPackageNames": ["ghcr.io/silo-server/silo-server"],
@@ -125,6 +126,11 @@
     },
     {
       "matchPackageNames": ["ghcr.io/angelosha/uchiyomi"],
+      "matchManagers": ["custom.regex"],
+      "extractVersion": "^v(?<version>.+)$"
+    },
+    {
+      "matchPackageNames": ["shokoanime/server"],
       "matchManagers": ["custom.regex"],
       "extractVersion": "^v(?<version>.+)$"
     },
