@@ -7,7 +7,7 @@ name: Hermes Agent
 tagline: The self-improving AI agent, reachable from your phone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/icon.png
 # renovate: datasource=docker depName=nousresearch/hermes-agent
-version: "1.1.0"
+version: "1.1.1"
 port: 18791
 description: >-
   Hermes Agent by Nous Research is an AI agent that gets better the more you
@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  A feature release. Hermes now suggests scheduled jobs and follow-up prompts (turn them off with `cron.proactive: false` and `display.prompt_suggestions: false` in its config), goals run up to 250 turns, and plugins update themselves. The skills.sh and ClawHub skill sources are gone: skills installed from them stay but no longer update. Terminal commands no longer see Hermes, plugin or MCP secrets, language servers are off by default, and voice notes no longer pick a paid transcriber on their own. Fixes cover long prompts hanging the web app in Safari, message routing after a gateway restart, and Telegram voice notes and photos timing out.
+  A bug-fix release. Mobile apps can sign in again: 1.1.0 broke sign-in on Android and logged iOS apps out once their first session token expired, and this update fixes both without updating the apps. Large batches of subagents now queue in a rolling window with a spend ceiling, video and audio files stay available on later turns, and real-profile browsing lets you pick the browser and profile. Fixes also cover skills, context compression and the skills list in the web app.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1
 dependencies: []
 path: ""
 defaultUsername: "admin"
