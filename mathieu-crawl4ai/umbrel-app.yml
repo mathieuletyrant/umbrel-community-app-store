@@ -7,7 +7,7 @@ name: Crawl4AI
 tagline: Web crawler that turns any page into clean Markdown for AI
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-crawl4ai/icon.png
 # renovate: datasource=docker depName=unclecode/crawl4ai
-version: "0.9.6"
+version: "0.9.7"
 port: 11235
 description: >-
   Crawl4AI is an open-source web crawler and scraper built for AI: it opens
@@ -52,15 +52,15 @@ support: https://github.com/unclecode/crawl4ai/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-crawl4ai/gallery-1.jpg
 releaseNotes: >-
-  Security release: it closes eleven advisories, nine of them in the Docker server (an SSRF
-  path in the TLS certificate fetch, browser contexts and hooks shared between API callers,
-  a ReDoS gate bypass, unchecked markdown options, chunked bodies skipping the size limit,
-  uncapped screenshot waits). The default LLM provider moves to openai/gpt-6-luna and LLM
-  calls no longer force a low temperature; a dead pooled browser is now replaced, and many
-  crawling, caching and PDF fixes land.
+  Security and bug-fix release: it closes six advisories, three of them in the Docker server
+  (cached results shared between API callers, uncapped virtual scroll settings, a viewport
+  size cap that could be bypassed). API requests are now limited to 1000 scrolls, a
+  4000-pixel viewport and a device scale factor of 4. Pages answering with a 5xx error are no
+  longer cached, a link that opens a PDF is saved when downloads are on, and many download,
+  markdown and deep-crawl fixes land.
 
 
-  Full release notes can be found at https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6
+  Full release notes can be found at https://github.com/unclecode/crawl4ai/releases/tag/v0.9.7
 dependencies: []
 path: ""
 defaultUsername: ""
