@@ -52,12 +52,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  The stream sweep now removes every embedded subtitle track whose language is not in your language profile (SDH and forced included) without writing a sidecar first; the original still goes to the trash and can be undone.
-  Cleanup switches and dialogs now say which languages are kept, pending originals are easier to review, a short rate limit parks a provider for minutes instead of an hour, and bulk approvals postpone items instead of failing.
-  Repair tools get their own pages, the duplicate-dialogue check can run weekly (off by default), and language profiles can require a minimum quality before an original replaces a machine translation.
+  Sublarr 2.0 adds Subtitle Studio (optional, off by default in Settings → Subtitles): create, transcribe, translate and retime subtitle tracks on a waveform, then export them as ASS or SRT.
+  It also adds checks for missed translations, scoped AI access via MCP with one credential and role per client, a choice of translation output format (keep the source format, SRT or ASS) and named model profiles.
+  The library opens faster, and fixes cover German ASS results missed during parallel searches, English lines left in translations, Jellyfin/Emby refreshes and translation jobs stuck as "running".
+  The database is upgraded automatically; automatic translation starts a new cache per series, so check hosted provider costs before a large batch.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v1.24.1
+  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v2.0.0
 dependencies: []
 path: ""
 defaultUsername: ""
