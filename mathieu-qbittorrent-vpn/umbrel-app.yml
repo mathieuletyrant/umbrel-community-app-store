@@ -9,7 +9,7 @@ name: qBittorrent VPN
 tagline: qBittorrent behind a VPN, with a kill switch and port forwarding
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-qbittorrent-vpn/icon.png
 # renovate: datasource=docker depName=ghcr.io/hotio/qbittorrent
-version: "5.3.1-patch.2"
+version: "5.3.2"
 port: 8185
 description: >-
   The qBittorrent BitTorrent client, with all of its traffic sent through your
@@ -89,8 +89,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-qbittorrent-vpn/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-qbittorrent-vpn/gallery-3.jpg
 releaseNotes: >-
-  Other apps can now read the VPN's status, public IP and forwarded port from Gluetun's control
-  server, and restart the VPN, with this app's default password as API key.
+  qBittorrent 5.3.2 is a bug-fix release. It fixes two crashes (when exiting after downloads
+  complete, and when merging trackers into a removed torrent), keeps Web UI connections from
+  expiring in the middle of a request, and opens the Transfers tab when the saved tab is hidden.
+
+
+  Full release notes can be found at https://www.qbittorrent.org/news
 dependencies: []
 path: ""
 defaultUsername: "admin"
