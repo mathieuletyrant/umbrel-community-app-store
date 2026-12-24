@@ -54,14 +54,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-dispatcharr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-dispatcharr/gallery-4.jpg
 releaseNotes: >-
-  Channel groups can now be ordered by hand, the TV Guide can search programs,
-  and the HDHomeRun tuner count can be set in Stream Settings. Advanced stream
-  analysis is now on by default for smoother joins and buffering, live streams
-  can use random User-Agents, and a safe mode helps recover from startup
-  problems. This release also brings many proxy, recording and plugin fixes,
-  plus security fixes (Django 6.0.11 and tighter per-user access rules).
+  A bug-fix release. An empty or invalid M3U Hash Key can no longer collapse
+  the stream library down to a single stream, EPG refreshes recover from a
+  cache folder owned by the wrong user, and advanced stream analysis fails
+  over faster from slow sources without dropping healthy ones. Recordings
+  that start at the same time no longer overwrite each other, and the TV
+  Guide's recording indicators are accurate. The bundled PostgreSQL also gets
+  more shared memory, which fixes false "No space left on device" errors.
 
-  Full release notes can be found at https://github.com/Dispatcharr/Dispatcharr/releases/tag/v0.35.0
+  Full release notes can be found at https://github.com/Dispatcharr/Dispatcharr/releases/tag/v0.35.1
 dependencies: []
 path: ""
 defaultUsername: ""

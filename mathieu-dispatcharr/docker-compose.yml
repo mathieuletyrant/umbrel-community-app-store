@@ -9,6 +9,7 @@ services:
 
   server:
     image: ghcr.io/dispatcharr/dispatcharr:0.35.1@sha256:0885574e929b77e7b7d2f5ab9715b0b731dc84757411a9543aeb6acef35673f5
+    shm_size: 256mb
     environment:
       - TZ=Etc/UTC
       - PUID=1000
