@@ -7,7 +7,7 @@ name: Notifiarr
 tagline: Rich Discord notifications and a dashboard for your *arr stack and Plex
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-notifiarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/notifiarr/notifiarr
-version: "v0.11.0"
+version: "0.11.0"
 port: 5454
 description: >-
   Notifiarr turns what happens in your media stack into rich, configurable
@@ -57,13 +57,12 @@ repo: https://github.com/Notifiarr/notifiarr
 support: https://notifiarr.com/discord
 gallery: []
 releaseNotes: >-
-  A bug-fix release: the client no longer crashes on a bzip2 error or when a
-  version lookup hits a missing instance, and Plex webhook sends now log the
-  session count. The name sent to notifiarr.com can be set in the client
-  instead of the hostname, the app settings are now sent to the website too,
-  and the interface gains Simplified Chinese and Arabic translations.
+  Notifiarr now supports Sonarr v5 and adds a Sportarr integration, with all
+  its triggers and notification payloads. System snapshots report the logged-in
+  user count as unknown instead of a wrong number when it can't be read, which
+  is the case in a container. The rest of the release is dependency updates.
 
-  Full release notes can be found at https://github.com/Notifiarr/notifiarr/releases/tag/v0.10.1
+  Full release notes can be found at https://github.com/Notifiarr/notifiarr/releases/tag/v0.11.0
 
 dependencies: []
 path: ""
