@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/plex"
 
   server:
-    image: ghcr.io/notifiarr/notifiarr:v0.10.1@sha256:a9a298ed8d9d8a7abdab7c6ce7c04e3d8d63a7d542781905934a94e52347b628
+    image: ghcr.io/notifiarr/notifiarr:v0.11.0@sha256:763c0472fa8f8264da41048176ae507249d1423530fc5045f3fe320370b26205
     hostname: ${DEVICE_HOSTNAME:-umbrel}
     user: "1000:1000"
     restart: on-failure
