@@ -56,17 +56,18 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-4.jpg
 releaseNotes: >-
-  Your assistant now sees 11 grouped tools instead of 27: related operations
-  share one tool and pick the operation with `action`. Stored memories are
-  untouched and the old tool names still answer when called, but reconnect your
-  MCP client so it reloads the tool list. Searches read "last 2 weeks" and
-  "from january 2025 to march" as written, and document imports no longer lose
-  short sections or the end of a CSV or JSON file. The dashboard's memory graph
-  gains a search field, labels on its most connected memories, and shows
-  memories that were only the target of a link.
+  Search results now say where each memory came from (stored directly,
+  harvested, imported from a document…), and "last weekend" means Saturday and
+  Sunday instead of the whole week. Searching by a tag written with capitals
+  finds its memories again, and "Spring Boot config" is no longer read as a
+  date. Document imports keep accented characters, files starting with a byte
+  order mark, wide CSV rows and long paragraphs intact; files imported with
+  damaged characters have to be imported again. In the dashboard, the icons
+  are back, Recent Memories refreshes after an import, and filtering the
+  memory graph no longer rebuilds its layout.
 
 
-  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.0.0
+  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.1.0
 dependencies: []
 path: ""
 defaultUsername: mcp
