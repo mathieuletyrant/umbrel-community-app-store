@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/mathieuletyrant/spotarr:0.19.1@sha256:4264abedcb9941ebab0e71845e9aad9724f533fe215a28c9410da5d6848f44dc
+    image: ghcr.io/mathieuletyrant/spotarr:0.20.0@sha256:b8fe363e61457d25cb3d5691ffd09bcc6d40246ac63bd118391d6da5845d6c28
     user: "1000:1000"
     environment:
       API_TOKEN: ${APP_PASSWORD}
