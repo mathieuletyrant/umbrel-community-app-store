@@ -1,4 +1,4 @@
-verified: 14.0.0 on umbrelOS 2.0.1 (2026-12-22)
+verified: 14.1.0 on umbrelOS 2.0.1 (2026-12-25)
 egress: true
 # egress patches the system trust stores, but the model download goes through httpx, which reads certifi's bundle.
 setup:
