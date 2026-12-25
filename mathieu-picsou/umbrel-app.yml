@@ -65,14 +65,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-picsou/gallery-3.jpg
 releaseNotes: >-
-  Revolut now signs in through a browser you drive inside Picsou: Picsou no longer stores your Revolut
-  phone number and passcode (saved ones are deleted), and each Revolut sync needs you to sign in again.
-  American Express can reconnect by itself if you opt in, properties and loans count in your net worth
-  from their purchase date, and past balances are rebuilt from synced transactions for more banks. The
-  BNP Paribas, Bricks.co and La Première Brique connectors get up to 2 GB of memory, as 1 GB could stop
-  a sign-in midway. Also fixes many sync, budget and net worth issues.
+  Picsou opens faster, and the browser-login connectors are a much smaller download (up to 540 MB
+  less) and use less processor time at rest. Categories you chose by hand are no longer replaced by a
+  sync, and Finary or Fortuneo syncs keep them. Accounts and transactions in currencies other than
+  the euro are no longer read as euros, manual and Finary accounts keep the balance you typed, and
+  recurring payments are found even when the bank changes their reference. Also adds an optional
+  Christmas theme (Settings > Appearance turns it off).
 
-  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.16
+  Full release notes can be found at https://github.com/Cloeille/picsou-finance/releases/tag/1.3.17
 
 dependencies: []
 path: ""
