@@ -82,13 +82,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Two fixes in Quai's cloud relay, the service that links the iPhone app to
-  your Umbrel when you are away from home. Messages on the home link are now
-  size-limited before the link is authenticated, and the limit on push
-  notifications now holds when a connection drops and comes back.
+  A playback flow now chooses the viewers it follows, beside its players, and
+  a step on its end event can be saved. Resetting a playback flow follows
+  every player again at once. A VPN that forwards a port now shows as up even
+  when Gluetun missed its public address, and every view of the large Storage
+  tile carries the Free up space line.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.51.1
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.52.0
 dependencies: []
 path: ""
 defaultUsername: ""
