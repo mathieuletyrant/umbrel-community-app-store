@@ -64,10 +64,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Maintenance release: updates the bundled Hono web framework to 4.13.28.
-  Nothing changes in how arr-mcp is used or configured.
+  Bug fix: the media cards arr-mcp shows inside an MCP client stay readable
+  when the client displays them in dark mode. Nothing changes in how arr-mcp
+  is used or configured.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2111-2026-12-23
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2112-2026-12-25
 
 dependencies: []
 path: ""
