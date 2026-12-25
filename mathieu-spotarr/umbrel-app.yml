@@ -55,11 +55,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-spotarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-spotarr/gallery-3.jpg
 releaseNotes: >-
-  Fixes the layout on phones: the App link now sits beside the Watch button
-  instead of wrapping below it.
+  Seerr is now optional: Spotarr identifies titles without it, and only lists
+  Seerr in the Status once its URL is set. Without Seerr, candidates are not
+  checked against your library and a rule that requests through Seerr does
+  nothing. The API also gains a call that returns every title of the history
+  at once, for apps that show titles rather than shares.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/spotarr/releases/tag/v0.19.1
+  Full release notes can be found at https://github.com/mathieuletyrant/spotarr/releases/tag/v0.20.0
 dependencies: []
 path: ""
 defaultUsername: ""
