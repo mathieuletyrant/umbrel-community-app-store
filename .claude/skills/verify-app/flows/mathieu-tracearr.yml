@@ -1,4 +1,4 @@
-verified: 3.3.2 on umbrelOS 2.0.1 (2026-12-15)
+verified: 3.4.0 on umbrelOS 2.0.1 (2026-12-23)
 logs:
   server: Tuning PostgreSQL for 2048MB \(cgroup
 steps:
@@ -16,5 +16,5 @@ steps:
   - see: Connect your Jellyfin server
   - click: {role: button, name: Skip}
   - see: No servers connected
-  - see: supervised-v3.3.2
+  - see: supervised-v3.4.0
   - shot: dashboard
