@@ -48,7 +48,8 @@ description: >-
 
   3. In Quai's Services page, paste the API key of each service you use:
   Radarr and Sonarr (Settings → General), Jellyfin (Dashboard → API Keys) or
-  Plex (the server owner's X-Plex-Token), and optionally Seerr, Reclaimerr, Cleanuparr and Prowlarr. Their Umbrel
+  Plex (the server owner's X-Plex-Token), and optionally Seerr, Reclaimerr, Cleanuparr, Prowlarr and Spotarr
+  (its API token, the default password umbrelOS shows for Spotarr). Their Umbrel
   addresses are already filled in, and each key is checked as you save it.
   For qBittorrent, give the address of your qBittorrent app
   (http://qbittorrent_server_1:8080, or
@@ -82,14 +83,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A playback flow now chooses the viewers it follows, beside its players, and
-  a step on its end event can be saved. Resetting a playback flow follows
-  every player again at once. A VPN that forwards a port now shows as up even
-  when Gluetun missed its public address, and every view of the large Storage
-  tile carries the Free up space line.
+  Spotarr is now one of Quai's services: paste its API token in the Services
+  page and it shows on the Services tile, with an alert when it stops
+  answering. The iPhone app gets a Spotted screen listing the titles Spotarr
+  identified, in your library or not, and Share → Quai sends a link from
+  Instagram, TikTok, YouTube or Safari to Spotarr. A notification tells the
+  iPhone that shared a link once its identification ends.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.52.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.53.0
 dependencies: []
 path: ""
 defaultUsername: ""
