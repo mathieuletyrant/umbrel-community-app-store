@@ -59,13 +59,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Security fix, recommended for instances with shared links: file uploads now
-  check that the link still allows changes, so a read-only or revoked shared
-  link can no longer upload files. Editable links and normal sessions work as
-  before.
+  Security fix, recommended for instances with shared links: creating and
+  revoking access links now requires being signed in to the account directly.
+  A session opened through a shared link, even an editable one, can no longer
+  create new links or revoke existing ones. Browsing shared content and normal
+  sign-ins work as before.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.2
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.3
 dependencies: []
 path: ""
 defaultUsername: ""
