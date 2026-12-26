@@ -7,7 +7,7 @@ name: Reclaimerr
 tagline: Rule-based cleanup for Jellyfin, Plex and Emby libraries
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/jessielw/reclaimerr
-version: "0.6.31"
+version: "0.6.32"
 port: 8011
 description: >-
   Reclaimerr frees disk space on your media server without surprises. It syncs
@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Sign-in through OIDC can now skip the login page with AUTH_SSO_AUTO_LOGIN, and SERVICE_TLS_VERIFY lets Reclaimerr accept untrusted certificates from connected services. Season cleanup now reports the removed Sonarr copy's file sizes in History and in Cleanup Files Removed notifications when another copy remains.
+  Leaving Soon collections can now be limited to scheduled deletions only (Settings → General → Leaving Soon Collections); all cleanup candidates stays the default. Large Plex Leaving Soon collections now sync and prune in batches, and the replacement collection is verified before the old one is removed. New non-admin users no longer get New Cleanup Candidates emails by default.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0631---2026-12-19
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0632---2026-12-26
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
