@@ -7,7 +7,7 @@ name: arr-mcp
 tagline: One MCP server for your whole media stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/bardesss/arr-mcp
-version: "2.11.2"
+version: "2.11.3"
 port: 6061
 description: >-
   arr-mcp is a Model Context Protocol (MCP) server that lets an AI assistant
@@ -64,11 +64,11 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Bug fix: the media cards arr-mcp shows inside an MCP client stay readable
-  when the client displays them in dark mode. Nothing changes in how arr-mcp
-  is used or configured.
+  Bug fix: arr-mcp works with Dispatcharr 0.35, and names two more reasons a
+  Dispatcharr refresh can fail instead of reporting a generic error. Nothing
+  changes in how arr-mcp is used or configured.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2112-2026-12-25
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2113-2026-12-26
 
 dependencies: []
 path: ""
