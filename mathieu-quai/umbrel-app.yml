@@ -83,12 +83,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  A fix for the iPhone app: tapping a spotted title now opens the page of the
-  share it came from, and the share sheet shows as a panel at the foot of the
-  screen. Nothing changes on the Umbrel side.
+  An update of the iPhone app: the Spotted page keeps which titles it shows
+  when you come back to it, and tapping the Home tab again goes back to the
+  first board. Nothing changes on the Umbrel side.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.53.2
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.54.0
 dependencies: []
 path: ""
 defaultUsername: ""
