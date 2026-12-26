@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.53.0"
+version: "3.53.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -83,15 +83,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Spotarr is now one of Quai's services: paste its API token in the Services
-  page and it shows on the Services tile, with an alert when it stops
-  answering. The iPhone app gets a Spotted screen listing the titles Spotarr
-  identified, in your library or not, and Share → Quai sends a link from
-  Instagram, TikTok, YouTube or Safari to Spotarr. A notification tells the
-  iPhone that shared a link once its identification ends.
+  A fix for the iPhone app's Spotted screen: a shared link in which Spotarr
+  found no title now sits at its own date in the list, instead of above every
+  identified title. Nothing changes on the Umbrel side.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.53.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.53.1
 dependencies: []
 path: ""
 defaultUsername: ""
