@@ -1,4 +1,4 @@
-verified: 0.115.0 on umbrelOS 2.0.1 (2026-12-27)
+verified: 0.116.0 on umbrelOS 2.0.1 (2026-12-27)
 timeout: 420
 steps:
   - goto: /
