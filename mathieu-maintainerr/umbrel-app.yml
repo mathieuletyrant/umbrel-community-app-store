@@ -42,10 +42,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/gallery-4.jpg
 releaseNotes: >-
-  Adds a "Remaining disk space (%)" rule for Radarr and Sonarr, and collection deletes can now be repeated on additional Radarr/Sonarr servers. Radarr's "unmonitor and delete" action works again, PGP-encrypted email is fixed, and several trash, playlist and Jellyfin episode fixes land. The database gains a column on first start, applied automatically.
+  Adds a media details view (file size, file count, path), fuller watch statistics with every viewer and total watch time, a "total watch time" rule for Tautulli, Tracearr and Streamystats, a "Handle Collection" button to process a collection at once, and qBittorrent API key login. Fixes collections mixing items between rule groups, rule group editing, exclusions after media server ID changes, the Plex watchlist and several Emby and Jellyfin issues. The database gains two columns on first start, applied automatically.
 
 
-  Full release notes can be found at https://github.com/Maintainerr/Maintainerr/releases/tag/v3.34.0
+  Full release notes can be found at https://github.com/Maintainerr/Maintainerr/releases/tag/v3.35.0
 dependencies: []
 path: ""
 defaultUsername: ""
