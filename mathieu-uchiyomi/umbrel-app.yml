@@ -62,13 +62,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
 releaseNotes: >-
-  You can now choose which chapters to save offline from a series' More → Chapters menu: the next
-  few, from the beginning, every unread chapter, the whole series, or a hand-picked set. Saves wait
-  in a per-account queue, and a new Offline page shows each save's progress, size and speed, with
-  pause, resume, cancel and retry.
+  A new "On this device" filter in the Library shows the series you saved for offline reading, and
+  with no connection Home, Library and series pages now show what is saved instead of an error.
+  Admins can link a series to the right AniList manga by hand, change a wrong match or unlink it,
+  under Edit details → Details. Select → More gains "Remove from favourites" and "Add to list" for
+  many series at once, and "Show 18+" now appears when only single series are rated 18+.
 
 
-  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.114.0
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.115.0
 dependencies: []
 path: ""
 defaultUsername: ""
