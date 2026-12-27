@@ -62,14 +62,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
 releaseNotes: >-
-  A new "On this device" filter in the Library shows the series you saved for offline reading, and
-  with no connection Home, Library and series pages now show what is saved instead of an error.
-  Admins can link a series to the right AniList manga by hand, change a wrong match or unlink it,
-  under Edit details → Details. Select → More gains "Remove from favourites" and "Add to list" for
-  many series at once, and "Show 18+" now appears when only single series are rated 18+.
+  Downloaded chapters can now be saved with leading zeros in their file names (`Chapter 0005.cbz`
+  instead of `Chapter 5.cbz`), so e-readers and other apps list them in the right order. The switch
+  is under Admin → Settings → Downloads → More options and is off by default. Turning it on renames
+  the chapters already downloaded in the background, keeping reading progress; files in your own
+  library folder are never renamed.
 
 
-  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.115.0
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.116.0
 dependencies: []
 path: ""
 defaultUsername: ""
