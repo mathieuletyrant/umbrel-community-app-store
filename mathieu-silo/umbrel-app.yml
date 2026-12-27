@@ -64,11 +64,16 @@ repo: https://github.com/Silo-Server/silo-server
 support: https://github.com/Silo-Server/silo-server/issues
 gallery: []
 releaseNotes: >-
-  About 500 builds since build-2744. Series can follow their own episode order and seasons
-  can be arranged by hand, people can report problems with a
-  title, admins get playback Insights and a password policy, and private MDBList lists sync
-  into collections. Hardware transcoding now deinterlaces on NVENC, QSV and VAAPI and burns in
-  image subtitles on NVIDIA GPUs. Playback marks an item watched when it reaches the end credits.
+  About 500 builds since build-3243. The web app can be driven with a TV remote or arrow keys,
+  shows HDR, and lists missing and upcoming episodes on season pages. Admins get a Problems tab
+  for failed starts and heavy buffering, a restart button in Maintenance, and can pair a Mac as
+  a transcode node. Scans, Home rows and playback start faster, and an idle server uses less
+  memory and CPU.
+
+
+  Silo Sync moved to new keys: apps signed in through Silo Sync must enrol again, and an older
+  login session has to sign in once more before managing app keys and devices. Remote proxy and
+  transcode nodes now need a node key issued from Admin and must be updated together with the server.
 
 
   Full release notes can be found at https://github.com/Silo-Server/silo-server/commits/main
