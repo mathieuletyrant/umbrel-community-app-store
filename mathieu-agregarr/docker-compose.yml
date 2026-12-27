@@ -7,7 +7,7 @@ services:
       APP_PORT: 7171
 
   server:
-    image: bitr8/agregarr:2.15.1@sha256:3c334473ca6140011573127354a7c67fccd308a590aad1fe869765e2bdd68581
+    image: bitr8/agregarr:2.16.0@sha256:9797e549975ec6fecf5d55427ac8623ed2e9327856971de660afd1b97613f114
     restart: on-failure
     extra_hosts:
       - "host.docker.internal:host-gateway"
