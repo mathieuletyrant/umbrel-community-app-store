@@ -43,6 +43,19 @@ services:
       - home
     restart: on-failure
 
+  docker:
+    image: ghcr.io/wollomatic/socket-proxy:1.10.1@sha256:8ab5c5d6cdc4bd93b259969534ef0791508817e3cd1e2e2834b9c5984d6ffb34
+    restart: on-failure
+    user: "0:0"
+    read_only: true
+    command:
+      - -listenip=0.0.0.0
+      - -allowfrom=mathieu-quai_home_1
+      - -allowGET=/v1\..{1,2}/containers/(json|[a-zA-Z0-9_.-]+/logs)
+      - -allowPOST=/v1\..{1,2}/containers/[a-zA-Z0-9_.-]+/restart
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+
   cloud:
     image: ghcr.io/mathieuletyrant/quai:3.56.0@sha256:f0456a7b803283963e9de26e24946618a495d48b92ab25fbfbbcebaea9927690
     restart: on-failure
