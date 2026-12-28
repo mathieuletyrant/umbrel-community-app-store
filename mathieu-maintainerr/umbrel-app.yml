@@ -7,7 +7,7 @@ name: Maintainerr
 tagline: Rule-based media library cleanup for Plex
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/maintainerr/maintainerr
-version: "3.35.0"
+version: "3.36.0"
 port: 6246
 description: >-
   Maintainerr is a rule-based cleanup tool for your Plex media library. You
@@ -42,10 +42,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-maintainerr/gallery-4.jpg
 releaseNotes: >-
-  Adds a media details view (file size, file count, path), fuller watch statistics with every viewer and total watch time, a "total watch time" rule for Tautulli, Tracearr and Streamystats, a "Handle Collection" button to process a collection at once, and qBittorrent API key login. Fixes collections mixing items between rule groups, rule group editing, exclusions after media server ID changes, the Plex watchlist and several Emby and Jellyfin issues. The database gains two columns on first start, applied automatically.
+  Adds an "All" option to the Overview to see every library at once, sorting by plays or watch time from Tracearr in the Overview and collections, and direct links to Radarr and Sonarr in media details. Also adds a "Rule Run Finished" notification, a notification language setting, and "Trigger Rule Action" for items added to a collection by hand. Fixes duplicate rule groups on save, settings pages reporting success when saving failed, Tracearr play counts without a season, and actions on a former media match after it was corrected.
 
 
-  Full release notes can be found at https://github.com/Maintainerr/Maintainerr/releases/tag/v3.35.0
+  Full release notes can be found at https://github.com/Maintainerr/Maintainerr/releases/tag/v3.36.0
 dependencies: []
 path: ""
 defaultUsername: ""
