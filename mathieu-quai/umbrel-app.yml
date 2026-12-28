@@ -83,14 +83,12 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai now follows Usenet downloads, with SABnzbd and NZBGet as download
-  clients beside the torrent ones. A new Machine tile shows the processor,
-  memory and network of your Umbrel. The iPhone app gains widgets for the Home
-  Screen and the Lock Screen, a menu that opens the Home's screens without
-  their tiles, and Seerr's studios and networks in Search.
+  Pulling to refresh now reads your services again instead of showing what
+  Quai already had. In the iPhone app, a pull also shows an indexer that works
+  again, on Trackers and on the Home.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.56.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.56.1
 dependencies: []
 path: ""
 defaultUsername: ""
