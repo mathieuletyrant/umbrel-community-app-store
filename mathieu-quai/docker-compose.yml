@@ -85,3 +85,4 @@ services:
     volumes:
       - ${APP_DATA_DIR}/data/home:/data
       - ${UMBREL_ROOT}/data/storage/downloads:/downloads:ro
+      - /proc/1/net:/machine/net:ro
