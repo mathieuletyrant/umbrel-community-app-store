@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  A bug-fix release. Mobile apps can sign in again: 1.1.0 broke sign-in on Android and logged iOS apps out once their first session token expired, and this update fixes both without updating the apps. Large batches of subagents now queue in a rolling window with a spend ceiling, video and audio files stay available on later turns, and real-profile browsing lets you pick the browser and profile. Fixes also cover skills, context compression and the skills list in the web app.
+  A maintenance release. Long chats, switching between chats and busy gateways are faster. Pending memory changes now come with a review dialog, approval cards for guarded file writes show the change itself, and long lines wrap in text and Markdown previews. After a task worth repeating, Hermes may offer to run it on a schedule, on new installs that share usage metrics only. Known issue: a chat from another machine opened in its own browser window also connects back to this Hermes; the chat still works.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2
 dependencies: []
 path: ""
 defaultUsername: "admin"
