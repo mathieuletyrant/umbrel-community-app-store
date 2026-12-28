@@ -51,8 +51,8 @@ services:
     command:
       - -listenip=0.0.0.0
       - -allowfrom=mathieu-quai_home_1
-      - -allowGET=/v1\..{1,2}/containers/(json|[a-zA-Z0-9_.-]+/logs)
-      - -allowPOST=/v1\..{1,2}/containers/[a-zA-Z0-9_.-]+/restart
+      - -allowGET=/containers/json
+      - -allowPOST=/containers/[a-zA-Z0-9_.-]+/restart
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
 
@@ -75,11 +75,11 @@ services:
         if [ "$$QUAI_CLOUD_URL" = "ws://mathieu-quai_cloud_1:8787/home" ]; then
           export QUAI_CLOUD_APP_URL="http://${DEVICE_DOMAIN_NAME}:3078"
         fi
-        (sleep 20; node -e "const u=v=>'http://mathieu-quai_docker_1:2375/v1.'+v+'/containers/json';fetch(u(44)).then(r=>r.ok?r:fetch(u(41))).then(async r=>{const j=await r.json();console.log('docker test: '+r.status+', '+(j.length||0)+' containers: '+(j.map?j.map(c=>c.Names[0]).join(' '):JSON.stringify(j)))}).catch(e=>console.log('docker test: failed, '+((e.cause&&e.cause.code)||e.message)))") &
         exec node --disable-warning=ExperimentalWarning main.js
     environment:
       TZ: Etc/UTC
       QUAI_CLOUD_URL: ws://mathieu-quai_cloud_1:8787/home
+      QUAI_DOCKER_URL: http://mathieu-quai_docker_1:2375
       QUAI_HOME_PASSWORD: ${APP_PASSWORD}
       QUAI_INTERNAL_URL: http://mathieu-quai_home_1:8788
       QUAI_RADARR_URL: http://radarr_server_1:7878
