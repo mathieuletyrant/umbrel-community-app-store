@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_BLACKLIST: "/api/setup,/api/setup/*"
 
   server:
-    image: ghcr.io/angelosha/uchiyomi:v0.116.0@sha256:4ee745ad635f3a5052c7592feeb29375f6eb3294c5034f62e943fc02b3e1de36
+    image: ghcr.io/angelosha/uchiyomi:v0.116.1@sha256:d1fca7289973cc2ae09d3bc5a775bf5859a91c215d98d98c43d45bf7e19a99e1
     restart: on-failure
     stop_grace_period: 40s
     environment:

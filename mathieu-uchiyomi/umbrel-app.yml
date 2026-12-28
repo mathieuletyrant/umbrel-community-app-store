@@ -14,7 +14,7 @@ name: Uchiyomi
 tagline: Self-hosted manga server that downloads new chapters too
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/icon.png
 # renovate: datasource=docker depName=ghcr.io/angelosha/uchiyomi
-version: "0.116.0"
+version: "0.116.1"
 port: 8110
 description: >-
   Uchiyomi is a manga, manhwa and webtoon server that also downloads. It serves the CBZ, CBR,
@@ -62,14 +62,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-uchiyomi/gallery-4.jpg
 releaseNotes: >-
-  Downloaded chapters can now be saved with leading zeros in their file names (`Chapter 0005.cbz`
-  instead of `Chapter 5.cbz`), so e-readers and other apps list them in the right order. The switch
-  is under Admin → Settings → Downloads → More options and is off by default. Turning it on renames
-  the chapters already downloaded in the background, keeping reading progress; files in your own
-  library folder are never renamed.
+  A series you rate 18+, remove, make private or move to another library now leaves the banner at
+  the top of Home right away. ComicVine lookups start as soon as you save the key instead of waiting
+  for the nightly run, and each run covers up to 150 series instead of 50. The black bar at the
+  bottom of the iPhone Home Screen app is gone, and the iPhone app shows all the sidebar buttons
+  again on folding iPhones.
 
 
-  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.116.0
+  Full release notes can be found at https://github.com/AngeloSha/uchiyomi/releases/tag/v0.116.1
 dependencies: []
 path: ""
 defaultUsername: ""
