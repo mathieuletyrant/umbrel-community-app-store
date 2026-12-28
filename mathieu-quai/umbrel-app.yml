@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.55.0"
+version: "3.56.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -83,15 +83,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai now speaks English and French: the console follows your browser's
-  language, and the iPhone app and its notifications follow each iPhone's.
-  Seerr's lists replace "For you" on the Home and in Search, and a title's
-  page says which subtitles are for the hearing impaired. A title still
-  without a release after 30 days is now listed as wanted, no longer under
-  To fix.
+  Quai now follows Usenet downloads, with SABnzbd and NZBGet as download
+  clients beside the torrent ones. A new Machine tile shows the processor,
+  memory and network of your Umbrel. The iPhone app gains widgets for the Home
+  Screen and the Lock Screen, a menu that opens the Home's screens without
+  their tiles, and Seerr's studios and networks in Search.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.55.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.56.0
 dependencies: []
 path: ""
 defaultUsername: ""
