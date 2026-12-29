@@ -1,4 +1,4 @@
-verified: 1.24.1 on umbrelOS 2.0.1 (2026-12-18)
+verified: 2.0.0 on umbrelOS 2.0.1 (2026-12-24)
 vars:
   SETUP_CODE: >-
     docker logs mathieu-sublarr_server_1 2>&1 | sed -n 's/.*one-time setup code: *\([A-Za-z0-9_-]*\).*/\1/p' | tail -1
