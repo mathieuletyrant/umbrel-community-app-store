@@ -45,18 +45,18 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tracearr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-tracearr/gallery-4.jpg
 releaseNotes: >-
-  Back up Tracearr before updating: this version updates TimescaleDB inside
-  its database, so going back to 3.3 needs that backup.
+  Restores now load next to your current data and only take over once complete, so a failed one
+  leaves everything as it was; make a new backup after updating, since those from 3.4.0 or older
+  can lack some plays. You can pick a standard or a full world map in Settings, tables and charts
+  fit phones and tablets, and the first visit downloads far less. Members with limited libraries
+  no longer see posters or counts from the ones closed to them.
 
 
-  Activity gains an Hours Over Time chart next to Plays Over Time, and Bandwidth shows the peak
-  combined bitrate and the hours spent at each bitrate. A new automation trigger can stop streams
-  left playing for hours, and new episodes that arrive together are announced as one message per
-  season (media added rules now wait 2 minutes for more episodes). Concurrent Streams counts are
-  corrected, and the bundled database no longer logs every maintenance job as failed.
+  After updating, Tracearr downloads the full world map (540 MB) once in the background. Pick the
+  standard map in Settings → General → Behavior to free that space.
 
 
-  Full release notes can be found at https://github.com/connorgallopo/Tracearr/releases/tag/v3.4.0
+  Full release notes can be found at https://github.com/connorgallopo/Tracearr/releases/tag/v3.5.0
 dependencies: []
 path: ""
 defaultUsername: ""
