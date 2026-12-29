@@ -7,7 +7,7 @@ name: arr-mcp
 tagline: One MCP server for your whole media stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/bardesss/arr-mcp
-version: "2.12.0"
+version: "2.13.0"
 port: 6061
 description: >-
   arr-mcp is a Model Context Protocol (MCP) server that lets an AI assistant
@@ -64,14 +64,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  arr-mcp can now connect to Tdarr (2.86.01 or newer), read-only: the stack
-  health report includes its nodes and file counts, and diagnosing a title says
-  when its file is waiting in Tdarr or failed to transcode there. To use it, add
-  Tdarr from the Services page; `http://mathieu-tdarr_server_1:8265` is the
-  address of this store's Tdarr.
+  arr-mcp can now mark a bad release as failed, and recheck or reannounce
+  torrents. It shows custom format scores with the profile's limits, also in the
+  history, and can create missing tags when it edits a title. API keys and
+  tracker passkeys are now removed from the service messages it passes on, and
+  several transcode, household play and confirmation bugs are fixed.
 
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2120-2026-12-29
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2130-2026-12-29
 
 dependencies: []
 path: ""
