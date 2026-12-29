@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.58.0"
+version: "3.59.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -83,14 +83,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The iPhone app now shows everything playing on your media servers, whatever
-  your flows follow, with how the video and audio are sent and only the buttons
-  the player accepts. A movie's or an episode's file can be replaced by a
-  release you pick in an interactive search, and the title's page names each
-  file. The Library also says how many titles All, Movies and Series hold.
+  The Search tab of the iPhone app now opens on Seerr's movie and series
+  genres. Seerr's lists, studios and networks can be sorted by rating, release
+  date or title, and filtered by genre, by rating or to what isn't in your
+  library. Free up space can tick every title at once, and no longer gets stuck
+  when one of its titles has left the list in the meantime.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.58.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.59.0
 dependencies: []
 path: ""
 defaultUsername: ""
