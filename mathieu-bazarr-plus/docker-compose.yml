@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*"
 
   server:
-    image: ghcr.io/lavx/bazarr:2.8.2@sha256:ca7173e7c521bc02a2f39dcdec19bd361bc6f890f9a9b4f3d9594e611d120fe2
+    image: ghcr.io/lavx/bazarr:2.8.3@sha256:073b3fa13d47a45cb3a340f559d88efa0f448fb74977d09af9d44908fba7c0d3
     restart: on-failure
     environment:
       TZ: Etc/UTC
