@@ -7,7 +7,7 @@ name: Ryot
 tagline: Track the movies, shows, books, games and workouts of your life in one place
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/icon.png
 # renovate: datasource=docker depName=ghcr.io/ignisda/ryot
-version: "10.7.5"
+version: "10.7.6"
 port: 8010
 description: >-
   Ryot ("Roll Your Own Tracker") keeps track of everything you watch, read,
@@ -59,12 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Maintenance release: Ryot itself is unchanged since 10.7.4, only the way
-  upstream builds and publishes its version 10 releases was updated. Nothing
-  to do on your side.
+  Fixes the broken Ryot icon in the browser tab: version 10 now serves its
+  favicons itself instead of loading them from a link that stopped working.
+  Nothing else changes since 10.7.5.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.5
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.6
 dependencies: []
 path: ""
 defaultUsername: ""
