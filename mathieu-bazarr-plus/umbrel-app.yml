@@ -66,15 +66,16 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-bazarr-plus/gallery-4.jpg
 releaseNotes: >-
-  Subtitle sync gains a fourth engine, LAPSE (off until you set it up), FFsubsync now runs in its
-  own process so a stalled sync no longer blocks Bazarr+, and Settings → Subtitles can cap how many
-  syncs run at once. Forced subtitles are found again through the Provider Hub and no longer get
-  replaced or mislabelled by normal ones. Backups can be uploaded in System → Backup, the Jobs
-  Manager shows WhisperAI's progress and how long each job took, and the Series view can filter
-  continuing and ended shows. The database is updated automatically at the first start.
+  Seven optional plugins can be installed from the redesigned Plugin Hub: names and terms remembered
+  for AI translation (two plugins), AI subtitle repair, subtitle checks, advert removal, workflows,
+  and adding subtitles to MKV files. Searches can also use a title's original and alternative names,
+  and many problems with sync, file writes on network mounts, positioning tags, encodings and
+  automatic translation are fixed. The database is updated automatically at the first start and
+  2.8.2 can't be restored without a backup, so make one in System → Backup before updating.
+  Afterwards, update your providers in Subtitle Hub and AI Subtitle Translator in Plugin Hub.
 
 
-  Full release notes can be found at https://github.com/LavX/bazarr/releases/tag/v2.8.2
+  Full release notes can be found at https://github.com/LavX/bazarr/releases/tag/v2.8.3
 dependencies: []
 path: ""
 defaultUsername: ""
