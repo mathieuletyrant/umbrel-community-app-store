@@ -56,18 +56,16 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-4.jpg
 releaseNotes: >-
-  Search results now say where each memory came from (stored directly,
-  harvested, imported from a document…), and "last weekend" means Saturday and
-  Sunday instead of the whole week. Searching by a tag written with capitals
-  finds its memories again, and "Spring Boot config" is no longer read as a
-  date. Document imports keep accented characters, files starting with a byte
-  order mark, wide CSV rows and long paragraphs intact; files imported with
-  damaged characters have to be imported again. In the dashboard, the icons
-  are back, Recent Memories refreshes after an import, and filtering the
-  memory graph no longer rebuilds its layout.
+  The dashboard can now rename, merge and delete tags, and its "Delete by
+  Date" works, showing how many memories are affected first. A note can be
+  saved as a full or partial correction of an older one. Filters no longer
+  depend on capital letters, and harvested decisions and learnings keep their
+  text. Deduplication and compression of old memories no longer lose content.
+  Deleting by tag also ignores capitals now, so it can remove memories that
+  it skipped before.
 
 
-  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.1.0
+  Full release notes can be found at https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.2.0
 dependencies: []
 path: ""
 defaultUsername: mcp
