@@ -83,14 +83,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The iPhone app's Services screen can now restart a service's container, and
-  lists the services that don't answer first. The Machine tile also shows the
-  processor's temperature when your machine reports one, and a long press on
-  the Machine or Trackers tile chooses what it shows. Quai's Services page
-  says whether Docker answers.
+  The iPhone app now shows everything playing on your media servers, whatever
+  your flows follow, with how the video and audio are sent and only the buttons
+  the player accepts. A movie's or an episode's file can be replaced by a
+  release you pick in an interactive search, and the title's page names each
+  file. The Library also says how many titles All, Movies and Series hold.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.57.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.58.0
 dependencies: []
 path: ""
 defaultUsername: ""
