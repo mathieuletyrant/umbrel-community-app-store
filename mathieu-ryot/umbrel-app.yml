@@ -59,15 +59,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-ryot/gallery-4.jpg
 releaseNotes: >-
-  Security fix, recommended for instances with shared links: changing account
-  settings, managing users and other administrative actions now require being
-  signed in to the account directly, so a session opened through a shared link
-  can no longer perform them. Imports also only accept files uploaded by the
-  account that starts them. Browsing shared content and normal sign-ins work
-  as before.
+  Maintenance release: Ryot itself is unchanged since 10.7.4, only the way
+  upstream builds and publishes its version 10 releases was updated. Nothing
+  to do on your side.
 
 
-  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.4
+  Full release notes can be found at https://github.com/IgnisDa/ryot/releases/tag/v10.7.5
 dependencies: []
 path: ""
 defaultUsername: ""
