@@ -1,4 +1,4 @@
-verified: 2.8.2 on umbrelOS 2.0.1 (2026-12-17)
+verified: 2.8.3 on umbrelOS 2.0.1 (2026-12-29)
 requires: [radarr]
 timeout: 480
 vars:
@@ -28,6 +28,8 @@ steps:
   # Continue stays disabled until all 40 are installed and enabled (about 2 minutes).
   - click: {role: button, name: Continue, exact: true, timeout: 240000}
   - see: {text: Translation is set up, reload: true}
+  - click: {role: button, name: Continue, exact: true}
+  - see: Install optional plugins
   - click: {role: button, name: Continue, exact: true}
   - see: General basics
   - click: {role: button, name: Continue, exact: true}
