@@ -64,11 +64,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Bug fix: album results from search_media keep their artist again in the
-  minimal (default) output, so an assistant can tell apart albums with the same
-  title. Nothing changes in how arr-mcp is used or configured.
+  arr-mcp can now connect to Tdarr (2.86.01 or newer), read-only: the stack
+  health report includes its nodes and file counts, and diagnosing a title says
+  when its file is waiting in Tdarr or failed to transcode there. To use it, add
+  Tdarr from the Services page; `http://mathieu-tdarr_server_1:8265` is the
+  address of this store's Tdarr.
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2114-2026-12-26
+
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2120-2026-12-29
 
 dependencies: []
 path: ""
