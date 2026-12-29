@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/silo-server/silo-server:build-3243@sha256:b1f49e55b1c04791eee51538cda72ce58a528d832d1137fbdb9cb07eb4d1e4f5
+    image: ghcr.io/silo-server/silo-server:build-3743@sha256:b4efb6e4610e83a733ad1a439f1aee9a7b4a83151ed47feeaa6860f5ea369df1
     restart: on-failure
     stop_grace_period: 2m
     hostname: "${DEVICE_HOSTNAME}"
