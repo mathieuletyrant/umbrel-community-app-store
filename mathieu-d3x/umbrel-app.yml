@@ -57,13 +57,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-d3x/gallery-3.jpg
 releaseNotes: >-
-  Cross-seed now works with qBittorrent 4.3 and 4.4, common on seedboxes: instead
-  of showing "Illisible (… HTTP 404)" on every torrent of such a client, D3X reads
-  the torrent's file list, as it already does for Transmission, Deluge and
-  rTorrent. A torrent the client really doesn't know keeps its original error.
+  Batch mode is faster on large folders: only the rows that change are redrawn,
+  and the list shows 400 releases first, with a button to load the rest. Reading
+  a torrent's files from rTorrent and searching V3X's requests are quicker too,
+  and that search stops when you close the page. With the Hydranos client, D3X
+  adds torrents as seed only (Hydranos 4.12 or later), follows the progress of
+  their check, and says why a check didn't complete.
 
 
-  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.78
+  Full release notes can be found at https://github.com/V3x0rV3x/D3X/releases/tag/v1.1.79
 dependencies: []
 path: ""
 defaultUsername: ""
