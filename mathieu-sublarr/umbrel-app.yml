@@ -52,13 +52,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  Sublarr 2.0 adds Subtitle Studio (optional, off by default in Settings → Subtitles): create, transcribe, translate and retime subtitle tracks on a waveform, then export them as ASS or SRT.
-  It also adds checks for missed translations, scoped AI access via MCP with one credential and role per client, a choice of translation output format (keep the source format, SRT or ASS) and named model profiles.
-  The library opens faster, and fixes cover German ASS results missed during parallel searches, English lines left in translations, Jellyfin/Emby refreshes and translation jobs stuck as "running".
-  The database is upgraded automatically; automatic translation starts a new cache per series, so check hosted provider costs before a large batch.
+  Sublarr 2.0.2 and 2.0.1 are maintenance releases. Turning the login on in the settings now asks for a new password, and turning it off asks for the current one.
+  Missing dialogue is searched for again when a local subtitle only holds signs or songs, and a full subtitle beside a signs-only one is now used for translation. Track removal leaves a video alone if it was replaced in the meantime, and sign removal keeps the MP4 format.
+  Large libraries load faster, posters are fetched for titles that already have an NFO file, and the German interface is fully translated.
+  The database is upgraded automatically on first start.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v2.0.0
+  Full release notes can be found at https://github.com/Abrechen2/sublarr/releases/tag/v2.0.2
 dependencies: []
 path: ""
 defaultUsername: ""
