@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.56.1-patch.3"
+version: "3.57.0"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -83,7 +83,14 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Updates the Docker socket proxy that runs beside Quai Home to 1.14.0.
+  The iPhone app's Services screen can now restart a service's container, and
+  lists the services that don't answer first. The Machine tile also shows the
+  processor's temperature when your machine reports one, and a long press on
+  the Machine or Trackers tile chooses what it shows. Quai's Services page
+  says whether Docker answers.
+
+
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.57.0
 dependencies: []
 path: ""
 defaultUsername: ""
