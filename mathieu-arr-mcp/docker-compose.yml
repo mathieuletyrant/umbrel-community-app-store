@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/mcp*,/.well-known/*,/healthz,/webhooks/*"
 
   server:
-    image: ghcr.io/bardesss/arr-mcp:2.11.4@sha256:bcc1de83c55f932e6da94637e0f25505d570d3159f786a1110daf480be2946cc
+    image: ghcr.io/bardesss/arr-mcp:2.12.0@sha256:a48d2ebbe43057b35ee946be9f3eb95a5c5c4656688ee06a84fe4a59b938a33a
     environment:
       - TZ=Etc/UTC
       - PUID=1000
