@@ -14,6 +14,7 @@ steps:
   - shot: settings
   - goto: /#services
   - see: Not set
+  - see: Connected · no service's container found
   - click: {role: button, name: Set up}
   - see: Save and check
   - shot: services
