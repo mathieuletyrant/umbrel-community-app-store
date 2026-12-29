@@ -7,7 +7,7 @@ name: SuggestArr
 tagline: Automatic media recommendations from your watch history
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/icon.png
 # renovate: datasource=docker depName=ciuse99/suggestarr
-version: "3.8.0"
+version: "3.9.0"
 port: 5009
 description: >-
   SuggestArr automates "what to watch next": it reads your recent activity from
@@ -42,15 +42,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-3.jpg
 releaseNotes: >-
-  SuggestArr can now use Floppy as a watch-history source, tracks suggestions per user
-  (one person's rejection no longer hides a title from everyone) and can cap how many
-  suggestions per user wait for approval. Jobs gain a country-of-origin filter, Trakt
-  Smart Lists can be imported, and AI jobs rotate the watch history they send and handle
-  provider timeouts gracefully. The database is migrated automatically on first start;
-  older versions can't be reinstalled afterwards.
+  AI Search requests are now tied to the person who made them and follow the visibility
+  settings. If users only see their own requests, media accounts linked before v2.15.0 must be
+  linked again (or reassigned by the admin) for new searches to show up, and older searches stay
+  hidden from them. Availability alerts can be muted per user, failed or interrupted job
+  runs now appear in the history, and an unreadable Plex or Jellyfin library stops a run instead
+  of being treated as empty.
 
 
-  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.8.0
+  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.9.0
 dependencies: []
 path: ""
 defaultUsername: ""
