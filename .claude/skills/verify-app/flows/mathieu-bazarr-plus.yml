@@ -29,6 +29,8 @@ steps:
   - click: {role: button, name: Continue, exact: true, timeout: 240000}
   - see: {text: Translation is set up, reload: true}
   - click: {role: button, name: Continue, exact: true}
+  - see: Install optional plugins
+  - click: {role: button, name: Continue, exact: true}
   - see: General basics
   - click: {role: button, name: Continue, exact: true}
   - see: Radarr connected (1 instance)
