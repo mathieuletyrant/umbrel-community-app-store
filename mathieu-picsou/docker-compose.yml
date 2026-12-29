@@ -27,6 +27,7 @@ services:
       LBP_AUTH_URL: http://mathieu-picsou_lbp-auth_1:8001
       PREMIERE_BRIQUE_AUTH_URL: http://mathieu-picsou_premiere-brique-auth_1:8001
       REVOLUT_AUTH_URL: http://mathieu-picsou_revolut-auth_1:8002
+      SG_AUTH_URL: http://mathieu-picsou_sg-auth_1:8001
       TR_AUTH_URL: http://mathieu-picsou_tr-auth_1:8001
       MCP_PROTOCOL: STREAMABLE
       PUBLIC_BASE_URL: http://${DEVICE_DOMAIN_NAME:-umbrel.local}:8484
@@ -126,6 +127,14 @@ services:
       SIDECAR_PORT: 8002
     volumes:
       - ${APP_DATA_DIR}/data/revolut-profiles:/data/revolut-profiles
+
+  sg-auth:
+    image: ghcr.io/cloeille/picsou-finance/sg-auth:1.3.18@sha256:38c883e81fdb3fe2b6ff081221364eb76ae3532321c248883c0ceef64f44ff0b
+    restart: on-failure
+    init: true
+    mem_limit: 1g
+    environment:
+      APP_SIDECAR_API_KEY: ${APP_SEED}
 
   tr-auth:
     image: ghcr.io/cloeille/picsou-finance/tr-auth:1.3.18@sha256:ae6ed275d61d0b9c611b8d9ed8c498c288e4038afc27e742dde4c4c441407693
