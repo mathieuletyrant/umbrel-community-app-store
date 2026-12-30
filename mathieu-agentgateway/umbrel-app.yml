@@ -51,11 +51,11 @@ support: https://github.com/agentgateway/agentgateway/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-agentgateway/gallery-1.jpg
 releaseNotes: >-
-  A small bug-fix release: webhook guardrail replies on LLM routes are now read with the LLM buffer
-  limit, conflict errors from the config API are clearer, and telemetry keeps recording while the
-  gateway drains on shutdown.
+  The web UI has been redesigned, with simpler setup pages, more policy editors and new LLM and MCP
+  playgrounds. Tool, prompt and resource lists of MCP servers can now be cached, and LLM requests are
+  translated between more provider formats. This version also fixes several moderate security issues.
 
-  Full release notes can be found at https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1
+  Full release notes can be found at https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0
 dependencies: []
 path: ""
 defaultUsername: ""

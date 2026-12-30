@@ -53,6 +53,7 @@ services:
     environment:
       TZ: Etc/UTC
       ADMIN_ADDR: 0.0.0.0:15000
+      ADMIN_UI_ENABLED: "true"
       IPV6_ENABLED: "false"
       SESSION_KEY: ${APP_SEED}
       API_KEY: ${APP_PASSWORD}
