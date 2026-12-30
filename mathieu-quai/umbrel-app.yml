@@ -83,13 +83,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  With Seerr, a movie's page in the iPhone app now shows the collection it is
-  part of and how many of its movies your library has. The missing ones can be
-  added to Radarr or requested together. A new Collections tile for the Home
-  lists the collections that still have a movie missing.
+  Quai can now follow several download clients of the same kind, such as two
+  qBittorrents. Once the first is set, "Add another qBittorrent" in the Services
+  page adds the next, with its own address, login and name. For a seedbox, say
+  its files are on another server: its downloads are followed, but its files
+  don't count in Free up space. Update the iPhone app too: an older one lists
+  only the first client of each kind.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.60.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.61.0
 dependencies: []
 path: ""
 defaultUsername: ""
