@@ -7,7 +7,7 @@ name: arr-mcp
 tagline: One MCP server for your whole media stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/bardesss/arr-mcp
-version: "2.13.0"
+version: "2.14.0"
 port: 6061
 description: >-
   arr-mcp is a Model Context Protocol (MCP) server that lets an AI assistant
@@ -64,14 +64,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  arr-mcp can now mark a bad release as failed, and recheck or reannounce
-  torrents. It shows custom format scores with the profile's limits, also in the
-  history, and can create missing tags when it edits a title. API keys and
-  tracker passkeys are now removed from the service messages it passes on, and
-  several transcode, household play and confirmation bugs are fixed.
+  arr-mcp now spots films your media server matched to the wrong title even when
+  the year looks right, by comparing its TMDB id with the one Radarr has for the
+  same file, and can repair them with Radarr's id. You can also give the TMDB id
+  yourself when fixing a film's metadata, for films Radarr doesn't have or has
+  wrong too.
 
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2130-2026-12-29
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2140-2026-12-30
 
 dependencies: []
 path: ""
