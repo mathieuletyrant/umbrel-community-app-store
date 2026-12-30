@@ -83,14 +83,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  The Search tab of the iPhone app now opens on Seerr's movie and series
-  genres. Seerr's lists, studios and networks can be sorted by rating, release
-  date or title, and filtered by genre, by rating or to what isn't in your
-  library. Free up space can tick every title at once, and no longer gets stuck
-  when one of its titles has left the list in the meantime.
+  With Seerr, a movie's page in the iPhone app now shows the collection it is
+  part of and how many of its movies your library has. The missing ones can be
+  added to Radarr or requested together. A new Collections tile for the Home
+  lists the collections that still have a movie missing.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.59.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.60.0
 dependencies: []
 path: ""
 defaultUsername: ""
