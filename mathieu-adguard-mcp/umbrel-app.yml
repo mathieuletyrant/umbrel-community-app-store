@@ -7,7 +7,7 @@ name: AdGuard MCP
 tagline: Your AdGuard Home, as an MCP server for AI assistants
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-adguard-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/samik081/mcp-adguard-home
-version: "0.11.0-patch.3"
+version: "0.11.0-patch.4"
 port: 6464
 description: >-
   AdGuard MCP is a Model Context Protocol (MCP) server that lets an AI
@@ -49,7 +49,7 @@ repo: https://github.com/Samik081/mcp-adguard-home
 support: https://github.com/Samik081/mcp-adguard-home/issues
 gallery: []
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  Updated the nginx sidecar to 1.31.11, which fixes several security issues.
 dependencies:
   - adguard-home
 path: ""
