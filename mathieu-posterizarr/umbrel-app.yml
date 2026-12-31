@@ -54,13 +54,16 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-posterizarr/gallery-2.jpg
 releaseNotes: >-
-  Posterizarr 4.0.13 fixes MediUX set pushes for TV series on Emby and
-  Jellyfin: season posters (Specials included) and episode title cards are
-  now uploaded along with the show poster and backdrop, instead of the poster
-  alone. Silo gains the same MediUX push support. Seasons and episodes
-  missing from the export cache are now looked up on the media server.
+  Posterizarr 4.0.14 fixes several security issues, including a command
+  injection through the Tautulli webhook, and now requires authentication on
+  the live log stream. It adds a configurable Edge Band overlay layout with
+  live preview, new badges such as release year and recently added, and a
+  Tracearr webhook. Plex Sync no longer uploads unchanged artwork again, the
+  scheduler restarts properly, and artwork lookups on TMDb, TVDB and
+  Fanart.tv follow your language order more reliably.
 
-  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.13
+
+  Full release notes can be found at https://github.com/fscorrupt/posterizarr/releases/tag/4.0.14
 dependencies: []
 path: ""
 defaultUsername: ""
