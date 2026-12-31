@@ -7,7 +7,7 @@ name: Quai
 tagline: Your media stack, live on your iPhone
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-quai/icon.png
 # renovate: datasource=docker depName=ghcr.io/mathieuletyrant/quai
-version: "3.62.1"
+version: "3.62.1-patch.1"
 port: 3078
 description: >-
   Quai follows every movie or series from the request to "ready to watch" and
@@ -83,13 +83,7 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Fixes in the iPhone app only, nothing changes in Quai on your Umbrel: a page
-  opened in a title's sheet no longer drops into place, and Interactive search
-  and the other full-width secondary buttons now show on a light screen. They
-  need the updated iPhone app.
-
-
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.62.1
+  Updated the nginx sidecar to 1.31.11, which fixes several security issues.
 dependencies: []
 path: ""
 defaultUsername: ""
