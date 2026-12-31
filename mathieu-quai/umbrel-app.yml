@@ -83,15 +83,13 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  When you delete a title, you can now keep it in Seerr with its requests; this
-  needs the updated iPhone app. A Live Activity keeps up with a long download
-  and always gets its end, even if Quai restarts meanwhile. Maintainerr is now
-  in the Services tile, a title in several of its collections is listed once,
-  and "Add another qBittorrent" sits right under that client in the Services
-  page. The iPhone app also asks before Stop ends someone's playback.
+  Fixes in the iPhone app only, nothing changes in Quai on your Umbrel: a page
+  opened in a title's sheet no longer drops into place, and Interactive search
+  and the other full-width secondary buttons now show on a light screen. They
+  need the updated iPhone app.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.62.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.62.1
 dependencies: []
 path: ""
 defaultUsername: ""
