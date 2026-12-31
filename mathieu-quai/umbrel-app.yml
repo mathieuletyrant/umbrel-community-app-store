@@ -83,15 +83,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Quai can now follow several download clients of the same kind, such as two
-  qBittorrents. Once the first is set, "Add another qBittorrent" in the Services
-  page adds the next, with its own address, login and name. For a seedbox, say
-  its files are on another server: its downloads are followed, but its files
-  don't count in Free up space. Update the iPhone app too: an older one lists
-  only the first client of each kind.
+  When you delete a title, you can now keep it in Seerr with its requests; this
+  needs the updated iPhone app. A Live Activity keeps up with a long download
+  and always gets its end, even if Quai restarts meanwhile. Maintainerr is now
+  in the Services tile, a title in several of its collections is listed once,
+  and "Add another qBittorrent" sits right under that client in the Services
+  page. The iPhone app also asks before Stop ends someone's playback.
 
 
-  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.61.0
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.62.0
 dependencies: []
 path: ""
 defaultUsername: ""
