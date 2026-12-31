@@ -64,14 +64,12 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  arr-mcp now spots films your media server matched to the wrong title even when
-  the year looks right, by comparing its TMDB id with the one Radarr has for the
-  same file, and can repair them with Radarr's id. You can also give the TMDB id
-  yourself when fixing a film's metadata, for films Radarr doesn't have or has
-  wrong too.
+  arr-mcp now tells your assistant that turning monitoring on for a series, film
+  or artist doesn't start a search by itself. To look for releases that are
+  already out, ask it to trigger a search afterwards.
 
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2140-2026-12-30
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2141-2026-12-31
 
 dependencies: []
 path: ""
