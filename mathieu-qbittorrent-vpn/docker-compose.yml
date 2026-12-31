@@ -47,7 +47,7 @@ services:
     restart: on-failure
 
   server:
-    image: ghcr.io/hotio/qbittorrent:release-5.3.2@sha256:a7c49a08683e6abf0a1599bc2d150968ed08437ad135d3e104657d4e797d4149
+    image: ghcr.io/hotio/qbittorrent:release-5.3.2@sha256:625ecbba602ed87b10a411e1307fe69051eb56582164244c7108d18db9ae3f84
     network_mode: service:gluetun
     depends_on:
       - gluetun
@@ -70,7 +70,7 @@ services:
     restart: on-failure
 
   port-sync:
-    image: ghcr.io/hotio/qbittorrent:release-5.3.2@sha256:a7c49a08683e6abf0a1599bc2d150968ed08437ad135d3e104657d4e797d4149
+    image: ghcr.io/hotio/qbittorrent:release-5.3.2@sha256:625ecbba602ed87b10a411e1307fe69051eb56582164244c7108d18db9ae3f84
     network_mode: service:gluetun
     depends_on:
       - server

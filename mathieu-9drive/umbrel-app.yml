@@ -6,7 +6,7 @@ category: files
 name: 9Drive
 tagline: All your free cloud storage, in one drive
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/icon.png
-version: "1.0.0"
+version: "1.0.0-patch.1"
 port: 9420
 description: >-
   Every Google account comes with 15 GB of free storage, but it is split
@@ -63,7 +63,8 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-4.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-5.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-9drive/gallery-6.jpg
-releaseNotes: ""
+releaseNotes: >-
+  Refreshes the bundled MySQL 8.4.13 database image with its latest rebuild; 9Drive itself is unchanged.
 dependencies: []
 path: ""
 defaultUsername: ""
