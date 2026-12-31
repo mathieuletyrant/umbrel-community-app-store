@@ -7,7 +7,7 @@ name: Traccar
 tagline: Track phones, cars and GPS devices on your own server
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-traccar/icon.png
 # renovate: datasource=docker depName=traccar/traccar
-version: "6.18.1"
+version: "6.18.1-patch.1"
 port: 8802
 description: >-
   Traccar is an open source GPS tracking server. It receives the positions of
@@ -51,12 +51,7 @@ support: https://github.com/traccar/traccar/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-traccar/gallery-1.jpg
 releaseNotes: >-
-  Bug-fix release. MQTT position and event forwarding works again, Teltonika positions
-  with out-of-range coordinates are ignored, and the GL200, Queclink GV30CAU, JT808 and
-  T800x decoders handle more messages correctly. No database change.
-
-
-  Full release notes can be found at https://github.com/traccar/traccar/releases/tag/v6.18.1
+  Updated the PostgreSQL sidecar image.
 dependencies: []
 path: ""
 defaultUsername: ""
