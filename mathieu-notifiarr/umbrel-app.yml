@@ -57,12 +57,15 @@ repo: https://github.com/Notifiarr/notifiarr
 support: https://notifiarr.com/discord
 gallery: []
 releaseNotes: >-
-  Notifiarr now supports Sonarr v5 and adds a Sportarr integration, with all
-  its triggers and notification payloads. System snapshots report the logged-in
-  user count as unknown instead of a wrong number when it can't be read, which
-  is the case in a container. The rest of the release is dependency updates.
+  This release is mostly security and bug fixes, and upstream recommends
+  upgrading soon. The session cookie is better protected, actions in the web UI
+  can no longer be triggered from another website, and creating a file from the
+  file browser no longer overwrites an existing one. It also adds a Turkish
+  translation. Scripts that call the web UI's own action URLs (reload, triggers,
+  service checks) must now use POST instead of GET.
 
-  Full release notes can be found at https://github.com/Notifiarr/notifiarr/releases/tag/v0.11.0
+
+  Full release notes can be found at https://github.com/Notifiarr/notifiarr/releases/tag/v0.12.0
 
 dependencies: []
 path: ""
