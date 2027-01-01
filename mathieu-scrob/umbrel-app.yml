@@ -7,7 +7,7 @@ name: Scrob
 tagline: Self-hosted tracker for the movies and shows you watch
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/icon.png
 # renovate: datasource=docker depName=bellamy/scrob
-version: "2.44.0-patch.1"
+version: "2.45.0"
 port: 7330
 description: >-
   Scrob is a self-hosted tracker for the movies and TV shows you watch, a
@@ -59,7 +59,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scrob/gallery-4.jpg
 releaseNotes: >-
-  Updated the PostgreSQL sidecar image.
+  Silo joins the media servers Scrob can connect to, next to Jellyfin, Plex
+  and Emby. You can change the watched date of several history entries at
+  once, Next Up labels new seasons and season finales, and the interface is
+  available in German. Unfinished plays are no longer counted as watched with
+  Kodi, Bingebase, WeTrakr and Simkl, and Plex webhooks are matched to the
+  server that sent them.
+
+
+  Full release notes can be found at https://github.com/ellite/scrob/releases/tag/v2.45.0
 dependencies: []
 path: ""
 defaultUsername: ""
