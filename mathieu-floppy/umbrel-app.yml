@@ -65,20 +65,20 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-floppy/gallery-4.jpg
 releaseNotes: >-
-  Discover gains seasonal anime browsing, Movies and TV search returns people
-  and has filter chips, and every library gets a Group By button. Netflix
-  viewing history (CSV) and Letterboxd archives import natively, manga can be
-  tracked by volume, and titles can be marked as favorites or linked to related
-  ones. Statistics adds a Your Media Story summary and shareable breakdowns, and
-  scheduled CSV backups are now gzip-compressed. Many fixes land for Plex,
-  Jellyfin, Kodi and Trakt sync, and show and season progress loads faster.
+  Floppy now syncs with RomM, TubeHaus, Vestigo and ListenBrainz accounts,
+  imports Calibre catalogs, and brings more over from Komga. Lists and
+  libraries can be sorted by critic rating, media cards can show which connected
+  server holds a title, and tags get display names and artwork. Episodes share
+  the same detail page as other media, and duplicate copies of shows, seasons
+  and episodes are merged into one. Many fixes land for Plex, Jellyfin and Kodi
+  sync.
 
 
-  Floppy upgrades its database on the first start; upstream advises backing up
-  your Floppy data first.
+  Floppy upgrades its database on the first start after the update, so that
+  start can take longer than usual. It takes its own snapshot first.
 
 
-  Full release notes can be found at https://github.com/dannyvfilms/Floppy/releases/tag/v26.12.24
+  Full release notes can be found at https://github.com/dannyvfilms/Floppy/releases/tag/v26.12.31
 dependencies: []
 path: ""
 defaultUsername: ""
