@@ -83,7 +83,15 @@ repo: https://github.com/mathieuletyrant/quai-app
 support: https://github.com/mathieuletyrant/quai-app/issues
 gallery: []
 releaseNotes: >-
-  Updated the nginx sidecar to 1.31.11, which fixes several security issues.
+  Transfers now follows SABnzbd and NZBGet jobs after the download, while they
+  are verified, repaired, unpacked and moved; this needs the updated iPhone
+  app. Media disks that share a name are told apart by their mount path in
+  Storage and in the disk alerts, and what freed or filled a disk shows on the
+  right one. A media disk that only Radarr or Sonarr reports is now recognised
+  for both.
+
+
+  Full release notes can be found at https://github.com/mathieuletyrant/quai-app/releases/tag/v3.63.0
 dependencies: []
 path: ""
 defaultUsername: ""
