@@ -4,9 +4,22 @@ steps:
   - fill: {label: Username, value: admin}
   - fill: {label: Password, value: "${env.server.WEAVER_BOOTSTRAP_LOGIN_PASSWORD}"}
   - click: {role: button, name: Sign in}
+  - see: Which features do you want to enable?
+  - click: {role: button, name: Continue, exact: true}
+  - see: Drop a config file here, or click to choose
+  - click: {role: button, name: Skip, exact: true}
+  - see: Proxies, VPN and routes
+  - click: {role: button, name: Skip, exact: true}
+  # No provider: it needs a real Usenet account.
   - see: Connect your Usenet provider
-  # Stops before the provider: it needs a real Usenet account. The folders step shows the
-  # /downloads paths set by WEAVER_COMPLETE_DIR / WEAVER_INTERMEDIATE_DIR.
-  - click: {role: button, name: Skip for now}
-  - see: /downloads/usenet/complete
+  - click: {role: button, name: Skip, exact: true}
+  # Prefilled from WEAVER_INTERMEDIATE_DIR / WEAVER_COMPLETE_DIR.
+  - see: {css: 'input[value="/downloads/usenet/incomplete"]'}
+  - see: {css: 'input[value="/downloads/usenet/complete"]'}
   - shot: folders
+  - click: {role: button, name: Continue, exact: true}
+  - see: Private trackers
+  - click: {role: button, name: Skip setup}
+  - see: {role: link, name: ADD PROVIDER}
+  - see: {role: button, name: Pause torrents, exact: true}
+  - shot: downloads
