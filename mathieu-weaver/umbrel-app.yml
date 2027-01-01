@@ -47,10 +47,10 @@ support: https://github.com/scryer-media/weaver/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-weaver/gallery-1.jpg
 releaseNotes: >-
-  Weaver 0.18.1 (0.18.0 was not published) adds Usenet uploads with PAR2/PAR3 and NZB output, off until you accept the rights notice on the Upload screen, and lets you create v1, v2 or hybrid torrents from a file or folder. Torrents gain I2P support through your own I2P router, WebRTC peers (on by default, can be turned off in Settings → Torrents), four encryption modes, super-seeding and copyable magnet links. The interface gets a phone and tablet layout and sixteen more languages, uploaded zip/tar/7z archives of NZBs are unpacked into separate jobs, and many repair, history and tracker fixes are included.
+  Weaver 0.18.3 (0.18.2 was not published) has its own I2P router, so I2P torrents and sites work without a separate one, and can deliver to or read from SMB network shares. Sign-in gains one-time codes, passkeys and single sign-on, and settings can be imported from SABnzbd, NZBGet and qBittorrent. Rules, scripts and webhooks arrive in beta, cross-seeding in alpha (off by default), and apps that speak the SABnzbd API can now use Weaver. Fixes include bandwidth limits resetting each other and final moves that could overwrite files.
 
 
-  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.18.1
+  Full release notes can be found at https://github.com/scryer-media/weaver/releases/tag/weaver-v0.18.3
 dependencies: []
 path: ""
 defaultUsername: "admin"
