@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/dannyvfilms/floppy:26.12.24@sha256:15aea9e0c14d457696d5a45a7b1bf4255d34b98e06a868fdbe28cf4c4df0995e
+    image: ghcr.io/dannyvfilms/floppy:26.12.31@sha256:7f928f368a5f42d53fd769e6ad727315ab1f60d84441ca98c053341290404b4f
     restart: on-failure
     stop_grace_period: 150s
     depends_on:
