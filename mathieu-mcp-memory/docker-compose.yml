@@ -52,7 +52,7 @@ services:
     restart: on-failure
 
   server:
-    image: doobidoo/mcp-memory-service:14.2.0-slim@sha256:4038c78f999099da8880641f978240dbd78e6d754be1cfda74bb368e3f01ebc8
+    image: doobidoo/mcp-memory-service:15.0.0-slim@sha256:ae2579d6906c4622e0506db3bd17c939dffe1158d752ecdeb148a7ec05bc111a
     user: "1000:1000"
     environment:
       TZ: Etc/UTC
