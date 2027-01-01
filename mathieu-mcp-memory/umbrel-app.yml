@@ -56,13 +56,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-mcp-memory/gallery-4.jpg
 releaseNotes: >-
-  Ingesting a file with many similar lines, such as a CSV or a log, no longer
-  drops most of its content, and failed backups no longer push out good ones.
-  Searches now understand "last night", "last Tuesday" and "this morning", and
-  keep your filters when they fall back to a broader match. Conflicts that are
-  not real contradictions can be dismissed. Collecting Claude Code session
-  transcripts over HTTP now needs the app's main token, which existing clients
-  of this app already use.
+  When recency weighting is turned on, search results now really favour recent
+  memories. Assistants get clearer explanations of the memory graph, quality and
+  maintenance tools. Collecting Claude Code session transcripts over HTTP now
+  needs an admin token; the token shown in this app's settings keeps working.
 
 
   Full release notes can be found at
