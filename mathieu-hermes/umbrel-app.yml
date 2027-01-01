@@ -57,10 +57,10 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-hermes/gallery-3.jpg
 releaseNotes: >-
-  A maintenance release. Long chats, switching between chats and busy gateways are faster. Pending memory changes now come with a review dialog, approval cards for guarded file writes show the change itself, and long lines wrap in text and Markdown previews. After a task worth repeating, Hermes may offer to run it on a schedule, on new installs that share usage metrics only. Known issue: a chat from another machine opened in its own browser window also connects back to this Hermes; the chat still works.
+  Speech-to-text now runs on your Umbrel by default: a small model (about 35 MB) is downloaded for your language, and a speech engine you picked yourself stays. The new Agents tab in the Marketplace offers 13 ready-made agents, and a routine can be created by typing what should happen and when. The Library gains favorites, collections and saved searches. Known issue: with the same chat open in two windows, a message or reply may briefly show out of order or twice, then corrects itself.
 
 
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3
 dependencies: []
 path: ""
 defaultUsername: "admin"
