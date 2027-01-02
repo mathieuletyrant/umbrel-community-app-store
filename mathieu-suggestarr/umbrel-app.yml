@@ -42,15 +42,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-3.jpg
 releaseNotes: >-
-  Fixes a security flaw in Plex account linking that could give a user another person's server
-  identity. Existing links are not corrected by the update: if you use Plex, review the linked
-  accounts and relink any doubtful one with the new Reconnect Plex account button (only the server
-  owner should have Plex ID 1). Rating prompts for a show now wait until every episode in your
-  library has been watched, with an option to wait until the show has ended. AI Search works again
-  behind gateways such as LiteLLM with models that reject forced tool calls.
+  AI jobs and AI Search now pick the title the model suggested instead of a more popular one that
+  only contains it, and tolerate differences in accents, apostrophes and translated titles. Security
+  is tightened: API keys and tokens in URLs are masked in the logs (older log lines are not, check
+  them before sharing), only admins can lift a blacklist set by another user, and running a job
+  through the public API requires access to the Jobs page. Requests to Jellyseerr / Overseerr no
+  longer follow redirects: if the address you entered redirects, replace it with the final one.
 
 
-  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.10.0
+  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.10.1
 dependencies: []
 path: ""
 defaultUsername: ""
