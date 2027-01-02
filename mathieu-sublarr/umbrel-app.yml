@@ -7,7 +7,7 @@ name: Sublarr
 tagline: All-in-one subtitle manager & translator for the *arr stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/icon.png
 # renovate: datasource=docker depName=ghcr.io/abrechen2/sublarr
-version: "2.0.0"
+version: "2.1.0"
 port: 5765
 description: >-
   Sublarr is a self-hosted subtitle manager and LLM translator for anime and
@@ -52,13 +52,13 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-sublarr/gallery-4.jpg
 releaseNotes: >-
-  Sublarr 2.0 adds Subtitle Studio (optional, off by default in Settings → Subtitles): create, transcribe, translate and retime subtitle tracks on a waveform, then export them as ASS or SRT.
-  It also adds checks for missed translations, scoped AI access via MCP with one credential and role per client, a choice of translation output format (keep the source format, SRT or ASS) and named model profiles.
-  The library opens faster, and fixes cover German ASS results missed during parallel searches, English lines left in translations, Jellyfin/Emby refreshes and translation jobs stuck as "running".
-  The database is upgraded automatically; automatic translation starts a new cache per series, so check hosted provider costs before a large batch.
+  Studio now previews sync corrections before writing anything, with scene checkpoints and before-and-after playback, and sync leaves a file alone when only part of it is off.
+  Missing subtitles can be transcribed from the audio when no source exists (off by default), and a Bazarr backup can be imported with its language profiles and blocked subtitles.
+  Since 2.0.0, fixes also cover the search for missing dialogue, signs-only subtitles hiding the full track, backup restores and the speed of the Studio library; switching login on or off now asks for a password.
+  The database is upgraded automatically on first start, and the unused `ollama_model` setting moves to the Ollama backend settings.
 
 
-  Full release notes can be found at https://github.com/Abrechen2/Sublarr/releases/tag/v2.0.0
+  Full release notes can be found at https://github.com/Abrechen2/sublarr/releases/tag/v2.1.0
 dependencies: []
 path: ""
 defaultUsername: ""
