@@ -45,13 +45,13 @@ support: https://github.com/scryer-media/scryer/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-scryer/gallery-1.jpg
 releaseNotes: >-
-  Adds additional quality profiles per library (keep a 1080p and a 2160p file of the same title), transcoding in beta (off until you create a transcode profile and set up a machine to run it), poster overlays for Plex, Jellyfin, Emby and Silo, saved filters, a notification center, new interface styles and eleven new languages. A movie download that is a Blu-ray folder is now read as a disc instead of importing its largest clip: without a transcode profile on its quality profile, the import is held for review.
+  Adds importing from SMB network shares without mounting them, subtitle language profiles with a Wanted list for subtitles, a Files page with bulk delete, single sign-on with permission groups, a layout for phones, and optional import from optical discs. Newznab and Torznab are now built in, and existing indexers are kept.
 
 
-  The first start after the update rebuilds the wanted items and the title search index, and queues a background artwork refresh. Automatic subtitle downloads are stricter: the source or release group has to match too, and searches skip unmonitored titles.
+  The first start after the update converts the database, so leave it running until the upgrade screen is done, and make a backup in Scryer before updating. Everyone signs in again once. Automatic upgrades now stop at the archival quality of the quality profile, and subtitle upgrades are on by default for 7 days after a download. If you transcode, Scryer downloads its worker again after the update, and remote workers older than 0.2.7 must be updated and enrolled again.
 
 
-  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.24.0
+  Full release notes can be found at https://github.com/scryer-media/scryer/releases/tag/scryer-v0.24.2
 dependencies: []
 path: ""
 defaultUsername: ""
