@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  Watched episodes still count toward series and season activity rules after the file is removed, as long as another episode of that season remains on the same media server. Backend dependencies were also updated.
+  Syncing from a Silo media server is more reliable: Reclaimerr reads smaller pages, limits concurrent requests and retries a sync request that timed out. Ambiguous X-Forwarded-Proto headers are now rejected to protect OIDC and Plex sign-in behind a reverse proxy. FastAPI and Apprise were also updated.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0634---2026-12-31
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0635---2026-12-31
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []
