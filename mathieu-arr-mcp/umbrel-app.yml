@@ -64,12 +64,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  arr-mcp now tells your assistant that turning monitoring on for a series, film
-  or artist doesn't start a search by itself. To look for releases that are
-  already out, ask it to trigger a search afterwards.
+  Your assistant can now add or remove individual tags on a film, series or
+  artist without replacing the whole set. Release searches can be narrowed by
+  name and quality, and the results are reused for five minutes, so asking for
+  the next page doesn't query your indexers again. Titles discovered through
+  Radarr and Sonarr now show their genres, original language and whether they
+  are marked as anime.
 
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2141-2026-12-31
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2150-2027-01-01
 
 dependencies: []
 path: ""
