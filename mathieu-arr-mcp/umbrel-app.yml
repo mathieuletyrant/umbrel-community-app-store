@@ -7,7 +7,7 @@ name: arr-mcp
 tagline: One MCP server for your whole media stack
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/bardesss/arr-mcp
-version: "2.15.0"
+version: "2.16.0"
 port: 6061
 description: >-
   arr-mcp is a Model Context Protocol (MCP) server that lets an AI assistant
@@ -64,15 +64,14 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-arr-mcp/gallery-3.jpg
 releaseNotes: >-
-  Your assistant can now add or remove individual tags on a film, series or
-  artist without replacing the whole set. Release searches can be narrowed by
-  name and quality, and the results are reused for five minutes, so asking for
-  the next page doesn't query your indexers again. Titles discovered through
-  Radarr and Sonarr now show their genres, original language and whether they
-  are marked as anime.
+  When your assistant checks the health of your stack, errors from the logs of
+  Radarr, Sonarr and the other *arr apps now come with their underlying cause,
+  not just the outer message that could point the wrong way. Development builds
+  of Maintainerr and Seerr are no longer refused at random because their commit
+  hash was read as a version number.
 
 
-  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2150-2027-01-01
+  Full release notes can be found at https://github.com/bardesss/arr-mcp/blob/HEAD/CHANGELOG.md#2160-2027-01-02
 
 dependencies: []
 path: ""
