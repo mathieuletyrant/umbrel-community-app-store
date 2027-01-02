@@ -5,6 +5,7 @@ services:
     environment:
       APP_HOST: mathieu-weaver_server_1
       APP_PORT: 9090
+      PROXY_AUTH_WHITELIST: "/.well-known/oauth-authorization-server,/oauth/register,/oauth/token,/oauth/revoke,/graphql"
 
   server:
     image: ghcr.io/scryer-media/weaver:0.18.3@sha256:92008fccf940602edfd7be63f367eb5ba79e02d85099622f61cacd2d665f98dd

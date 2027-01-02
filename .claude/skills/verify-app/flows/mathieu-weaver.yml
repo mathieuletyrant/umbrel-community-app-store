@@ -1,5 +1,12 @@
 verified: 0.18.3 on umbrelOS 2.0.1 (2027-01-01)
 steps:
+  # The browser extension calls these without an umbrelOS session.
+  - http: {path: /.well-known/oauth-authorization-server, anonymous: true, status: 200, contains: '"token_endpoint":"http://localhost:9390/oauth/token"'}
+  - http: {path: /oauth/register, method: POST, anonymous: true, headers: {Content-Type: application/json}, body: {client_name: verify, redirect_uris: ["https://verify.chromiumapp.org/"], token_endpoint_auth_method: none, grant_types: [authorization_code, refresh_token], response_types: [code]}, status: 201, contains: client_id}
+  - http: {path: /oauth/token, method: POST, anonymous: true, headers: {Content-Type: application/x-www-form-urlencoded}, body: "grant_type=refresh_token&client_id=x&refresh_token=x", status: 400, contains: invalid_}
+  - http: {path: /oauth/revoke, method: POST, anonymous: true, headers: {Content-Type: application/x-www-form-urlencoded}, body: "client_id=x&token=x", status: 200}
+  - http: {path: /graphql, method: POST, anonymous: true, headers: {Content-Type: application/json}, body: {query: "{__typename}"}, status: 401}
+  - http: {path: /api/auth/status, anonymous: true, status: 302}
   - goto: /
   - fill: {label: Username, value: admin}
   - fill: {label: Password, value: "${env.server.WEAVER_BOOTSTRAP_LOGIN_PASSWORD}"}
