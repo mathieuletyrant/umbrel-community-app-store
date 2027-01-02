@@ -1,4 +1,4 @@
-verified: 1.4.0-patch.10 on umbrelOS 2.0.1 (2026-11-30)
+verified: 1.4.0-patch.11 on umbrelOS 2.0.1 (2026-12-31)
 requires: [plex, radarr, sonarr]
 timeout: 420
 vars:

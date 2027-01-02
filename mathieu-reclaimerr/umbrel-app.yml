@@ -7,7 +7,7 @@ name: Reclaimerr
 tagline: Rule-based cleanup for Jellyfin, Plex and Emby libraries
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/icon.png
 # renovate: datasource=docker depName=ghcr.io/jessielw/reclaimerr
-version: "0.6.33"
+version: "0.6.34"
 port: 8011
 description: >-
   Reclaimerr frees disk space on your media server without surprises. It syncs
@@ -61,9 +61,9 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-3.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-reclaimerr/gallery-4.jpg
 releaseNotes: >-
-  New Cleanup Candidates emails can now use a custom HTML template, with a starter design and a live preview. Plex users' watchlists can be synced through connected Seerr instances, and account favorites and watchlists now reach the favorites cache. Silo Leaving Soon collections recognize the same movie and TV libraries as media sync, and cleanup removes deleted titles from them. Dependency updates fix some frontend vulnerabilities.
+  Watched episodes still count toward series and season activity rules after the file is removed, as long as another episode of that season remains on the same media server. Backend dependencies were also updated.
 
-  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0633---2026-12-28
+  Full release notes can be found at https://github.com/jessielw/Reclaimerr/blob/HEAD/CHANGELOG.md#0634---2026-12-31
 permissions:
   - STORAGE_DOWNLOADS
 dependencies: []

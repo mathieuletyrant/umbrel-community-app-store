@@ -7,7 +7,7 @@ name: MetaMCP
 tagline: One MCP gateway for all your MCP servers
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-metamcp/icon.png
 # renovate: datasource=docker depName=ghcr.io/metatool-ai/metamcp
-version: "2.4.22-patch.14"
+version: "2.4.22-patch.16"
 port: 12008
 description: >-
   MetaMCP is a Model Context Protocol (MCP) gateway: it gathers all your MCP
@@ -75,7 +75,8 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-metamcp/gallery-1.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-metamcp/gallery-2.jpg
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  Updated the nginx sidecar to 1.31.11, which fixes several security issues, and the PostgreSQL
+  sidecar image.
 dependencies: []
 path: ""
 defaultUsername: ""

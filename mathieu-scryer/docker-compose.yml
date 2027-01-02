@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   server:
-    image: ghcr.io/scryer-media/scryer:0.24.0@sha256:3069b889b7bd9b055197f151d43d29ffe5254f622ec0bb6d30232c3fecbb764a
+    image: ghcr.io/scryer-media/scryer:0.24.2@sha256:7f80264361b097bd2d1c9ef62436ea6ebbcd931c3efafa3043efdbb1ff069036
     environment:
       - TZ=Etc/UTC
       - PUID=1000

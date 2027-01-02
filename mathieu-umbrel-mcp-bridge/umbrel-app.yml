@@ -6,7 +6,7 @@ category: ai
 name: Umbrel MCP Bridge
 tagline: Connect URL-only MCP clients like Home Assistant to your Umbrel
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-umbrel-mcp-bridge/icon.png
-version: "1.0.0-patch.9"
+version: "1.0.0-patch.10"
 port: 6161
 description: >-
   umbrelOS ships its own MCP server, so an AI assistant can manage your Umbrel.
@@ -43,7 +43,7 @@ repo: https://github.com/mathieuletyrant/umbrel-community-app-store
 support: https://github.com/mathieuletyrant/umbrel-community-app-store/issues
 gallery: []
 releaseNotes: >-
-  Updated the nginx sidecar image.
+  Updated the nginx sidecar to 1.31.11, which fixes several security issues.
 dependencies: []
 path: ""
 defaultUsername: ""
