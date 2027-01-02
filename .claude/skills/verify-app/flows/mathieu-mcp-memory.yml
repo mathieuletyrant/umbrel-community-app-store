@@ -1,10 +1,10 @@
-verified: 14.3.0 on umbrelOS 2.0.1 (2027-01-01)
+verified: 15.0.0 on umbrelOS 2.0.1 (2027-01-01)
 egress: true
 # egress patches the system trust stores, but the model download goes through httpx, which reads certifi's bundle.
 setup:
   - docker exec -u 0 mathieu-mcp-memory_server_1 sh -c 'cat /etc/ssl/certs/ca-certificates.crt > "$(python -c "import certifi; print(certifi.where())")"; rm -rf /data/.cache/mcp_memory/onnx_models' && docker restart mathieu-mcp-memory_server_1
 logs:
-  server: ONNX model ready for use
+  server: 'ONNX model ready for use[\s\S]*Uvicorn running on'
 steps:
   - http:
       path: /mcp
