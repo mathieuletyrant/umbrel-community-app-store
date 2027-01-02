@@ -7,7 +7,7 @@ name: SuggestArr
 tagline: Automatic media recommendations from your watch history
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/icon.png
 # renovate: datasource=docker depName=ciuse99/suggestarr
-version: "3.9.0"
+version: "3.10.0"
 port: 5009
 description: >-
   SuggestArr automates "what to watch next": it reads your recent activity from
@@ -42,15 +42,15 @@ gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-2.jpg
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-suggestarr/gallery-3.jpg
 releaseNotes: >-
-  AI Search requests are now tied to the person who made them and follow the visibility
-  settings. If users only see their own requests, media accounts linked before v2.15.0 must be
-  linked again (or reassigned by the admin) for new searches to show up, and older searches stay
-  hidden from them. Availability alerts can be muted per user, failed or interrupted job
-  runs now appear in the history, and an unreadable Plex or Jellyfin library stops a run instead
-  of being treated as empty.
+  Fixes a security flaw in Plex account linking that could give a user another person's server
+  identity. Existing links are not corrected by the update: if you use Plex, review the linked
+  accounts and relink any doubtful one with the new Reconnect Plex account button (only the server
+  owner should have Plex ID 1). Rating prompts for a show now wait until every episode in your
+  library has been watched, with an option to wait until the show has ended. AI Search works again
+  behind gateways such as LiteLLM with models that reject forced tool calls.
 
 
-  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.9.0
+  Full release notes can be found at https://github.com/giuseppe99barchetta/SuggestArr/releases/tag/v3.10.0
 dependencies: []
 path: ""
 defaultUsername: ""
