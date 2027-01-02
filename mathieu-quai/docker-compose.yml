@@ -57,7 +57,7 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock:ro
 
   cloud:
-    image: ghcr.io/mathieuletyrant/quai:3.63.0@sha256:d6e80af6d3b4a1499e9b06f4f2c8b029981d418dae7d5d2a029d0af030f40860
+    image: ghcr.io/mathieuletyrant/quai:3.64.0@sha256:a06273d1037c22cd1b243cebf9c89c44df743d1652f58eb2d1809d481fa99059
     restart: on-failure
     environment:
       TZ: Etc/UTC
@@ -66,7 +66,7 @@ services:
       - ${APP_DATA_DIR}/data/quai:/keys:ro
 
   home:
-    image: ghcr.io/mathieuletyrant/quai-home:3.63.0@sha256:d364692f4c0ce558c69c353d2c7ccf77ed7f9c4474d1b6a7d2f131c0bdca7b56
+    image: ghcr.io/mathieuletyrant/quai-home:3.64.0@sha256:dee928e4498f92a26c05f8c61e9355820c6a83b1feaa360e8962aca93496c187
     restart: on-failure
     command:
       - sh
