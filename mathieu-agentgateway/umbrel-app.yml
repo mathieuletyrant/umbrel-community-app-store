@@ -7,7 +7,7 @@ name: agentgateway
 tagline: One MCP endpoint for all your MCP servers, MCP Apps included
 icon: https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-agentgateway/icon.png
 # renovate: datasource=docker depName=ghcr.io/agentgateway/agentgateway
-version: "1.8.1-patch.1"
+version: "1.9.0"
 port: 15080
 description: >-
   agentgateway is an open-source gateway for AI agents, hosted by the Linux
@@ -51,7 +51,11 @@ support: https://github.com/agentgateway/agentgateway/issues
 gallery:
   - https://raw.githubusercontent.com/mathieuletyrant/umbrel-community-app-store/master/mathieu-agentgateway/gallery-1.jpg
 releaseNotes: >-
-  Updated the nginx sidecar to 1.31.11, which fixes several security issues.
+  The web UI has been redesigned, with simpler setup pages, more policy editors and new LLM and MCP
+  playgrounds. Tool, prompt and resource lists of MCP servers can now be cached, and LLM requests are
+  translated between more provider formats. This version also fixes several moderate security issues.
+
+  Full release notes can be found at https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0
 dependencies: []
 path: ""
 defaultUsername: ""
